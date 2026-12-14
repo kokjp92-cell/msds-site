@@ -1,0 +1,62 @@
+{
+  "live_count": 46693,
+  "baseline_search": "assets/home-search-5438800da290.js",
+  "baseline_detail": "assets/detail-index-39ecacd650ed.js",
+  "dedup": "Both served search indexes and cumulative 45 batch states were checked with normalized product variants and PDF document IDs. DX Paste is distinct from the previously staged DX (S) PASTE.",
+  "new": [
+    {
+      "name": "MOLYKOTE® 3400A Anti-Friction Coating LF",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-3400a-anti-friction-coating-lf-KR-SDS-000000841703.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000841703",
+      "date": "2025-08-27",
+      "version": "17.0",
+      "submission": "AA00375-0000841703",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "name": "MOLYKOTE® D-7620 Anti-Friction Coating",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-d-7620-anti-friction-coating-KR-SDS-000000859164.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000859164",
+      "date": "2024-03-28",
+      "version": "2.0",
+      "submission": "",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "name": "MOLYKOTE® DX Paste",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-dx-paste-KR-SDS-000000838940.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000838940",
+      "date": "2025-05-22",
+      "version": "14.0",
+      "submission": "AA00375-0000838940",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "language": "ko",
+      "country": "KR"
+    }
+  ],
+  "held": [
+    {
+      "name": "MOLYKOTE® 1122 Chain And Open Gear Grease",
+      "revision": "2018-10-17",
+      "version": "5.0",
+      "reason": "Official Korean archival PDF but no current revision verified; hold rather than represent an older Korean document as up to date."
+    }
+  ],
+  "release_status": "Metadata only, not deployed or included in the currently tested 45+54 package."
+}
