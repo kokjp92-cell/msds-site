@@ -1,0 +1,57 @@
+{
+  "source": "https://www.mapei.com/kr/ko/home-page",
+  "new": [
+    {
+      "docid": "b82102077e9b4799b1e91bf5d2f69f28",
+      "code": "900215",
+      "name": "PRIMER SN/A",
+      "exact": "PRIMER SN/A",
+      "url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_900215_ko_b82102077e9b4799b1e91bf5d2f69f28.pdf?sfvrsn=7b800c91_0",
+      "origin": "https://www.mapei.com/kr/ko/home-page",
+      "country": "KR",
+      "language": "ko",
+      "company": "마페이코리아",
+      "supplier": "마페이코리아",
+      "supplier_role": "원문 국내 공급자",
+      "submission": "",
+      "date": "2023-12-05",
+      "version": "2",
+      "path": "products/19107191fa6faf3f868efdf5.html",
+      "maker": "/manufacturer-mapei-korea.html",
+      "maker_page_verified": false,
+      "needs_maker_archive": true
+    },
+    {
+      "docid": "c2c708ea4f7644f2ac401eb2bce25b41",
+      "code": "9016742",
+      "name": "MONOLASTIC",
+      "exact": "MONOLASTIC",
+      "url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_9016742_ko_c2c708ea4f7644f2ac401eb2bce25b41.pdf?sfvrsn=14373ec5_0",
+      "origin": "https://www.mapei.com/kr/ko/home-page",
+      "country": "KR",
+      "language": "ko",
+      "company": "마페이코리아",
+      "supplier": "마페이코리아",
+      "supplier_role": "원문 국내 공급자",
+      "submission": "",
+      "date": "2024-04-18",
+      "version": "1",
+      "path": "products/4454ae489cee5aea4c0fc85e.html",
+      "maker": "/manufacturer-mapei-korea.html",
+      "maker_page_verified": false,
+      "needs_maker_archive": true
+    }
+  ],
+  "held": [
+    {
+      "url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_902766_ko_f8b6b87f54b142deba6d9828e4c37858.pdf?sfvrsn=f32f47ec_0",
+      "reason": "404 Client Error: Not Found for url: https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_902766_ko_f8b6b87f54b142deba6d9828e4c37858.pdf?sfvrsn=f32f47ec_0"
+    },
+    {
+      "url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_905sz9990_ko_30fed02978e64952b2fa7770d9d54942.pdf?sfvrsn=912b2211_0",
+      "reason": "404 Client Error: Not Found for url: https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_905sz9990_ko_30fed02978e64952b2fa7770d9d54942.pdf?sfvrsn=912b2211_0"
+    }
+  ],
+  "total_new": 2,
+  "total_cumulative": 1222
+}
