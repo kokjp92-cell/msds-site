@@ -1,0 +1,1640 @@
+{
+  "meta": {
+    "total_index_items": 43715,
+    "detail_index": 45993,
+    "inline_arrays": 120,
+    "parse_failures": [],
+    "source_home": "https://msdsmoa.com/",
+    "source_report": "https://kosha.or.kr/oshri/professionalBusiness/occupationalDiseaseReferenceRoom.do?articleNo=406397&attachNo=227082&mode=download"
+  },
+  "rows": [
+    {
+      "group": "세척·용제",
+      "label": "아세톤",
+      "cas": "67-64-1",
+      "match": 9,
+      "cas_metadata_hits": 4,
+      "direct": 8,
+      "korean_direct": 7,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Acetone",
+          "url": "http://www.samchun.com/upload/pdf/67641(1).pdf",
+          "detailPath": "/products/2fb29f84a5f3996d4e988a3d.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "이소프로필알코올",
+      "cas": "67-63-0",
+      "match": 16,
+      "cas_metadata_hits": 16,
+      "direct": 16,
+      "korean_direct": 16,
+      "cas_named": 10,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "2-Propanol",
+          "url": "http://www.samchun.com/upload/pdf/67630(0).pdf",
+          "detailPath": "/products/e3292d664ba89ca432a91a02.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "에탄올",
+      "cas": "64-17-5",
+      "match": 66,
+      "cas_metadata_hits": 65,
+      "direct": 36,
+      "korean_direct": 35,
+      "cas_named": 51,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Anhydrous Ethanol",
+          "url": "http://www.samchun.com/upload/pdf/Anhydrous Ethanol[원약용].pdf",
+          "detailPath": "/products/a0cc835fb59abc50dc4d241c.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "메탄올",
+      "cas": "67-56-1",
+      "match": 15,
+      "cas_metadata_hits": 10,
+      "direct": 10,
+      "korean_direct": 9,
+      "cas_named": 10,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Methyl alcohol",
+          "url": "http://www.samchun.com/upload/pdf/67561(0).pdf",
+          "detailPath": "/products/1e7a10d1cbd459b05c9fb3eb.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "톨루엔",
+      "cas": "108-88-3",
+      "match": 13,
+      "cas_metadata_hits": 6,
+      "direct": 9,
+      "korean_direct": 9,
+      "cas_named": 5,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Toluene",
+          "url": "http://www.samchun.com/upload/pdf/108883(0).pdf",
+          "detailPath": "/products/882c402a248a8d45dd52d099.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "혼합 크실렌",
+      "cas": "1330-20-7",
+      "match": 12,
+      "cas_metadata_hits": 3,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Xylene",
+          "url": "http://www.samchun.com/upload/pdf/1330207(0).pdf",
+          "detailPath": "/products/a432e64ff2fb3e4dd28a7aab.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "메틸에틸케톤",
+      "cas": "78-93-3",
+      "match": 7,
+      "cas_metadata_hits": 3,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "2-Butanone,>99.0%",
+          "url": "http://www.samchun.com/upload/pdf/78933(0).pdf",
+          "detailPath": "/products/b41929b8e22678f9654a7bef.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "아세트산에틸",
+      "cas": "141-78-6",
+      "match": 6,
+      "cas_metadata_hits": 5,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 5,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Ethyl acetate,>99.5% (GC)",
+          "url": "http://www.samchun.com/upload/pdf/141786(0).pdf",
+          "detailPath": "/products/112f045eb53a1b0d2b852cb3.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "아세트산부틸",
+      "cas": "123-86-4",
+      "match": 6,
+      "cas_metadata_hits": 4,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Butyl acetate 99.5%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=4085&FN=2",
+          "detailPath": "/products/91fc63325b1563f86e109cfc.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "노말헥산",
+      "cas": "110-54-3",
+      "match": 10,
+      "cas_metadata_hits": 11,
+      "direct": 4,
+      "korean_direct": 4,
+      "cas_named": 10,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Hexanes",
+          "url": "http://www.samchun.com/upload/pdf/110543(Hexanes).pdf",
+          "detailPath": "/products/4932cfec3188e78ca63b1cb2.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "노말헵탄",
+      "cas": "142-82-5",
+      "match": 4,
+      "cas_metadata_hits": 5,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "n-Heptane 99%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3353&FN=2",
+          "detailPath": "/products/e3a49106b87f524079acfa24.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "사이클로헥사논",
+      "cas": "108-94-1",
+      "match": 4,
+      "cas_metadata_hits": 4,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Cyclohexanone 99%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3947&FN=2",
+          "detailPath": "/products/78622a3a46fee0c0a1669e40.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "디클로로메탄",
+      "cas": "75-09-2",
+      "match": 6,
+      "cas_metadata_hits": 7,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 6,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Dichloromethane (영업점 문의요망) 99.50% 택배불가",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3329&FN=2",
+          "detailPath": "/products/6796ab9ab85f9caa96b1c374.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "테트라클로로에틸렌",
+      "cas": "127-18-4",
+      "match": 3,
+      "cas_metadata_hits": 3,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Tetrachloroethylene",
+          "url": "http://www.samchun.com/upload/pdf/127184.pdf",
+          "detailPath": "/products/bdcae549ea0f3ad20737e79b.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "메틸이소부틸케톤",
+      "cas": "108-10-1",
+      "match": 2,
+      "cas_metadata_hits": 3,
+      "direct": 1,
+      "korean_direct": 1,
+      "cas_named": 2,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Methyl isobutyl ketone 99.5%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3655&FN=2",
+          "detailPath": "/products/4008afbff88e86a43e9b3861.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "2-부톡시에탄올",
+      "cas": "111-76-2",
+      "match": 2,
+      "cas_metadata_hits": 4,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 2,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "2-Butoxyethanol, 99.0% (=Ethylene glycol monobutyl",
+          "url": "http://www.samchun.com/upload/pdf/111762.pdf",
+          "detailPath": "/products/377ec8a1f2064f596b3250cb.html"
+        }
+      ]
+    },
+    {
+      "group": "전자·표면처리",
+      "label": "프로필렌글리콜 모노메틸에테르",
+      "cas": "107-98-2",
+      "match": 4,
+      "cas_metadata_hits": 4,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Propylene glycol monomethyl ether 98%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3835&FN=2",
+          "detailPath": "/products/201a180a1f04fbbfd132f14a.html"
+        }
+      ]
+    },
+    {
+      "group": "전자·표면처리",
+      "label": "프로필렌글리콜 모노메틸에테르 아세테이트",
+      "cas": "108-65-6",
+      "match": 3,
+      "cas_metadata_hits": 4,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 2,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Propylene glycol monomethyl ether acetate 99.5%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3834&FN=2",
+          "detailPath": "/products/87983656c5f29b4281e7b961.html"
+        }
+      ]
+    },
+    {
+      "group": "전자·표면처리",
+      "label": "N-메틸-2-피롤리돈",
+      "cas": "872-50-4",
+      "match": 3,
+      "cas_metadata_hits": 4,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "1-Methyl-2-pyrrolidinone, 99.0% (=NMP)",
+          "url": "http://www.samchun.com/upload/pdf/872504(0).pdf",
+          "detailPath": "/products/398b58485112f16bb35c27a8.html"
+        }
+      ]
+    },
+    {
+      "group": "전자·표면처리",
+      "label": "N,N-디메틸포름아미드",
+      "cas": "68-12-2",
+      "match": 3,
+      "cas_metadata_hits": 4,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "N,N-Dimethylformamide, 99.0% (GC)",
+          "url": "http://www.samchun.com/upload/pdf/68122.pdf",
+          "detailPath": "/products/9b07cfeec408b3132387de2c.html"
+        }
+      ]
+    },
+    {
+      "group": "공정·열매체",
+      "label": "에틸렌글리콜",
+      "cas": "107-21-1",
+      "match": 6,
+      "cas_metadata_hits": 6,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 6,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Ethylene glycol 99.5%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3270&FN=2",
+          "detailPath": "/products/4594558815f3f1689283e8f0.html"
+        }
+      ]
+    },
+    {
+      "group": "공정·열매체",
+      "label": "프로필렌글리콜",
+      "cas": "57-55-6",
+      "match": 3,
+      "cas_metadata_hits": 2,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 2,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Propylene glycol 99.5%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3457&FN=2",
+          "detailPath": "/products/2614913aa51137957a475a35.html"
+        }
+      ]
+    },
+    {
+      "group": "공정·열매체",
+      "label": "디에틸렌글리콜",
+      "cas": "111-46-6",
+      "match": 4,
+      "cas_metadata_hits": 4,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Diethylene glycol 99%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3512&FN=2",
+          "detailPath": "/products/3688db598a7cce6d59442669.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "아세트산",
+      "cas": "64-19-7",
+      "match": 48,
+      "cas_metadata_hits": 26,
+      "direct": 36,
+      "korean_direct": 36,
+      "cas_named": 25,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Acetic acid, 99.5%",
+          "url": "http://www.samchun.com/upload/pdf/64197(0).pdf",
+          "detailPath": "/products/a6b531fcccea3ab196b06b4d.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "수산화나트륨",
+      "cas": "1310-73-2",
+      "match": 105,
+      "cas_metadata_hits": 90,
+      "direct": 70,
+      "korean_direct": 68,
+      "cas_named": 90,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium hydroxide",
+          "url": "http://www.samchun.com/upload/pdf/1310732(0).pdf",
+          "detailPath": "/products/37672d614ca55a4fe56e6d8f.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "수산화칼륨",
+      "cas": "1310-58-3",
+      "match": 56,
+      "cas_metadata_hits": 38,
+      "direct": 43,
+      "korean_direct": 43,
+      "cas_named": 38,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "potassium hydroxide 85%",
+          "url": "http://www.samchun.com/upload/pdf/1310583(85퍼센트).pdf",
+          "detailPath": "/products/ac1aa10b47542fe9d7737a36.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "염산",
+      "cas": "7647-01-0",
+      "match": 71,
+      "cas_metadata_hits": 55,
+      "direct": 54,
+      "korean_direct": 54,
+      "cas_named": 55,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "예비액(염산 7%)",
+          "url": "http://www.samchun.com/upload/pdf/예비액(7647010)(7percent).pdf",
+          "detailPath": "/products/9bc16fcac6b7cd3e764bff82.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "황산",
+      "cas": "7664-93-9",
+      "match": 85,
+      "cas_metadata_hits": 68,
+      "direct": 56,
+      "korean_direct": 56,
+      "cas_named": 68,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sulfuric acid, 95.0%",
+          "url": "http://www.samchun.com/upload/pdf/7664939[Sulfuric acid 95 percent solution].pdf",
+          "detailPath": "/products/72b52ec483474cdd2d6c7104.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "질산",
+      "cas": "7697-37-2",
+      "match": 29,
+      "cas_metadata_hits": 30,
+      "direct": 22,
+      "korean_direct": 22,
+      "cas_named": 29,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Nitric acid 9% 9%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=4408&FN=2",
+          "detailPath": "/products/de8e1019b2496d6a8afd6a72.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "인산",
+      "cas": "7664-38-2",
+      "match": 22,
+      "cas_metadata_hits": 10,
+      "direct": 18,
+      "korean_direct": 18,
+      "cas_named": 9,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Phosphoric acid 85%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=2764&FN=2",
+          "detailPath": "/products/3218bddaf3d076a9215b66e2.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "구연산",
+      "cas": "77-92-9",
+      "match": 8,
+      "cas_metadata_hits": 4,
+      "direct": 6,
+      "korean_direct": 4,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Citric acid anhydrous 99.5%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3171&FN=2",
+          "detailPath": "/products/971fee7577789777080ef19d.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "탄산나트륨",
+      "cas": "497-19-8",
+      "match": 18,
+      "cas_metadata_hits": 12,
+      "direct": 14,
+      "korean_direct": 14,
+      "cas_named": 12,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Sodium carbonate anhydrous 99%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3938&FN=2",
+          "detailPath": "/products/f99d72efce6490af4771944b.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "탄산수소나트륨",
+      "cas": "144-55-8",
+      "match": 11,
+      "cas_metadata_hits": 5,
+      "direct": 9,
+      "korean_direct": 5,
+      "cas_named": 5,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium bicarbonate, 99.0% (T)",
+          "url": "http://www.samchun.com/upload/pdf/144558(0).pdf",
+          "detailPath": "/products/3bac2441c4382ded8b3064b2.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "차아염소산나트륨",
+      "cas": "7681-52-9",
+      "match": 11,
+      "cas_metadata_hits": 11,
+      "direct": 8,
+      "korean_direct": 7,
+      "cas_named": 9,
+      "sample": [
+        {
+          "company": "대명케미칼",
+          "name": "아비타 (차아염소산나트륨 4~6%)",
+          "url": "https://www.dmchem.co.kr/shop/data/upload/20260420104632_7964.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "과산화수소",
+      "cas": "7722-84-1",
+      "match": 52,
+      "cas_metadata_hits": 14,
+      "direct": 47,
+      "korean_direct": 47,
+      "cas_named": 13,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Hydrogen peroxide, 30%",
+          "url": "http://www.samchun.com/upload/pdf/7722841(30percent).pdf",
+          "detailPath": "/products/21f12c963bdbc6b4ade30c46.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "수산화칼슘",
+      "cas": "1305-62-0",
+      "match": 7,
+      "cas_metadata_hits": 7,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 7,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Calcium hydroxide 95%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3325&FN=2",
+          "detailPath": "/products/511293aae03c64aa361b9bab.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "요소",
+      "cas": "57-13-6",
+      "match": 10,
+      "cas_metadata_hits": 3,
+      "direct": 8,
+      "korean_direct": 8,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Urea 98%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3290&FN=2",
+          "detailPath": "/products/a198ac9c4c0fc809497ffa2f.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "메타중아황산나트륨",
+      "cas": "7681-57-4",
+      "match": 4,
+      "cas_metadata_hits": 4,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대명케미칼",
+          "name": "메타중아황산나트륨",
+          "url": "https://www.dmchem.co.kr/shop/data/upload/20210817105346_2174.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "아황산수소나트륨",
+      "cas": "7631-90-5",
+      "match": 3,
+      "cas_metadata_hits": 4,
+      "direct": 1,
+      "korean_direct": 1,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium bisulfite",
+          "url": "http://www.samchun.com/upload/pdf/7631905.pdf",
+          "detailPath": "/products/053ae4f1d8892781178dfd3d.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "아황산나트륨",
+      "cas": "7757-83-7",
+      "match": 4,
+      "cas_metadata_hits": 4,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium sulfite anhydrous",
+          "url": "http://www.samchun.com/upload/pdf/7757837.pdf",
+          "detailPath": "/products/b5160c6fd281de4705fa23bd.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "염화철(III)",
+      "cas": "7705-08-0",
+      "match": 5,
+      "cas_metadata_hits": 4,
+      "direct": 4,
+      "korean_direct": 4,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Iron(III) chloride anhydrous 97%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3710&FN=2",
+          "detailPath": "/products/13b9c17a1f96085f84a1ffb8.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "폴리염화알루미늄",
+      "cas": "1327-41-9",
+      "match": 6,
+      "cas_metadata_hits": 0,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "크로바케미칼",
+          "name": "폴리염화알루미늄 1종",
+          "url": "https://sejenara.co.kr/exec/front/Board/download/?no=34&realname=2018/06/20/4aba6df3905ca6c8b6af0f6ebb7014de.pdf&filename=%ED%8F%90%EC%88%98%EC%95%BD%ED%92%88PAC.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "염화칼슘",
+      "cas": "10043-52-4",
+      "match": 15,
+      "cas_metadata_hits": 4,
+      "direct": 8,
+      "korean_direct": 8,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Calcium chloride anhydrous 93%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3453&FN=2",
+          "detailPath": "/products/4b5c362258a93aa91c72bff9.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "염화나트륨",
+      "cas": "7647-14-5",
+      "match": 20,
+      "cas_metadata_hits": 17,
+      "direct": 14,
+      "korean_direct": 14,
+      "cas_named": 15,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium chloride, 99%",
+          "url": "http://www.samchun.com/upload/pdf/7647145(99percent).pdf",
+          "detailPath": "/products/6a42924883e71e158e4f901c.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "황산알루미늄",
+      "cas": "10043-01-3",
+      "match": 2,
+      "cas_metadata_hits": 1,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 1,
+      "sample": [
+        {
+          "company": "덕산약품",
+          "name": "Aluminium Sulfate Solution",
+          "url": "https://duksan.kr/page/03/msds.php?s_type=B.MSDSItemName&keyword=Aluminium+Sulfate+Solution",
+          "detailPath": "/products/2b36f59006f386f22aa0605c.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "규산나트륨",
+      "cas": "1344-09-8",
+      "match": 8,
+      "cas_metadata_hits": 7,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 7,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium silicate, powder",
+          "url": "http://www.samchun.com/upload/pdf/1344098.pdf",
+          "detailPath": "/products/88435993202b03854222d17f.html"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "산소",
+      "cas": "7782-44-7",
+      "match": 14,
+      "cas_metadata_hits": 0,
+      "direct": 5,
+      "korean_direct": 2,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "태경가스기술",
+          "name": "산소",
+          "url": "http://www.taekyunggnt.co.kr/upload/msds/AA12481-0000000001%20%EC%82%B0%EC%86%8C(OXYGEN_%20COMPRESSED).pdf",
+          "detailPath": "/products/208d22f1023e692daa0a455e.html"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "질소",
+      "cas": "7727-37-9",
+      "match": 16,
+      "cas_metadata_hits": 0,
+      "direct": 8,
+      "korean_direct": 5,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "태경가스기술",
+          "name": "질소",
+          "url": "http://www.taekyunggnt.co.kr/upload/msds/AA12481-0000000003%20%EC%A7%88%EC%86%8C(NITROGEN_%20COMPRESSED).pdf",
+          "detailPath": "/products/e7c125deeab337c283bb5b4a.html"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "아르곤",
+      "cas": "7440-37-1",
+      "match": 13,
+      "cas_metadata_hits": 0,
+      "direct": 5,
+      "korean_direct": 2,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "동해가스산업",
+          "name": "아르곤",
+          "url": "https://www.dhgi.co.kr/scan4/download.php?_file_dir=../scan4/files/&tmp_name=%EC%95%84%EB%A5%B4%EA%B3%A4.pdf&name=%EC%95%84%EB%A5%B4%EA%B3%A4.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "이산화탄소",
+      "cas": "124-38-9",
+      "match": 11,
+      "cas_metadata_hits": 0,
+      "direct": 5,
+      "korean_direct": 2,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "동해가스산업",
+          "name": "이산화탄소",
+          "url": "https://www.dhgi.co.kr/scan4/download.php?_file_dir=../scan4/files/&tmp_name=%EC%9D%B4%EC%82%B0%ED%99%94%ED%83%84%EC%86%8C.pdf&name=%EC%9D%B4%EC%82%B0%ED%99%94%ED%83%84%EC%86%8C.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "헬륨",
+      "cas": "7440-59-7",
+      "match": 11,
+      "cas_metadata_hits": 0,
+      "direct": 6,
+      "korean_direct": 5,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "동해가스산업",
+          "name": "헬륨",
+          "url": "https://www.dhgi.co.kr/scan4/download.php?_file_dir=../scan4/files/&tmp_name=%ED%97%AC%EB%A5%A8.pdf&name=%ED%97%AC%EB%A5%A8.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "수소",
+      "cas": "1333-74-0",
+      "match": 27,
+      "cas_metadata_hits": 0,
+      "direct": 16,
+      "korean_direct": 14,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "태경가스기술",
+          "name": "수소",
+          "url": "http://www.taekyunggnt.co.kr/upload/msds/AA12481-0000000013%20%EC%88%98%EC%86%8C(Hydrogen).pdf",
+          "detailPath": "/products/817ff069beef2cc8dacd3b58.html"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "아세틸렌",
+      "cas": "74-86-2",
+      "match": 8,
+      "cas_metadata_hits": 0,
+      "direct": 2,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "태경가스기술",
+          "name": "아세틸렌",
+          "url": "http://www.taekyunggnt.co.kr/upload/msds/AA12481-0000000008%20%EC%95%84%EC%84%B8%ED%8B%B8%EB%A0%8C(ACETYLENE_dissolved).pdf",
+          "detailPath": "/products/5240cb491258b82b4c5752aa.html"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "프로판",
+      "cas": "74-98-6",
+      "match": 9,
+      "cas_metadata_hits": 0,
+      "direct": 1,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "태경가스기술",
+          "name": "프로판",
+          "url": "http://www.taekyunggnt.co.kr/upload/msds/AA12481-0000000011%20%ED%94%84%EB%A1%9C%ED%8C%90(Propane).pdf",
+          "detailPath": "/products/450b4daea7a05321d6db22e3.html"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "노말부탄",
+      "cas": "106-97-8",
+      "match": 4,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "SK에너지",
+          "name": "Butane",
+          "url": "https://hi-chems.skinnovation.com/Programs/HiChems/Popup/OpenMsdsList.aspx?P_SITECODE=10&P_GUBUN=01",
+          "detailPath": "/products/66ac436422553d8bf3e4de52.html"
+        }
+      ]
+    },
+    {
+      "group": "산업가스",
+      "label": "암모니아",
+      "cas": "7664-41-7",
+      "match": 1,
+      "cas_metadata_hits": 0,
+      "direct": 1,
+      "korean_direct": 1,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "남해화학",
+          "name": "암모니아",
+          "url": "https://www.nhchem.co.kr/common/file/NCC_%EC%95%94%EB%AA%A8%EB%8B%88%EC%95%84_MSDS_KR.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "암모니아수",
+      "cas": "1336-21-6",
+      "match": 13,
+      "cas_metadata_hits": 12,
+      "direct": 13,
+      "korean_direct": 12,
+      "cas_named": 5,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Ammonium hydroxide (하절기 택배불가) (영업점 문의요망) 25~28% 택배불가",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3755&FN=2",
+          "detailPath": "/products/38ee7b4c2f10913453bd0b0a.html"
+        }
+      ]
+    },
+    {
+      "group": "냉매",
+      "label": "R-134a",
+      "cas": "811-97-2",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "냉매",
+      "label": "R-32",
+      "cas": "75-10-5",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "냉매",
+      "label": "R-410A",
+      "cas": "",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "냉매",
+      "label": "R-407C",
+      "cas": "",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "냉매",
+      "label": "R-404A",
+      "cas": "",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "냉매",
+      "label": "R-507A",
+      "cas": "",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "냉매",
+      "label": "R-1234yf",
+      "cas": "754-12-1",
+      "match": 1,
+      "cas_metadata_hits": 0,
+      "direct": 1,
+      "korean_direct": 1,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "한국석유공업",
+          "name": "Solstice yf 냉매 (R-1234yf)",
+          "url": "https://www.koreapetroleum.com/wp-content/uploads/2023/07/1234yf-MSDS.pdf"
+        }
+      ]
+    },
+    {
+      "group": "냉매",
+      "label": "R-1234ze(E)",
+      "cas": "29118-24-9",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "식별 별도",
+      "label": "용접 차폐 혼합가스",
+      "cas": "",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "식별 별도",
+      "label": "수용성 금속가공유",
+      "cas": "",
+      "match": 18,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "크레텍",
+          "name": "[한일루켐] 수용성절삭유 W-201",
+          "url": "https://www.cretec.kr/mobile/customer/fileboard_view.jsp?itemCd=2265873",
+          "detailPath": "/products/719eb29e87bb18ae70aa7949.html"
+        }
+      ]
+    },
+    {
+      "group": "식별 별도",
+      "label": "유압작동유",
+      "cas": "",
+      "match": 37,
+      "cas_metadata_hits": 0,
+      "direct": 31,
+      "korean_direct": 31,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "GS칼텍스 Kixx",
+          "name": "고점도지수 유압작동유 32",
+          "url": "https://www.kixxoil.com/files/MSDS_%EA%B3%A0%EC%A0%90%EB%8F%84%EC%A7%80%EC%88%98%20%EC%9C%A0%EC%95%95%EC%9E%91%EB%8F%99%EC%9C%A0%2032_ko_0.0.pdf",
+          "detailPath": "/products/8c08b02f019c81f51f6b05bb.html"
+        }
+      ]
+    },
+    {
+      "group": "식별 별도",
+      "label": "냉각수·부동액",
+      "cas": "",
+      "match": 15,
+      "cas_metadata_hits": 0,
+      "direct": 8,
+      "korean_direct": 6,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "에이원케미칼",
+          "name": "프리믹스 부동액",
+          "url": "https://www.aonechem.co.kr/manager/support/download.php?file1=%EB%B6%80%EB%8F%99%EC%95%A1%28%ED%94%84%EB%A6%AC%EB%AF%B9%EC%8A%A4_%EC%9D%BC%EB%B0%98%29_MSDS_20251201_1767764668_226.pdf&f_folder=2026&fileName=%EB%B6%80%EB%8F%99%EC%95%A1%28%ED%94%84%EB%A6%AC%EB%AF%B9%EC%8A%A4_%EC%9D%BC%EB%B0%98%29%20MSDS_20251201.pdf"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "탄산디메틸",
+      "cas": "616-38-6",
+      "match": 3,
+      "cas_metadata_hits": 3,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Dimethyl carbonate 99.5%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3688&FN=2",
+          "detailPath": "/products/d52475695f3c1d5dbf44e8fd.html"
+        }
+      ]
+    },
+    {
+      "group": "세척·용제",
+      "label": "디메틸에테르",
+      "cas": "115-10-6",
+      "match": 0,
+      "cas_metadata_hits": 0,
+      "direct": 0,
+      "korean_direct": 0,
+      "cas_named": 0,
+      "sample": []
+    },
+    {
+      "group": "전자·표면처리",
+      "label": "에틸벤젠",
+      "cas": "100-41-4",
+      "match": 4,
+      "cas_metadata_hits": 2,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 2,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Ethylbenzene 99%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=4432&FN=2",
+          "detailPath": "/products/2e18c292b9b5e56fcfd76c62.html"
+        }
+      ]
+    },
+    {
+      "group": "전자·표면처리",
+      "label": "탄산프로필렌",
+      "cas": "108-32-7",
+      "match": 4,
+      "cas_metadata_hits": 3,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Propylene carbonate",
+          "url": "http://www.samchun.com/upload/pdf/108327.pdf",
+          "detailPath": "/products/52e54dc75e30f911ebf1b799.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "메타규산나트륨",
+      "cas": "6834-92-0",
+      "match": 4,
+      "cas_metadata_hits": 2,
+      "direct": 4,
+      "korean_direct": 4,
+      "cas_named": 2,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium metasilicate",
+          "url": "http://www.samchun.com/upload/pdf/6834920.pdf",
+          "detailPath": "/products/56e40aa6cdedd5e822142b65.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "인산삼나트륨",
+      "cas": "7601-54-9",
+      "match": 4,
+      "cas_metadata_hits": 1,
+      "direct": 4,
+      "korean_direct": 4,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "대명케미칼",
+          "name": "제3인산나트륨 무수",
+          "url": "https://www.dmchem.co.kr/shop/data/upload/20230316145016_2987.pdf"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "글루콘산나트륨",
+      "cas": "527-07-1",
+      "match": 3,
+      "cas_metadata_hits": 3,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Sodium gluconate 98~102%",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3992&FN=2",
+          "detailPath": "/products/60073912fb64928b2cd7aeb5.html"
+        }
+      ]
+    },
+    {
+      "group": "산·알칼리·수처리",
+      "label": "아세트산나트륨",
+      "cas": "127-09-3",
+      "match": 4,
+      "cas_metadata_hits": 3,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 3,
+      "sample": [
+        {
+          "company": "삼전",
+          "name": "Sodium acetate, anhydrous",
+          "url": "http://www.samchun.com/upload/pdf/127093.pdf",
+          "detailPath": "/products/3b6dcd8113f8c1c90c6dfb2d.html"
+        }
+      ]
+    },
+    {
+      "group": "표면처리 원료",
+      "label": "염화아연",
+      "cas": "7646-85-7",
+      "match": 7,
+      "cas_metadata_hits": 6,
+      "direct": 6,
+      "korean_direct": 6,
+      "cas_named": 6,
+      "sample": [
+        {
+          "company": "대명케미칼",
+          "name": "염화아연",
+          "url": "https://www.dmchem.co.kr/shop/data/upload/20260421172656_8039.pdf"
+        }
+      ]
+    },
+    {
+      "group": "표면처리 원료",
+      "label": "황산구리 오수화물",
+      "cas": "7758-99-8",
+      "match": 3,
+      "cas_metadata_hits": 6,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 2,
+      "sample": [
+        {
+          "company": "대명케미칼",
+          "name": "황산구리(II) 오수화물",
+          "url": "https://www.dmchem.co.kr/shop/data/upload/20260420103500_811.pdf"
+        }
+      ]
+    },
+    {
+      "group": "표면처리 원료",
+      "label": "황산니켈 육수화물",
+      "cas": "10101-97-0",
+      "match": 4,
+      "cas_metadata_hits": 3,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 1,
+      "sample": [
+        {
+          "company": "덕산약품",
+          "name": "Nickel Sulfate hexahydrate",
+          "url": "https://duksan.kr/page/03/msds.php?s_type=B.MSDSItemName&keyword=Nickel+Sulfate+hexahydrate",
+          "detailPath": "/products/80629c1cfae081219417bcc5.html"
+        }
+      ]
+    },
+    {
+      "group": "분체·건설",
+      "label": "석영",
+      "cas": "14808-60-7",
+      "match": 2,
+      "cas_metadata_hits": 4,
+      "direct": 2,
+      "korean_direct": 2,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "씨카코리아",
+          "name": "Silica Sand 4",
+          "url": "https://kor.sika.com/dam/dms/kr01/8/MSDS_Silica%20Sand%204_KR_240919_AA09999-0000000159.pdf",
+          "detailPath": "/products/fe70f39e6c24e8c353ccd9d0.html"
+        }
+      ]
+    },
+    {
+      "group": "분체·건설",
+      "label": "무정형 실리카",
+      "cas": "7631-86-9",
+      "match": 4,
+      "cas_metadata_hits": 13,
+      "direct": 3,
+      "korean_direct": 3,
+      "cas_named": 4,
+      "sample": [
+        {
+          "company": "대정화금",
+          "name": "Silicon dioxide",
+          "url": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3670&FN=2",
+          "detailPath": "/products/24141878dbb221667055faaa.html"
+        }
+      ]
+    },
+    {
+      "group": "분체·건설",
+      "label": "포틀랜드시멘트",
+      "cas": "65997-15-1",
+      "match": 8,
+      "cas_metadata_hits": 0,
+      "direct": 8,
+      "korean_direct": 8,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "한일시멘트",
+          "name": "포틀랜드시멘트 1종",
+          "url": "https://www.hanilcement.com/hanil_inc/lib/download_data.php?filename=A20260630095343_5.pdf",
+          "detailPath": "/products/d0f78eb2a923e07e8235238e.html"
+        }
+      ]
+    },
+    {
+      "group": "식별 별도",
+      "label": "용접봉·용접와이어",
+      "cas": "",
+      "match": 19,
+      "cas_metadata_hits": 0,
+      "direct": 1,
+      "korean_direct": 1,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "유한산업",
+          "name": "PVC 용접봉",
+          "url": "https://exsotool.com/bbs/board.php?bo_table=free&wr_id=163"
+        }
+      ]
+    },
+    {
+      "group": "식별 별도",
+      "label": "에폭시 주제·경화제",
+      "cas": "",
+      "match": 10,
+      "cas_metadata_hits": 0,
+      "direct": 7,
+      "korean_direct": 7,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "MG Chemicals",
+          "name": "8320-B 에폭시 경화제",
+          "url": "https://mgchemicals.com/downloads/msds/07%20Korean%20Korea%20SDS/sds-8320-part-b%20ko%20kor.pdf"
+        }
+      ]
+    },
+    {
+      "group": "식별 별도",
+      "label": "세척제·탈지제 제품",
+      "cas": "",
+      "match": 13,
+      "cas_metadata_hits": 0,
+      "direct": 5,
+      "korean_direct": 5,
+      "cas_named": 0,
+      "sample": [
+        {
+          "company": "옥토랄 (Octoral)",
+          "name": "TD80 옥토베이스에코 탈지제",
+          "url": "https://sds.octoral.com/en/download_document/KR-kr/311103/file.pdf",
+          "detailPath": "/products/9c4bfce6c271c54ba76405bb.html"
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "cooltech_verified": [
+      {
+        "code": "R-508B",
+        "name": "R-508B",
+        "url": "https://cooltech.kr/msds/r-508b.pdf",
+        "origin": "https://cooltech.kr/msds/",
+        "supplier": "주식회사 쿨텍",
+        "language": "ko",
+        "country": "KR",
+        "cas": "",
+        "issue_date": "2017-04",
+        "date": "",
+        "submission": "AA03965-0000000011",
+        "status": "공급사 공개 국문 원본 직접 열람",
+        "notes": "최종 개정일 표기 미확인; 등록 전 최신본 대조"
+      },
+      {
+        "code": "R-507",
+        "name": "R-507",
+        "url": "https://cooltech.kr/msds/r-507.pdf",
+        "origin": "https://cooltech.kr/msds/",
+        "supplier": "주식회사 쿨텍",
+        "language": "ko",
+        "country": "KR",
+        "cas": "",
+        "issue_date": "2020-04-13",
+        "date": "",
+        "submission": "",
+        "status": "공급사 공개 국문 원본 직접 열람",
+        "notes": "최종 개정일 표기 미확인; 등록 전 최신본 대조"
+      },
+      {
+        "code": "R-410A",
+        "name": "R-410A",
+        "url": "https://cooltech.kr/msds/r-410a.pdf",
+        "origin": "https://cooltech.kr/msds/",
+        "supplier": "주식회사 쿨텍",
+        "language": "ko",
+        "country": "KR",
+        "cas": "",
+        "issue_date": "2020-04-13",
+        "date": "",
+        "submission": "",
+        "status": "공급사 공개 국문 원본 직접 열람",
+        "notes": "최종 개정일 표기 미확인; 등록 전 최신본 대조"
+      },
+      {
+        "code": "R-32",
+        "name": "R-32",
+        "url": "https://cooltech.kr/msds/r-32.pdf",
+        "origin": "https://cooltech.kr/msds/",
+        "supplier": "주식회사 쿨텍",
+        "language": "ko",
+        "country": "KR",
+        "cas": "75-10-5",
+        "issue_date": "2022-01-21",
+        "date": "",
+        "submission": "",
+        "status": "공급사 공개 국문 원본 직접 열람",
+        "notes": "최종 개정일 표기 미확인; 등록 전 최신본 대조"
+      },
+      {
+        "code": "R-134A",
+        "name": "R-134A",
+        "url": "https://cooltech.kr/msds/r-134a.pdf",
+        "origin": "https://cooltech.kr/msds/",
+        "supplier": "주식회사 쿨텍",
+        "language": "ko",
+        "country": "KR",
+        "cas": "811-97-2",
+        "issue_date": "2020-04-13",
+        "date": "",
+        "submission": "",
+        "status": "공급사 공개 국문 원본 직접 열람",
+        "notes": "최종 개정일 표기 미확인; 등록 전 최신본 대조"
+      }
+    ],
+    "other_findings": {
+      "R-404A": [
+        "공급사 PDF 링크 발견 / 원문 응답 대기",
+        "https://cooltech.kr/msds/r-404a.pdf"
+      ],
+      "R-407C": [
+        "공급사 PDF 링크 발견 / 원문 응답 대기",
+        "https://cooltech.kr/msds/r-407c.pdf"
+      ],
+      "R-1234ze(E)": [
+        "국내 공급사 국문 원본 추가 탐색",
+        ""
+      ],
+      "디메틸에테르": [
+        "국내 공급사 국문 원본 추가 탐색",
+        "https://www.kosha.or.kr/oshri/professionalBusiness/occupationalDiseaseReferenceRoom.do?articleNo=406397&attachNo=227082&mode=download#page=46"
+      ],
+      "용접 차폐 혼합가스": [
+        "혼합비·공급사별 원본 추가 탐색",
+        "https://kr.airliquide.com/argon"
+      ],
+      "황산알루미늄": [
+        "공식 게시글은 기등록. 직접 PDF로 연결 가능한지 추가 확인",
+        "https://msdsmoa.com/manufacturer-hankyung-chemical.html"
+      ],
+      "수용성 금속가공유": [
+        "공급사 제품별 게시글은 기등록. 직접 PDF 라벨·별칭 연결 보강",
+        "https://samyukoil.co.kr/21/?bmode=view&idx=162963280"
+      ],
+      "석영": [
+        "제품명 별칭 구분 필요: Quartz 윤활유는 석영 아님. 규사 제품을 별도 대조",
+        "https://kor.sika.com/dms/getdocument.get/8ab20f88-a3fc-4b01-b9b6-f2f12e6e493e/MSDS_Silica%20Sand%204_KR_240919_AA09999-0000000159.pdf"
+      ]
+    },
+    "usage_basis": "공단 세척제 조사·작업환경측정 안내와 현장용 공급사 품목을 합친 우선 점검 표본. 전국 사용량 순위 아님.",
+    "scope": "검색 자산과 상세 색인에서의 추정. 일치 공급자·농도·성분·혼합비 제품별 최신판 별도 확인.",
+    "hksg": [
+      {
+        "name": "질소(N2) Nitrogen",
+        "code": "7727-37-9",
+        "cas": "7727-37-9",
+        "submission": "AA01650-0000000003",
+        "date": "2026-04-20",
+        "supplier": "한국특수가스(주)",
+        "company": "한국특수가스",
+        "language": "ko",
+        "country": "KR",
+        "url": "https://hksg.co.kr/site/download.asp?bid=1&file=%EC%A7%88%EC%86%8C%28N2%29_%ED%95%9C%EA%B5%AD%ED%8A%B9%EC%88%98%EA%B0%80%EC%8A%A4.pdf",
+        "origin": "https://hksg.co.kr/kr/sub/notice/view.asp?b_idx=1603&bid=3&page=1&s_keyword=&s_type=",
+        "path": "products/820a718d7771b6ccf7a0d30e.html",
+        "maker": "/manufacturer-korea-special-gas.html",
+        "needs_maker_archive": true,
+        "status": "audited_new_supplier_original_not_in_cumulative_install_count"
+      },
+      {
+        "key": "oxygen",
+        "url": "https://hksg.co.kr/site/download.asp?bid=1&file=%EC%82%B0%EC%86%8C%28O2%29_%ED%95%9C%EA%B5%AD%ED%8A%B9%EC%88%98%EA%B0%80%EC%8A%A4.pdf",
+        "reason": "HTTPSConnectionPool(host='hksg.co.kr', port=443): Read timed out. (read timeout=10)"
+      },
+      {
+        "name": "아르곤(Ar) Argon",
+        "code": "7440-37-1",
+        "cas": "7440-37-1",
+        "submission": "AA01650-0000000004",
+        "date": "2026-04-20",
+        "supplier": "한국특수가스(주)",
+        "company": "한국특수가스",
+        "language": "ko",
+        "country": "KR",
+        "url": "https://hksg.co.kr/site/download.asp?bid=1&file=%EC%95%84%EB%A5%B4%EA%B3%A4%28Ar%29_%ED%95%9C%EA%B5%AD%ED%8A%B9%EC%88%98%EA%B0%80%EC%8A%A4.pdf",
+        "origin": "https://hksg.co.kr/kr/sub/notice/view.asp?b_idx=1600&bid=3&page=1&s_keyword=&s_type=",
+        "path": "products/89e267976e6ce27f09298e93.html",
+        "maker": "/manufacturer-korea-special-gas.html",
+        "needs_maker_archive": true,
+        "status": "audited_new_supplier_original_not_in_cumulative_install_count"
+      }
+    ]
+  },
+  "scope_note": "Prioritized 86 substances and product groups, not a national usage ranking or exhaustive census. Public index matches and candidate PDF labels, not a substitute for verifying the actual grade and local supplier."
+}
