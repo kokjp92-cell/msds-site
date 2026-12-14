@@ -1,3 +1,8 @@
+# Public sitemap split verified, 2026-12-15 08:41 KST
+
+- Owner ran the command and received APPLIED. Fresh direct GET confirmed sitemap.xml and all four child URLs HTTP 200 with expected XML SHA256, 49,784 unique URLs, homepage and robots.txt exact unchanged SHA256. Counts: 374 + 20,000 + 20,000 + 9,410. Owner notified Sentinel_cbb6268ad7c881919fbaabc5d664603a; skip repeat passive verification notice.
+- Future catalogue releases must use sitemapindex-aware generation (see rollout immediately below). Search engine ingestion or ranking not claimed.
+
 # Sitemap split ready; owner execution pending (2026-12-15 08:40 KST)
 - Tested launcher `dot-patches/apply-msds-sitemap-split.py` @ `a94910e0278f834cd4814cee43f13253ba0121d5`, SHA256 `0ff8f10f6e3754381edc21d3ede55d319480ef3970a04e3c08866a8e3d458615`. Delivered in owner ChatGPT Sentinel_78591d2141a08191aea6bf96218f0167. Original 49,784 identical URL records kept, 374 in sitemap-pages.xml, 20,000 each in sitemap-products-001.xml and -002.xml, 9,410 in -003.xml. robots.txt, homepage and all product URLs untouched. Old sitemap saved outside document root before replacement; new child files before atomic index swap. Fresh pinned download, dry run, apply, HTTP coverage, already-applied, modified source and child collision tested.
 - Expected public index SHA256 `f193e166ea98751428f2b640130c92a7d51282a72e8d6d51a7e0c20e14b3dda0`; compare all four hashes against script EXPECTED_PARTS and totals via fresh public GET. Original index file URL persists. No production changes by Dot.
