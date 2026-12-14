@@ -1,0 +1,201 @@
+{
+  "live_count": 46693,
+  "prior_tested_new": 100,
+  "new": [
+    {
+      "name": "TEGO® Dispers 760 W",
+      "company": "에보닉코리아",
+      "url": "https://msds.evonik.com/0000515984_99094216_1072_SDS_KR_KO_V1.5.pdf",
+      "origin": "https://sds.evonik.com/msds-list/index.html?channel=tego",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "(주)에보닉코리아",
+      "supplier_role": "원문 국내 공급자",
+      "docid": "0000515984",
+      "submission": "",
+      "date": "2025-12-09",
+      "issue_date": "2021-01-04",
+      "version": "1.5",
+      "maker": "/manufacturer-evonik-korea.html"
+    },
+    {
+      "name": "TEGO® Rad 2500",
+      "company": "에보닉코리아",
+      "url": "https://msds.evonik.com/0000477884_99093711_1072_SDS_KR_KO_V1.3.pdf",
+      "origin": "https://sds.evonik.com/msds-list/index.html?channel=tego",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "(주)에보닉코리아",
+      "supplier_role": "원문 국내 공급자",
+      "docid": "0000477884",
+      "submission": "AA00096-9904711201",
+      "date": "2025-09-19",
+      "issue_date": "2020-04-03",
+      "version": "1.3",
+      "maker": "/manufacturer-evonik-korea.html"
+    },
+    {
+      "name": "TEGO® Foamex 2",
+      "company": "에보닉코리아",
+      "url": "https://msds.evonik.com/0000111921_99141474_1072_SDS_KR_KO_V1.0.pdf",
+      "origin": "https://sds.evonik.com/msds-list/index.html?channel=tego",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "(주)에보닉코리아",
+      "supplier_role": "원문 국내 공급자",
+      "docid": "0000111921",
+      "submission": "",
+      "date": "2023-03-13",
+      "issue_date": "2023-03-13",
+      "version": "1.0",
+      "maker": "/manufacturer-evonik-korea.html"
+    },
+    {
+      "name": "TEGO® Airex 904 W",
+      "company": "에보닉코리아",
+      "url": "https://msds.evonik.com/0000454219_99094483_1072_SDS_KR_KO_V1.1.pdf",
+      "origin": "https://sds.evonik.com/msds-list/index.html?channel=tego",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "(주)에보닉코리아",
+      "supplier_role": "원문 국내 공급자",
+      "docid": "0000454219",
+      "submission": "",
+      "date": "2025-08-06",
+      "issue_date": "2025-01-15",
+      "version": "1.1",
+      "maker": "/manufacturer-evonik-korea.html"
+    },
+    {
+      "name": "TEGO® Glide 407",
+      "company": "에보닉코리아",
+      "url": "https://msds.evonik.com/0000148233_99139682_1072_SDS_KR_KO_V1.1.pdf",
+      "origin": "https://sds.evonik.com/msds-list/index.html?channel=tego",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "(주)에보닉코리아",
+      "supplier_role": "원문 국내 공급자",
+      "docid": "0000148233",
+      "submission": "AA00096-9913941401",
+      "date": "2021-04-16",
+      "issue_date": "2021-02-08",
+      "version": "1.1",
+      "maker": "/manufacturer-evonik-korea.html"
+    },
+    {
+      "name": "TEGO® Airex 900",
+      "company": "에보닉코리아",
+      "url": "https://msds.evonik.com/0000459218_99094087_1072_SDS_KR_KO_V1.2.pdf",
+      "origin": "https://sds.evonik.com/msds-list/index.html?channel=tego",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "(주)에보닉코리아",
+      "supplier_role": "원문 국내 공급자",
+      "docid": "0000459218",
+      "submission": "AA00096-9909734301",
+      "date": "2025-08-20",
+      "issue_date": "2020-09-21",
+      "version": "1.2",
+      "maker": "/manufacturer-evonik-korea.html"
+    },
+    {
+      "name": "TEGO® Wet 270",
+      "company": "에보닉코리아",
+      "url": "https://msds.evonik.com/0000424048_99133704_4632_SDS_KR_KO_V1.3.pdf",
+      "origin": "https://sds.evonik.com/msds-list/index.html?channel=tego",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "(주)에보닉코리아",
+      "supplier_role": "원문 국내 공급자",
+      "docid": "0000424048",
+      "submission": "AA00096-9904932601",
+      "date": "2025-05-07",
+      "issue_date": "2019-11-20",
+      "version": "1.3",
+      "maker": "/manufacturer-evonik-korea.html"
+    },
+    {
+      "name": "BYK-3933 P",
+      "company": "비와이케이코리아",
+      "url": "https://www.byk.com/de/service/regulatory-affairs/ghs-sdb?ai%5Bb_rbdownload%5D=download&ai%5Bb_rbmedia%5D=77394",
+      "origin": "https://www.byk.com/ko/service/regulatory-affairs/ghs-sds",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "비와이케이코리아유한회사",
+      "supplier_role": "원문 국내 공급자",
+      "foreign_supplier": "BYK-Chemie GmbH",
+      "docid": "77394",
+      "code": "000000000000146790",
+      "submission": "AA01502-8610680191",
+      "date": "2026-09-07",
+      "issue_date": "2020-12-03",
+      "version": "2.2",
+      "maker": "/manufacturer-byk-korea.html"
+    },
+    {
+      "name": "BYK-4511",
+      "company": "비와이케이코리아",
+      "url": "https://www.byk.com/de/service/regulatory-affairs/ghs-sdb?ai%5Bb_rbdownload%5D=download&ai%5Bb_rbmedia%5D=77533",
+      "origin": "https://www.byk.com/ko/service/regulatory-affairs/ghs-sds",
+      "language": "ko",
+      "country": "KR",
+      "supplier": "비와이케이코리아유한회사",
+      "supplier_role": "원문 국내 공급자",
+      "foreign_supplier": "BYK-Chemie GmbH",
+      "docid": "77533",
+      "code": "000000000000123886",
+      "submission": "AA01502-7093634452",
+      "date": "2026-09-14",
+      "issue_date": "2022-10-04",
+      "version": "2.1",
+      "maker": "/manufacturer-byk-korea.html"
+    }
+  ],
+  "held": [
+    [
+      "TEGO® Wet 580 Terra",
+      "Manufacturer labels this SDS SAMPLE ONLY"
+    ],
+    [
+      "TEGO® Addbond LTK",
+      "Manufacturer labels this SDS SAMPLE ONLY"
+    ],
+    [
+      "0000163490_99121523_1072_SDS_KR_KO_V1.0.txt",
+      "Missing original Korean §1, version or dates"
+    ],
+    [
+      "BYK-370",
+      "Matched live or staged title, number or official link"
+    ],
+    [
+      "BYK-UV 3505",
+      "Matched live or staged title, number or official link"
+    ],
+    [
+      "BYK-MAX AS 4170",
+      "Matched live or staged title, number or official link"
+    ],
+    [
+      "BYK-P 9928",
+      "Matched live or staged title, number or official link"
+    ],
+    [
+      "BYK-377",
+      "Matched live or staged title, number or official link"
+    ],
+    [
+      "BYK-361 N",
+      "Matched live or staged title, number or official link"
+    ],
+    [
+      "BYKETOL-OK",
+      "Matched live or staged title, number or official link"
+    ],
+    [
+      "AQUACER 2500",
+      "Matched live or staged title, number or official link"
+    ]
+  ],
+  "scope": "Checked official Korean §1 and first-page revision/identity from independent suppliers after Daikin source returned HTTP 503. No live deployment; newly verified rows are not included in the 100 package."
+}
