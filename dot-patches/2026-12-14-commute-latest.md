@@ -1,3 +1,7 @@
+# Public unified 26-page release verified (2026-12-15 08:59 KST)
+
+Owner terminal confirmed APPLIED all 26. Fresh uncached HTTPS validated 32/32 expected hashes: all 26 detail pages, two manufacturer archives, homepage, new active search asset, unchanged sitemap index and robots.txt. Both unsafe or unconfirmed direct downloads now lead to clear official lookup labels in all three public surfaces. No catalogue count or product/canonical URL change. Owner notified Sentinel_f38cc6baf830819196f96e6159e05196; skip duplicate passive notices for this or the older 13-page release.
+
 # Unified 26-page SDS selection and download correction sent; owner execution pending
 
 - This release **supersedes the previously sent 13-page instructions** (also suppress the previous one-time verification notification, whether or not those 13 are later present). Owner command sent Sentinel_01ac9dd511c88191949c25d86d06d5c0; linked Activity item 9745cb701959cacc5b724be9777e3430859a424514633791034be720e1a0721c~TaskItem_be4460b2d63c8196863fdaa9eb0f66b8. All original 13 included, plus 11 verified OCI/OKONG pages (caustic soda 25/33/50, HCl 30/35, EP930 tile/stone base/hardener, EP935A/B), plus 2 uncertain/incorrect download paths.
