@@ -1,0 +1,7 @@
+# 15:10 KST batch (checkpoint 15:18 KST)
+
+- Live: 160 new verified records today; site total 45,871. Search/source patch bbfef8650ddee844ea53b9802f037eb2ce557940 applied and checked live; active asset home-search-dc414506214b.js. Do not overwrite corrected Loctite 401/KCC behavior.
+- Staged only: 48 further official Korean original PDFs validated, stable detail URLs and original references, 19 Octoral + 19 DeBeer + 10 Würth. Cumulative verified 208, live remains 160 new. Omit these from any later set using the manifest in ROWS.
+- Pinned deploy source: b72fbc4b2ffe8e5113cc37e246178b4558887a03 dot-patches/apply-korean-sds-delta-48.py SHA256 a84d7da6fbb69e791201f4ed90a94b86308a72fa50ae7755fc870efc6309180e. Tested dry-run, apply, idempotence, all 48 searches, 48 exact canonical detail URLs and additive sitemap in both exact 45,871 snapshots (before and after search improvements, including the manufacturer directory change). On a different base regenerate safely, do not force. This is staged for consolidated deployment, not delivered for separate deployment.
+- Candidate-only official Würth additional index: 60e59b9f970b579787d2a2eccd017c41784d7674 dot-patches/2026-12-14-wuerth-index-44-additional.json. One 503 from Würth and one from shared auto SDS provider; stopped that pass. Do not assume remaining index entries valid Korean exact-grade PDFs. Resume where available at later wake, or choose independent official sources, paced and deduped.
+- Consolidated catalog handoff scheduled at 17:40 KST, deadline 18:00 KST. No routine chat during interim checks. 
