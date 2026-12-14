@@ -1,0 +1,65 @@
+{
+  "new": [
+    {
+      "name": "ZipFloc AN-430",
+      "exact": "ZipFloc AN-430",
+      "company": "대명케미칼",
+      "supplier": "(주)대명케미칼",
+      "supplier_role": "원문 국내 공급자",
+      "priority_group": "수처리 고분자응집제",
+      "code": "AN-430",
+      "url": "https://www.dmchem.co.kr/shop/data/upload/20180905101349_4460.pdf",
+      "origin": "https://www.dmchem.co.kr/shop/goods/goods_view.php?goodsno=285",
+      "docid": "dmchem-zipfloc-an430-20160817",
+      "submission": "",
+      "date": "2016-08-17",
+      "issue_date": "2006-01-02",
+      "version": "2회",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/ec713de9487f1be9b1811726.html",
+      "pdf_sha256": "22c5f11302d7648c6eb5348daf2f62b8c54e6dc25e419aceb37307110411bb66",
+      "note": "공식 상품 페이지에서 직접 연결되는 공개 구판. 최신 공급본이라고 단정하지 않음."
+    }
+  ],
+  "already_indexed": [
+    {
+      "name": "대정화금 황산 알루미늄 14~18 수화물",
+      "date": "2026-05-20",
+      "submission": "AA00948-0000001401",
+      "live_path": "/products/98543b619bd7a10e9bda0aeb.html",
+      "live_original": "https://www.daejungchem.co.kr/api/get_file.php?type=msds&SEQ=3732&FN=2",
+      "alternate": "https://www.daejungchem.co.kr/02_product/search/_get.Dn.php?mSEQ=3732",
+      "reason": "두 공개 PDF의 SHA-256 일치"
+    },
+    {
+      "name": "대명케미칼 AQUAPILL 2",
+      "reason": "동일 URL 및 문서 이미 등재"
+    },
+    {
+      "name": "영진 메타규산나트륨 5수염·9수염",
+      "reason": "동일 PDF가 기존 대명케미칼 상세에도 이미 등재"
+    },
+    {
+      "name": "덕산약품 황산알루미늄 용액",
+      "reason": "공식 조회 경로 이미 등재. 재판매처 PDF는 2018년 개정본으로 교체하지 않음.",
+      "live_path": "/products/2b36f59006f386f22aa0605c.html",
+      "archive": "https://msds.thelabchemical.com/duksan/6006_sds.pdf"
+    }
+  ],
+  "held": [
+    {
+      "name": "해천케미칼 황산알루미늄",
+      "reason": "공개 상품 설명만 확인; 원본 링크 없음",
+      "origin": "https://www.hcchem.co.kr/product/85"
+    },
+    {
+      "name": "에코케미칼",
+      "reason": "정상 요청 HTTP 503, 더 요청하지 않음"
+    }
+  ],
+  "audit_subtotal_previous": 33,
+  "audit_subtotal_now": 34,
+  "existing_revision_candidates_unchanged": 3,
+  "live_count": 46693
+}
