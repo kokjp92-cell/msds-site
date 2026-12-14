@@ -1,3 +1,8 @@
+# Public 49,448 release verified, 2026-12-15 08:30 KST
+
+- Owner applied the consolidated release; terminal confirmed 1,279 new records, 1 link revision, 49,448 total. Fresh uncached public homepage and sitemap matched expected SHA-256 exactly (see release notes immediately below); sitemap has 49,784 unique URLs. KCC Silicone, PACO and Stratasys Korea manufacturer pages opened. Confirmation sent in owner ChatGPT (Sentinel_febf4037b6748191a159108fcb30146f); no repeat deploy or notification needed.
+- Next sizeable release: split sitemap before the 50,000-URL limit.
+
 # Latest 49,448 release sent; owner execution pending
 * User asked at 07:59/08:05 KST to keep finding, requested notification at completion at 08:10 so they could apply, and asked for status at 08:12. **777 newly verified this pass; goal total 1,235 = 458 prior + 777.** Official KCC Silicone search had 799 Korean-market items; 3 skipped as existing, of 796 downloaded/attempted 794 PDFs opened after six normal timeout retries, 2 HTTP failures held outside manifest. **769 new from that source**, 735 with KCC Silicone catalogue identity and 34 legacy KCC. OEM manufacturer and supplier captured separately where the first section identifies them (e.g. TSC or 탑씰 vs KCC실리콘); repacked/customer aliases or older editions not inflated. **8 new PACO Korean abrasive SDS**. Sika's public 485-file catalogue: 460 pre-matches by existing code/link/name, opened other 25, all corresponded to already listed products; not counted. 정우 candidate had no public attachments, 협신 page labelled California Proposition 65, 신일화공 archive already covered sample. No additional count from those.
 * 777 verified rows and their evidence were stored in five checksum-readback manifest shards (no overlaps with earlier 502):
