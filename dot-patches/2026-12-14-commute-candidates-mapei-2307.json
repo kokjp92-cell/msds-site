@@ -1,0 +1,48 @@
+{
+  "source": "https://www.mapei.com/kr/ko/home-page",
+  "new": [
+    {
+      "docid": "5cdf01a263b84be9bc2e7a96d6b80b61",
+      "code": "90459990",
+      "name": "KERAPOXY comp.A",
+      "exact": "KERAPOXY comp.A",
+      "url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_90459990_ko_5cdf01a263b84be9bc2e7a96d6b80b61.pdf?sfvrsn=e7a4b90b_0",
+      "origin": "https://www.mapei.com/kr/ko/home-page",
+      "country": "KR",
+      "language": "ko",
+      "company": "마페이코리아",
+      "supplier": "마페이코리아",
+      "supplier_role": "원문 국내 공급자",
+      "submission": "",
+      "date": "2025-07-18",
+      "version": "2",
+      "path": "products/f0fed897831762587c731b2a.html",
+      "maker": "/manufacturer-mapei-korea.html",
+      "maker_page_verified": false,
+      "needs_maker_archive": true
+    },
+    {
+      "docid": "f1f559be563b4d8dbc964ff47d7e99f1",
+      "code": "9000609",
+      "name": "ADESILEX P8 BIANCO",
+      "exact": "ADESILEX P8 BIANCO",
+      "url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_9000609_ko_f1f559be563b4d8dbc964ff47d7e99f1.pdf?sfvrsn=b3f886e0_0",
+      "origin": "https://www.mapei.com/kr/ko/home-page",
+      "country": "KR",
+      "language": "ko",
+      "company": "마페이코리아",
+      "supplier": "마페이코리아",
+      "supplier_role": "원문 국내 공급자",
+      "submission": "",
+      "date": "2024-03-21",
+      "version": "2",
+      "path": "products/569b4332cde475f4589063d0.html",
+      "maker": "/manufacturer-mapei-korea.html",
+      "maker_page_verified": false,
+      "needs_maker_archive": true
+    }
+  ],
+  "held": [],
+  "total_new": 2,
+  "total_cumulative": 1220
+}
