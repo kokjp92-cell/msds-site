@@ -1,0 +1,5 @@
+# Latest afternoon checkpoint: 29 staged, not deployed
+
+Cumulative patch: `dot-patches/apply-industrial-msds-afternoon-29.py` commit `730e19fba2f798070de4ce1bc73b9b303dcb6d9a`. SHA256 `b6a393e7f11a63443e5947c3600f684257c3aa31f4b77a5262b483a5a66a9443`. Supersedes the 21-record intermediate (its command was never sent). Added 8 official BASF Korean product PDFs (6 Kollisolv grades, 2 Kollidon grades); read actual first pages and checked names and IDs against lazy catalogs and prior entries. Tested all 4 published-relevant starting states and genuine search rendering for all 29; eventual public total 45,740. The patch holds each PDF link and exact metadata in RECORDS. Added product names, IDs and aliases are searchable. Only prior 16-record command was sent to owner; do not give deployment commands during intermediate runs unless asked. Verify live at end and hand off one pinned command.
+
+SNPC official technology page is a portal to manufacturer libraries (e.g. Jotun and CMP); may provide a diverse next batch, but verify supplier's original PDF and compare each against existing catalog. Browser not needed for ordinary lookups or access-gated PDFs.
