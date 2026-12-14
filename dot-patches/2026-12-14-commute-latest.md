@@ -1,3 +1,10 @@
+# Latest validated cumulative owner handoff (not sent)
+At 19:01 KST owner asked to keep searching in the active turn instead of the half-hour automation. Automation is verified PAUSED; do not turn it on or claim uninterrupted background work. No live deployment or unsolicited command while not ready.
+* READY: **100 new + 54 existing Osung PDF link upgrades**. Live last verified 46,693 and expected 46,793 after applying; sitemap 47,090 URLs. Adds 26 Daikin unique Korean original PDFs from the 18:58 manifest above the prior 74 batch. Shared documents counted once with exact source-listed grade aliases from §1. Daikin archive has 51 total newly staged documents. The separate earlier 982-page template correction is NOT included.
+* Commit 0ce250e5183bcc0f6582e6ffd68d7e3ccd17ab2a, file dot-patches/apply-msds-commute-100.py, SHA256 30f732ab6da2bde4dd888bfdeb4162c1659a70ed5235f90b832a39756a9692e0. Twelve applicable pre-74 baseline paths were checked (unchanged or previously sent batches and tested 40/45 variants); verified output hashes, count, directory, archive, 100 details, sitemap, and the generated JS syntax. Local dry run/apply/reapply passed on a reconstructed webroot already on 45 batch. GitHub blob matches tested local file. Prior 74 command had not been sent; do not use new patch blindly on an unexpected live origin.
+* One command when user ready: p=$(mktemp /tmp/msdsmoa-batch.XXXXXX) && curl -fsSL 'https://raw.githubusercontent.com/kokjp92-cell/msds-site/0ce250e5183bcc0f6582e6ffd68d7e3ccd17ab2a/dot-patches/apply-msds-commute-100.py' -o "$p" && printf '%s  %s\n' '30f732ab6da2bde4dd888bfdeb4162c1659a70ed5235f90b832a39756a9692e0' "$p" | sha256sum -c - && sudo python3 "$p" /var/www/msdsmoa --apply
+
+## Previous checkpoint (superseded)
 # Latest validated consolidated handoff (not yet sent)
 At 18:50 KST owner reiterated “쉬지말고 찾자..” Their ongoing research instruction remains active; only explicit stop ends the automation. Research actively when handling their requests and don't imply uninterrupted background processing. No deployment or unsolicited command pending arrival/readiness.
 * **74 new + 54 existing Osung PDF link upgrades**. Live 46,693, expected 46,767 after applying all changes. Includes 25 new Daikin Korea products and 4 new DuPont products beyond the previous 45. The user was most recently told 48 verified, so 26 actually newly confirmed this direct pass. Coverage recorded in manifests 1828, 1852, 1854. The independent prior 982-page template correction is NOT included.
@@ -35,5 +42,6 @@ User at 17:45 KST: "아니 지금 운전 중이야. 집에 갈 때까지 계속 
 * Earlier 8+18 and 13+54 commands should not also be run. If those were run, the new command handles exact states. Run only via owner's Lightsail /var/www/msdsmoa once they are ready; don't ask for credentials.
 * BASF two audited rows: 05adf52b71229e8146af52c54a4fd92f73385083 / dot-patches/2026-12-14-commute-candidates-1749.json. Sungwoon Lubetech supplier listing is public but its attachments answered 403: not verified, do not bypass or retry those. BASF other failed 403 candidates not promoted. Hanwha and Samyuk candidate documents mostly already indexed. Hold old V-240N etc private documents, no publication.
 * Temporary schedule 6b1fac6939fc819182df785f0fe1c1bc: no user messages, first 17:56 KST then 30-minute intervals, total three, stop on user arrival or request. Extend only if explicitly asked. Await possible new verified candidate JSON under the branch. Activity item TaskItem_28d4b70348888196bc422cbe6aa4b6cb.
+
 
 
