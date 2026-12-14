@@ -1,3 +1,11 @@
+# Latest validated consolidated handoff (not yet sent)
+At 18:50 KST owner reiterated “쉬지말고 찾자..” Their ongoing research instruction remains active; only explicit stop ends the automation. Research actively when handling their requests and don't imply uninterrupted background processing. No deployment or unsolicited command pending arrival/readiness.
+* **74 new + 54 existing Osung PDF link upgrades**. Live 46,693, expected 46,767 after applying all changes. Includes 25 new Daikin Korea products and 4 new DuPont products beyond the previous 45. The user was most recently told 48 verified, so 26 actually newly confirmed this direct pass. Coverage recorded in manifests 1828, 1852, 1854. The independent prior 982-page template correction is NOT included.
+* READY commit 72df18dbfe93f771751ceb34f357745f4519ea6f, path dot-patches/apply-msds-commute-74.py, SHA256 46f272bde8cc1b90ebb8d19932395d79d2ef36d64d35e0aee01fde77414cbbad. Reconstructed 12 compatible states from known live/legacy/40/45 variants; exact output hashes, search links, 25-row Daikin manufacturer page, DuPont archive and sitemap (47,064 URLs) checked; JS syntax passed, local dry run/apply/reapply on prior 45 path passed. GitHub blob verified equal to tested local file. The live site was not edited.
+* One command when user is ready: p=$(mktemp /tmp/msdsmoa-batch.XXXXXX) && curl -fsSL 'https://raw.githubusercontent.com/kokjp92-cell/msds-site/72df18dbfe93f771751ceb34f357745f4519ea6f/dot-patches/apply-msds-commute-74.py' -o "$p" && printf '%s  %s\n' '46f272bde8cc1b90ebb8d19932395d79d2ef36d64d35e0aee01fde77414cbbad' "$p" | sha256sum -c - && sudo python3 "$p" /var/www/msdsmoa --apply
+* Next promising source: https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp still has untreated product groups and some shared PDFs. Only count the grades independently visible in section 1 and current official listings; do not count JP-only links or assume each directory row is a unique SDS. Live and staged dedup is essential.
+
+## Previous checkpoint (superseded)
 # Latest cumulative owner handoff (not sent)
 Owner's latest 18:14 KST direction is to keep researching until they explicitly ask to stop. The recurring automation is active, no automatic end; arrival is a handoff condition, not a stop condition. No production edits or unsolicited DMs while not ready.
 
@@ -27,4 +35,5 @@ User at 17:45 KST: "아니 지금 운전 중이야. 집에 갈 때까지 계속 
 * Earlier 8+18 and 13+54 commands should not also be run. If those were run, the new command handles exact states. Run only via owner's Lightsail /var/www/msdsmoa once they are ready; don't ask for credentials.
 * BASF two audited rows: 05adf52b71229e8146af52c54a4fd92f73385083 / dot-patches/2026-12-14-commute-candidates-1749.json. Sungwoon Lubetech supplier listing is public but its attachments answered 403: not verified, do not bypass or retry those. BASF other failed 403 candidates not promoted. Hanwha and Samyuk candidate documents mostly already indexed. Hold old V-240N etc private documents, no publication.
 * Temporary schedule 6b1fac6939fc819182df785f0fe1c1bc: no user messages, first 17:56 KST then 30-minute intervals, total three, stop on user arrival or request. Extend only if explicitly asked. Await possible new verified candidate JSON under the branch. Activity item TaskItem_28d4b70348888196bc422cbe6aa4b6cb.
+
 
