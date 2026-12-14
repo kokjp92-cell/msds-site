@@ -1,0 +1,677 @@
+{
+  "live_count": 46693,
+  "latest_tested_package_new": 74,
+  "new": [
+    {
+      "index_id": 1,
+      "name": "NEW POLYFLON PTFE M-111, 112, 139",
+      "exact": "NEW POLYFLON PTFE M-111, 112, 139",
+      "code": "M-111 / M-112",
+      "confirmed_listed_grades": [
+        "M-111",
+        "M-112"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2026-01-13",
+      "issue_date": "2026-01-13",
+      "version": "1.0",
+      "submission": "AA00632-0000000072",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEW%20POLYFLON%20PTFE%20M-111,%20112,%20139_MSDS_KR_1.0%20(1).pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 2,
+      "name": "POLYFLON PTFE M-12, 18, 18F, 391S, 392, 393",
+      "exact": "POLYFLON PTFE M-12, 18, 18F, 391S, 392, 393",
+      "code": "M-18 / M-392",
+      "confirmed_listed_grades": [
+        "M-18",
+        "M-392"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-05-13",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000058",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/POLYFLON%20PTFE%20M-12,%2018,%2018F,%20391S,%20392,%20393_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 4,
+      "name": "POLYFLON PTFE F-104,201,205,208,302",
+      "exact": "POLYFLON PTFE F-104,201,205,208,302",
+      "code": "F-104 / F-201 / F-205 / F-208 / F-302",
+      "confirmed_listed_grades": [
+        "F-104",
+        "F-201",
+        "F-205",
+        "F-208",
+        "F-302"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "",
+      "issue_date": "2024-01-04",
+      "version": "1.0",
+      "submission": "AA00632-0000000219",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/POLYFLON%20PTFE%20F-104,201,205,208,302_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES, LTD.",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 5,
+      "name": "POLYFLON PTFE F-104U, F-106, F-108, F-121, F-201L",
+      "exact": "POLYFLON PTFE F-104U, F-106, F-108, F-121, F-201L",
+      "code": "F-121",
+      "confirmed_listed_grades": [
+        "F-121"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "",
+      "issue_date": "2024-01-04",
+      "version": "1.0",
+      "submission": "AA00632-0000000220",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/02.%20POLYFLON_PTFE_F104U,_F106,_F108,_F121,_F201L_KR_1.0%20240104.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES, LTD.",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 6,
+      "name": "POLYFLON PTFE D-111",
+      "exact": "POLYFLON PTFE D-111",
+      "code": "D-111",
+      "confirmed_listed_grades": [
+        "D-111"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2023-12-05",
+      "issue_date": "2023-12-05",
+      "version": "1.1",
+      "submission": "AA00632-0000000218",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/POLYFLON%20PTFE%20D-111_MSDS_KR_1.1.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES, LTD.",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 7,
+      "name": "POLYFLON PTFE D-210C",
+      "exact": "POLYFLON PTFE D-210C",
+      "code": "D-210C",
+      "confirmed_listed_grades": [
+        "D-210C"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-02",
+      "issue_date": "2026-08-20",
+      "version": "1.0",
+      "submission": "AA00632-0000000083",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/POLYFLON%20PTFE%20D-210C_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 8,
+      "name": "POLYFLON PTFE D-310",
+      "exact": "POLYFLON PTFE D-310",
+      "code": "D-310",
+      "confirmed_listed_grades": [
+        "D-310"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "",
+      "issue_date": "2022-06-15",
+      "version": "1.0",
+      "submission": "AA00632-0000000108",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/POLYFLON%20PTFE%20D-310_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 9,
+      "name": "NEOFLON PFA AP-201, 202, 210, 220, 230, 201SH, 211SH, 215SH,221SH, 230SH, 231SH",
+      "exact": "NEOFLON PFA AP-201, 202, 210, 220, 230, 201SH, 211SH, 215SH,221SH, 230SH, 231SH",
+      "code": "AP-201 / AP-202 / AP-210 / AP-211SH / AP-221SH / AP-230 / AP-230SH / AP-231SH",
+      "confirmed_listed_grades": [
+        "AP-201",
+        "AP-202",
+        "AP-210",
+        "AP-211SH",
+        "AP-221SH",
+        "AP-230",
+        "AP-230SH",
+        "AP-231SH"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2026-08-06",
+      "issue_date": "2026-08-06",
+      "version": "1.1",
+      "submission": "AA00632-0000000052",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEOFLON%20PFA%20AP-201,%20202,%20210,%20220,%20230,%20201SH,%20211SH,%20215SH,221SH,%20230SH,%20231SH_MSDS_KR_1.1%20(1).pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 10,
+      "name": "NEOFLON PFA AP-230AS, 230ASL",
+      "exact": "NEOFLON PFA AP-230AS, 230ASL",
+      "code": "AP-230AS / AP-230ASL",
+      "confirmed_listed_grades": [
+        "AP-230AS",
+        "AP-230ASL"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2026-08-06",
+      "issue_date": "2026-08-06",
+      "version": "1.2",
+      "submission": "AA00632-0000000078",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEOFLON%20PFA%20AP-230AS,%20230ASL_MSDS_KR_1.2.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 12,
+      "name": "NEOFLON FEP NP-20,NP-21,NP-30,NP-101,NP-120",
+      "exact": "NEOFLON FEP NP-20,NP-21,NP-30,NP-101,NP-120",
+      "code": "NP-120 / NP-20 / NP-30",
+      "confirmed_listed_grades": [
+        "NP-120",
+        "NP-20",
+        "NP-30"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2026-07-31",
+      "issue_date": "2026-07-31",
+      "version": "1.2",
+      "submission": "AA00632-0000000057",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEOFLON%20FEP%20NP-20,NP-21,NP-30,NP-101,NP-120_MSDS_KR_1.2%20(2).pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 13,
+      "name": "NEOFLON FEP NP-3180",
+      "exact": "NEOFLON FEP NP-3180",
+      "code": "NP-3180",
+      "confirmed_listed_grades": [
+        "NP-3180"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-02",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000158",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEOFLON%20FEP%20NP-3180_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 14,
+      "name": "NEOFLON PCTFE M-300H, M-300P, M-300PL, M-400H",
+      "exact": "NEOFLON PCTFE M-300H, M-300P, M-300PL, M-400H",
+      "code": "M-300H / M-400H",
+      "confirmed_listed_grades": [
+        "M-300H",
+        "M-400H"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-07",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000092",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEOFLON%20PCTFE%20M-300H,%20M-300P,%20M-300PL,%20M-400H_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 15,
+      "name": "NEOFLON CPT LP-1000, LP-1030",
+      "exact": "NEOFLON CPT LP-1000, LP-1030",
+      "code": "LP-1000",
+      "confirmed_listed_grades": [
+        "LP-1000"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2026-08-06",
+      "issue_date": "2026-01-13",
+      "version": "1.1",
+      "submission": "AA00632-0000000174",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEOFLON%20CPT%20LP-1000,%20LP-1030_MSDS_KR_1.1%20(1).pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 16,
+      "name": "NEOFLON ETFE EP-521,541, 610, 620",
+      "exact": "NEOFLON ETFE EP-521,541, 610, 620",
+      "code": "EP-521",
+      "confirmed_listed_grades": [
+        "EP-521"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "",
+      "issue_date": "2022-06-15",
+      "version": "1.0",
+      "submission": "AA00632-0000000113",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/NEOFLON%20ETFE%20EP-521,541,%20610,%20620_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 20,
+      "name": "NEOFLON EFEP RP-5000AS",
+      "exact": "NEOFLON EFEP RP-5000AS",
+      "code": "RP-5000AS",
+      "confirmed_listed_grades": [
+        "RP-5000AS"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-22",
+      "issue_date": "2022-06-22",
+      "version": "1.1",
+      "submission": "AA00632-0000000066",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/3.%20NEOFLON%20EFEP%20RP5000AS.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 21,
+      "name": "DAI-EL G-343 G-372 G-373 G-337 G-363 G-C343 G-C372 G-C373",
+      "exact": "DAI-EL G-343 G-372 G-373 G-337 G-363 G-C343 G-C372 G-C373",
+      "code": "G-343 / G-373",
+      "confirmed_listed_grades": [
+        "G-343",
+        "G-373"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2023-08-30",
+      "issue_date": "2023-08-30",
+      "version": "1.1",
+      "submission": "AA00632-0000000213",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-343%20G-372%20G-373%20G-337%20G-363%20G-C343%20G-C372%20G-C373_MSDS_KR_1.1.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN FLUOROCHEMICALS(CHINA)",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 22,
+      "name": "DAI-EL G-381",
+      "exact": "DAI-EL G-381",
+      "code": "G-381",
+      "confirmed_listed_grades": [
+        "G-381"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2021-03-31",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000096",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-381_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 23,
+      "name": "DAI-EL G-383",
+      "exact": "DAI-EL G-383",
+      "code": "G-383",
+      "confirmed_listed_grades": [
+        "G-383"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-22",
+      "issue_date": "2026-08-27",
+      "version": "1.1",
+      "submission": "AA00632-0000000093",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-383_MSDS_KR_1.1.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 24,
+      "name": "DAI-EL G-701,701M,702,703,704,712,742F,751,755,755C,755F,755L,763F",
+      "exact": "DAI-EL G-701,701M,702,703,704,712,742F,751,755,755C,755F,755L,763F",
+      "code": "G-702 / G-751 / G-763F",
+      "confirmed_listed_grades": [
+        "G-702",
+        "G-751",
+        "G-763F"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-02",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000081",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-701,701M,702,703,704,712,742F,751,755,755C,755F,755L,763F_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 25,
+      "name": "DAI-EL G-723F",
+      "exact": "DAI-EL G-723F",
+      "code": "G-723F",
+      "confirmed_listed_grades": [
+        "G-723F"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-15",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000110",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-723F_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 26,
+      "name": "DAI-EL G-7801",
+      "exact": "DAI-EL G-7801",
+      "code": "G-7801",
+      "confirmed_listed_grades": [
+        "G-7801"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2024-09-19",
+      "issue_date": "2024-09-19",
+      "version": "1.1",
+      "submission": "AA00632-0000000249",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-7801_MSDS_KR_1.1.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES, LTD.",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 27,
+      "name": "DAI-EL G-211, 501NK",
+      "exact": "DAI-EL G-211, 501NK",
+      "code": "G-501NK",
+      "confirmed_listed_grades": [
+        "G-501NK"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-23",
+      "issue_date": "2022-06-23",
+      "version": "1.1",
+      "submission": "AA00632-0000000098",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/01.%20DAI-EL%20G211,%20501NK.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 28,
+      "name": "DAI-EL G-557,G-558",
+      "exact": "DAI-EL G-557,G-558",
+      "code": "G-557",
+      "confirmed_listed_grades": [
+        "G-557"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "",
+      "issue_date": "2026-07-22",
+      "version": "1.0",
+      "submission": "AA00632-0000000308",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-557,G-558_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN FLUOROCHEMICALS(CHINA) CO.,LTD",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 29,
+      "name": "DAI-EL G-551,557,558,603,621,671",
+      "exact": "DAI-EL G-551,557,558,603,621,671",
+      "code": "G-558",
+      "confirmed_listed_grades": [
+        "G-558"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-02",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000079",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-551,557,558,603,621,671_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 30,
+      "name": "DAI-EL G-562, G-562K",
+      "exact": "DAI-EL G-562, G-562K",
+      "code": "G-562",
+      "confirmed_listed_grades": [
+        "G-562"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2022-06-02",
+      "issue_date": "2026-08-28",
+      "version": "1.0",
+      "submission": "AA00632-0000000086",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-562,%20G-562K_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "index_id": 32,
+      "name": "DAI-EL G-901,G-902,G-912,G-952,G-962,G-9062,G-9074",
+      "exact": "DAI-EL G-901,G-902,G-912,G-952,G-962,G-9062,G-9074",
+      "code": "G-902 / G-952",
+      "confirmed_listed_grades": [
+        "G-902",
+        "G-952"
+      ],
+      "unconfirmed_listed_grades": [],
+      "date": "2021-03-31",
+      "issue_date": "2026-08-27",
+      "version": "1.0",
+      "submission": "AA00632-0000000250",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/DAI-EL%20G-901,G-902,G-912,G-952,G-962,G-9062,G-9074_MSDS_KR_1.0.pdf",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "company": "다이킨코리아",
+      "maker": "/manufacturer-daikin-korea.html",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "language": "ko",
+      "country": "KR"
+    }
+  ],
+  "held": [
+    [
+      11,
+      [
+        "AP-230SH",
+        "AP-231SH"
+      ],
+      "Same document and revision; listed aliases merged, not counted twice"
+    ],
+    [
+      17,
+      [
+        "EP-610AS"
+      ],
+      "Cannot confirm Korean §1 title and both supplier/manufacturer"
+    ],
+    [
+      18,
+      [
+        "RP-4020"
+      ],
+      "Cannot confirm Korean §1 title and both supplier/manufacturer"
+    ],
+    [
+      19,
+      [
+        "RP-5000"
+      ],
+      "Cannot confirm Korean §1 title and both supplier/manufacturer"
+    ],
+    [
+      31,
+      [
+        "G-621"
+      ],
+      "Alternate revision or identity conflict, held"
+    ],
+    [
+      3,
+      [
+        "M-532"
+      ],
+      "Manufacturer directory PDF returned HTTP 404; not counted"
+    ]
+  ],
+  "range_checked": [
+    1,
+    32
+  ],
+  "counting_rule": "Count each verified unique PDF once; approved grade aliases must appear in §1 and in the public directory.",
+  "checked_at": "2026-12-14T18:58+09:00",
+  "next_pass": "Resume untouched unique PDF URLs on the same official Daikin list after the first 32, beginning with remaining untreated grades, and skip all live/staged IDs. Rows 33–38 were already covered or held in the coating pass."
+}
