@@ -1,0 +1,214 @@
+{
+  "live_count": 46693,
+  "live_home_asset": "home-search-5438800da290.js",
+  "live_detail_asset": "detail-index-39ecacd650ed.js",
+  "new": [
+    {
+      "company": "다이킨코리아",
+      "name": "NEOFLON PFA AD-2CRER",
+      "exact": "NEOFLON PFA AD-2CRER",
+      "code": "AD-2CRER",
+      "submission": "AA00632-0000000136",
+      "date": "",
+      "issue_date": "2022-06-16",
+      "version": "1.0",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/01.%20NEOFLON%20PFA%20AD2CRER.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "다이킨코리아",
+      "name": "NEOFLON FEP ND-110",
+      "exact": "NEOFLON FEP ND-110",
+      "code": "ND-110",
+      "submission": "AA00632-0000000140",
+      "date": "",
+      "issue_date": "2022-06-16",
+      "version": "1.0",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/06.%20NEOFLON%20FEP%20ND110.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "다이킨코리아",
+      "name": "DAIFREE GW-4000",
+      "exact": "DAIFREE GW-4000",
+      "code": "GW-4000",
+      "submission": "AA00632-0000000157",
+      "date": "",
+      "issue_date": "2021-05-13",
+      "version": "1.0",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/01.%20DAIFREE%20GW4000.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "다이킨코리아",
+      "name": "DAIFREE GW-4500",
+      "exact": "DAIFREE GW-4500",
+      "code": "GW-4500",
+      "submission": "AA00632-0000000030",
+      "date": "2021-10-29",
+      "issue_date": "2021-10-29",
+      "version": "1.2",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/02.%20DAIFREE%20GW4500.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "다이킨코리아",
+      "name": "POLYFLON PTFE LOW POLYMER LDW-410",
+      "exact": "POLYFLON PTFE LOW POLYMER LDW-410",
+      "code": "LDW-410",
+      "submission": "AA00632-0000000116",
+      "date": "",
+      "issue_date": "2021-07-07",
+      "version": "1.0",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/01.%20POLYFLON%20PTFE%20LOW%20POLYMER%20LDW410.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "다이킨코리아",
+      "name": "NEOFLON PFA TC-11000",
+      "exact": "NEOFLON PFA TC-11000",
+      "code": "TC-11000",
+      "submission": "AA00632-0000000044",
+      "date": "",
+      "issue_date": "2022-02-23",
+      "version": "1.0",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/01.%20NEOFLON%20PFA%20TC11000.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "다이킨코리아",
+      "name": "NEOFLON PFA TC-1559M2",
+      "exact": "NEOFLON PFA TC-1559M2",
+      "code": "TC-1559M2",
+      "submission": "AA00632-0000000111",
+      "date": "",
+      "issue_date": "2022-06-07",
+      "version": "1.0",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/03.%20NEOFLON%20PFA%20TC1559M2.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "다이킨코리아",
+      "name": "POLYFLON PTFE TC-7105GN",
+      "exact": "POLYFLON PTFE TC-7105GN",
+      "code": "TC-7105GN",
+      "submission": "AA00632-0000000139",
+      "date": "",
+      "issue_date": "2022-06-13",
+      "version": "1.0",
+      "language": "ko",
+      "country": "KR",
+      "manufacturer": "DAIKIN INDUSTRIES.,LTD CHEMICALS DIVISION",
+      "supplier": "다이킨 코리아",
+      "supplier_role": "원문 국내 공급자·유통업자",
+      "origin": "https://www.daikin-korea.co.kr/kr/downloads/safety-data-sheets.asp",
+      "url": "https://www.daikin-korea.co.kr/library/pdf/04.%20POLYFLON%20PTFE%20TC7105GN.pdf",
+      "maker": "/manufacturer-daikin-korea.html"
+    },
+    {
+      "company": "듀폰 MOLYKOTE",
+      "name": "MOLYKOTE® G-1076 Grease",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-g-1076-grease-KR-SDS-000000848253.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000848253",
+      "date": "2026-04-01",
+      "version": "5.0",
+      "control_number": "4133297",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "language": "ko",
+      "country": "KR"
+    }
+  ],
+  "held": [
+    [
+      "ED-3293SW1R",
+      "Missing exact Korean title and both Korean supplier and manufacturer"
+    ],
+    [
+      "EK-1209BKER",
+      "No verified PDF response"
+    ],
+    [
+      "EK-1209M10R",
+      "No verified PDF response"
+    ],
+    [
+      "EK-3712M21R",
+      "Missing exact Korean title and both Korean supplier and manufacturer"
+    ],
+    [
+      "TC-1509M1",
+      "Missing exact Korean title and both Korean supplier and manufacturer"
+    ],
+    [
+      "TC-7109BK",
+      "No verified PDF response"
+    ],
+    [
+      "TC-7408GY",
+      "No verified PDF response"
+    ],
+    [
+      "TC-7409BK",
+      "No verified PDF response"
+    ],
+    [
+      "TC-7808GY",
+      "No verified PDF response"
+    ],
+    [
+      "TD-7139BD",
+      "No verified PDF response"
+    ],
+    [
+      "TT-7100",
+      "No verified PDF response"
+    ]
+  ],
+  "release_status": "Verified metadata only, not deployed or yet integrated into tested patch.",
+  "status_at": "2026-12-14T18:52+09:00"
+}
