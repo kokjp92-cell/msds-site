@@ -1,0 +1,127 @@
+{
+  "new": [
+    {
+      "name": "ASCO® DBSA",
+      "exact": "ASCO DBSA ®",
+      "company": "애경케미칼",
+      "supplier": "애경케미칼 (주)",
+      "supplier_role": "원문 국내 제조·공급사",
+      "code": "ASCO-DBSA",
+      "submission": "AA01951-0000000034",
+      "docid": "AA01951-0000000034",
+      "cas": "85536-14-7",
+      "url": "https://aekyungchemical.co.kr/upload/product1/2038668677_9ysnD0wY_20230712040456.pdf",
+      "origin": "https://aekyungchemical.co.kr/upload/product1/2038668677_9ysnD0wY_20230712040456.pdf",
+      "issue_date": "2012-12-08",
+      "date": "2022-04-01",
+      "version": "8회",
+      "aliases": [],
+      "priority_group": "계면활성제",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/81137c30554db1a74da8d2a5.html",
+      "pdf_sha256": "bb738360b93f85ef92af9e41d19c19184716ec7ada0b79beacf40915b6ce7ef0",
+      "notes": "제조사 홈페이지에 지금 공개된 버전이며 최신 공급본 여부는 별도 확인.",
+      "maker_archive_check_required": true
+    },
+    {
+      "name": "ASCO® LAS-90",
+      "exact": "ASCO LAS- 90",
+      "company": "애경케미칼",
+      "supplier": "애경케미칼 (주)",
+      "supplier_role": "원문 국내 제조·공급사",
+      "code": "ASCO-LAS-90",
+      "submission": "AA01951-0000000030",
+      "docid": "AA01951-0000000030",
+      "cas": "85536-14-7",
+      "url": "https://aekyungchemical.co.kr/upload/product1/2038668677_XisnvlxS_20230712040334.pdf",
+      "origin": "https://aekyungchemical.co.kr/upload/product1/2038668677_XisnvlxS_20230712040334.pdf",
+      "issue_date": "2012-12-08",
+      "date": "2022-04-01",
+      "version": "6회",
+      "aliases": [],
+      "priority_group": "계면활성제",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/1a14f4da05e3b2f5018304a9.html",
+      "pdf_sha256": "f5cd340bffdb467bb61df6f4795a144f1149c5b220433c23b1f59dea8fbc4754",
+      "notes": "제조사 홈페이지에 지금 공개된 버전이며 최신 공급본 여부는 별도 확인.",
+      "maker_archive_check_required": true
+    },
+    {
+      "name": "CP-430 외 12개 등급 (통합 문서)",
+      "exact": "CP-430, CP-450, CP-705, CP-710, CP-430F, CP-450F, CP-710F, CP-430N, KCM-12, KCH-12, KCH-15, KCH-15S, EM3090C",
+      "company": "한화솔루션",
+      "supplier": "한화케미칼㈜",
+      "supplier_role": "원문 국내 제조·공급사",
+      "code": "CP-GROUP-20170227",
+      "submission": "",
+      "docid": "hanwha-cp-20170227",
+      "cas": "",
+      "url": "https://hcc.hanwha.co.kr/download/ko/msds/msds_CP.pdf",
+      "origin": "https://hcc.hanwha.co.kr/download/ko/msds/msds_CP.pdf",
+      "issue_date": "",
+      "date": "2017-02-27",
+      "version": "10차",
+      "aliases": [
+        "CP-430",
+        "CP-450",
+        "CP-705",
+        "CP-710",
+        "CP-430F",
+        "CP-450F",
+        "CP-710F",
+        "CP-430N",
+        "KCM-12",
+        "KCH-12",
+        "KCH-15",
+        "KCH-15S",
+        "EM3090C"
+      ],
+      "priority_group": "산업용 수지",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/d1dd59dcc681fa1ad91caca7.html",
+      "pdf_sha256": "cc9e7302f8ff5c15c1fbe75623b16b11733b4ab45c9cf0a6222841d512ce0dd5",
+      "notes": "원문 제조·공급사 표기는 한화케미칼㈜. 각 13개 등급을 1개 PDF로 제공하는 구판; 최신 공급본으로 단정하지 않음.",
+      "maker_archive_check_required": true
+    }
+  ],
+  "audit_subtotal_previous": 137,
+  "audit_subtotal_now": 140,
+  "live_count": 46693,
+  "delivered_1227_excludes_this_batch": true,
+  "held": [
+    {
+      "name": "BW RUSTOP M-250S",
+      "url": "https://safety.sfa.co.kr/exc/file/1623f1217e67b4ce973fb71771fd0bd0.pdf",
+      "reason": "색인 사본에 범우화학공업이 표시되지만 직접 재열람이 503"
+    },
+    {
+      "name": "ThreeBond 1215",
+      "url": "https://safety.sfa.co.kr/exc/file/8c117503ba0e4a5db58ca4dbc5b28155.pdf",
+      "reason": "색인 사본과 옛 문서명만 확인, 직접 재열람 503"
+    },
+    {
+      "name": "동진케미칼·금호피앤비",
+      "reason": "각각 503, 403; 재시도 또는 대체 진입 없이 제외"
+    }
+  ],
+  "already_indexed": {
+    "ASCO® LAS-97": "live identical date and official file",
+    "AKS-3006": "live identical date and official file",
+    "무수프탈산 (PA)": "live archive already lists matching product",
+    "Sika": [
+      "AA00068-0000000341",
+      "AA00068-0000000470",
+      "AA00068-0000000203",
+      "AA00068-0000000451",
+      "AA00068-0000000419",
+      "AA00068-0000000415"
+    ],
+    "Hanwha": [
+      "KONNATE IL-50",
+      "KONNATE T-80"
+    ]
+  }
+}
