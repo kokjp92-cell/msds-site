@@ -1,0 +1,322 @@
+[
+  {
+    "brand": "octoral",
+    "id": "200100",
+    "title": "H13 Hardener 2K Very Fast",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/200100/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H13 Hardener 2K Very Fast",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "a3f063e1c53c65115bc55a2606acd0e43d4612788b8e53b73a974aba659bcb1d",
+    "product_key": [
+      "주클라텍",
+      "h13hardener2kveryfast"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "200101",
+    "title": "H14 Hardener 2K Fast",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/200101/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H14 Hardener 2K Fast",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "3a78d92f1d81e9f58cddb5c682a33d7bb7fb9bda667a9b2f13ff6cf055e19ea0",
+    "product_key": [
+      "주클라텍",
+      "h14hardener2kfast"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "200102",
+    "title": "H15 2K Hardener Medium",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/200102/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H15 2K Hardener Medium",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "f415cee83830e5bbd306be8a66182c6a155f44b4aa3c7162f359d6ac04b2d161",
+    "product_key": [
+      "주클라텍",
+      "h152khardenermedium"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "200103",
+    "title": "H16 Hardener 2K Slow",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/200103/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H16 Hardener 2K Slow",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "90e96f6658a9c6880b9e82be01a8083396bbebbf407f62d6f10b00c04d7ac2ce",
+    "product_key": [
+      "주클라텍",
+      "h16hardener2kslow"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "200106",
+    "title": "H12 2K Hardener Air Dry",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/200106/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H12 2K Hardener Air Dry",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "9c8233d92459e82b4d12459543cc2dfc681bb409bf8f3ed15ca3eed6bb4526aa",
+    "product_key": [
+      "주클라텍",
+      "h122khardenerairdry"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "200107",
+    "title": "H50 2K (4:1) Hardener Medium",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/200107/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H50 2K (4:1) Hardener Medium",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "d49eadf74f8624cdb960533f68b1f92a8cff9b04f1e2339b300392c6bbfc4d91",
+    "product_key": [
+      "주클라텍",
+      "h502k41hardenermedium"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "201100",
+    "title": "H34 Hardener MS Fast",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/201100/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H34 Hardener MS Fast",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "127564aa1f7807e6833ff1c20ef0d091f1a071d7da131611c5aa25b6916eb265",
+    "product_key": [
+      "주클라텍",
+      "h34hardenermsfast"
+    ]
+  },
+  {
+    "brand": "debeer",
+    "id": "20-11",
+    "title": "20-11 BeroMix Special Black",
+    "url": "https://sds.de-beer.com/en/download_document/KR-kr/20-11/file.pdf",
+    "origin": "https://sds.de-beer.com/en/search_localization_products/KR-kr?keywords=Beromix",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "20-11 BeroMix Special Black",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-25",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "95b086241017ba017dc2b9fc96f25aa0233387e4604f184ef0ab03663e924f96",
+    "product_key": [
+      "주클라텍",
+      "2011beromixspecialblack"
+    ]
+  },
+  {
+    "brand": "debeer",
+    "id": "20-81",
+    "title": "20-81 BeroMix Met Coarse",
+    "url": "https://sds.de-beer.com/en/download_document/KR-kr/20-81/file.pdf",
+    "origin": "https://sds.de-beer.com/en/search_localization_products/KR-kr?keywords=Beromix",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "20-81 BMix Met Coarse",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-25",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "1cdf973e6ab639e92a696b80322100cfffbb1e2629b525c6e53308d25673a138",
+    "product_key": [
+      "주클라텍",
+      "2081bmixmetcoarse"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "201100",
+    "title": "H34 Hardener MS Fast",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/201100/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H34 Hardener MS Fast",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "127564aa1f7807e6833ff1c20ef0d091f1a071d7da131611c5aa25b6916eb265",
+    "product_key": [
+      "주클라텍",
+      "h34hardenermsfast"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "201101",
+    "title": "H35 MS Hardener Medium",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/201101/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H35 MS 표준경화제",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "068925dab2cd145392b4e8b5436928779db306f1e1907c939e4bee05b6732e15",
+    "product_key": [
+      "주클라텍",
+      "h35ms표준경화제"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "201102",
+    "title": "H36 Hardener MS Slow",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/201102/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H36 Hardener MS Slow",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "3860d1d1643167d28d22ef3e3ef1dc035cc550f06038e1434c02537f9870247e",
+    "product_key": [
+      "주클라텍",
+      "h36hardenermsslow"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "201103",
+    "title": "H97C Hardener MS",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/201103/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H97C Hardener MS",
+    "company": "한국클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2020-12-08",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "204c4f00e4217ee6a03994f348ef2d3b5ce911203722cbf3b535076a22b63ab2",
+    "product_key": [
+      "한국클라텍",
+      "h97chardenerms"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "202100",
+    "title": "H54 Hardener Fast HS",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/202100/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H54 HS 속건 경화제",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "e6f81c2ba8372ed5506f25183e96a9d828b4e0ff0cf1623977b0ebd8944451c5",
+    "product_key": [
+      "주클라텍",
+      "h54hs속건경화제"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "202101",
+    "title": "H55 HS Hardener Medium",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/202101/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H55 HS 표준경화제",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2023-10-18",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "985f58a5f1a081bed852753f6a5dffa4aa9eadc864fc5f120738d500f4411be3",
+    "product_key": [
+      "주클라텍",
+      "h55hs표준경화제"
+    ]
+  },
+  {
+    "brand": "octoral",
+    "id": "202102",
+    "title": "H56 HS Hardener Slow",
+    "url": "https://sds.octoral.com/en/download_document/KR-kr/202102/file.pdf",
+    "origin": "https://sds.octoral.com/en/show_localization_products/KR-kr",
+    "status": "verified",
+    "reason": "Korean PDF exact grade, suppliers and revision confirmed",
+    "name": "H56 HS Hardener Slow",
+    "company": "(주)클라텍",
+    "manufacturer": "Valspar b.v.",
+    "date": "2025-11-04",
+    "version": "1",
+    "submission": "",
+    "pdf_sha256": "0a59f796d87a4d987290000cd4608d8f1e1ddbb98802647df25cc94c32a9eadf",
+    "product_key": [
+      "주클라텍",
+      "h56hshardenerslow"
+    ]
+  }
+]
