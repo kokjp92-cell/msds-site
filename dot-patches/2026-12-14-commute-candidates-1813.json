@@ -1,0 +1,82 @@
+{
+  "live_home_count": 46693,
+  "live_home_asset": "assets/home-search-5438800da290.js",
+  "dedup": "Exact normalized product names and document IDs checked against live home and detail indexes and latest 40-document staging; existing P-40 Paste V1 was excluded.",
+  "new": [
+    {
+      "name": "MOLYKOTE® D-96 Anti-Friction Coating",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-d-96-anti-friction-coating-KR-SDS-000000846272.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000846272",
+      "date": "2026-04-07",
+      "submission": "AA20100-0000846272",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "name": "MOLYKOTE® D-3484 Anti-Friction Coating",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-d-3484-anti-friction-coating-KR-SDS-000000845245.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000845245",
+      "date": "2024-08-28",
+      "submission": "AA00375-0000845245",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "name": "MOLYKOTE® TP-42 Paste",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-tp-42-paste-KR-SDS-000000850532.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000850532",
+      "date": "2025-12-12",
+      "submission": "",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "name": "MOLYKOTE® D-7409 Anti-Friction Coating",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-d-7409-anti-friction-coating-KR-SDS-000000857661.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000000857661",
+      "date": "2025-05-09",
+      "submission": "AA00375-0000857661",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "language": "ko",
+      "country": "KR"
+    },
+    {
+      "name": "MOLYKOTE® DX (S) PASTE",
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/Molykote/public/sds/ko/molykote-dx-s-paste-KR-SDS-000001147195.pdf",
+      "origin": "https://www.dupont.com/molykote.html",
+      "docid": "000001147195",
+      "date": "2025-02-27",
+      "submission": "",
+      "supplier": "디디피스페셜티프로덕츠코리아 주식회사",
+      "supplier_role": "원문 국내 회사 정보",
+      "company": "듀폰 MOLYKOTE",
+      "maker": "/manufacturer-dupont-molykote.html",
+      "language": "ko",
+      "country": "KR"
+    }
+  ],
+  "excluded": [
+    "오공 SS710 (유색) and SS710 (투명): both exact colors and exact PDF filenames already in live search and detail indexes; do not add.",
+    "한국타우: files linked by the public board returned no file/path instead of PDF, so the five products are not staged here; do not point stable detail pages at unverified downloads.",
+    "DuPont D Paste: live fetch returned an empty response, so excluded despite an indexed copy."
+  ]
+}
