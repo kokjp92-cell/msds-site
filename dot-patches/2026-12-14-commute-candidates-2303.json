@@ -1,0 +1,726 @@
+{
+  "sources": [
+    "https://buyat.ppg.com/EHSDocumentManagerPublic/documentsearch.aspx",
+    "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881"
+  ],
+  "pages": {
+    "50": {
+      "error": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    "51": {
+      "listed": 20,
+      "duplicates": 0,
+      "candidates": 20
+    },
+    "52": {
+      "error": "503 Server Error: Service Unavailable for url: https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=52"
+    }
+  },
+  "queue_pages": {
+    "48": 2,
+    "49": 20
+  },
+  "hempel_pages": {
+    "45881:57": {
+      "listed_korean": 4,
+      "active": 3,
+      "candidates": 1,
+      "total_pages": 105
+    },
+    "45881:58": {
+      "listed_korean": 4,
+      "active": 4,
+      "candidates": 2,
+      "total_pages": 105
+    },
+    "45881:59": {
+      "error": "HTTPSConnectionPool(host='www.hempel.com', port=443): Read timed out. (read timeout=7)"
+    },
+    "45881:60": {
+      "error": "HTTPSConnectionPool(host='www.hempel.com', port=443): Read timed out. (read timeout=7)"
+    },
+    "45881:61": {
+      "listed_korean": 4,
+      "active": 4,
+      "candidates": 2,
+      "total_pages": 105
+    },
+    "45881:62": {
+      "listed_korean": 2,
+      "active": 1,
+      "candidates": 0,
+      "total_pages": 105
+    },
+    "45881:63": {
+      "error": "HTTPSConnectionPool(host='www.hempel.com', port=443): Read timed out. (read timeout=7)"
+    },
+    "45881:64": {
+      "error": "HTTPSConnectionPool(host='www.hempel.com', port=443): Read timed out. (read timeout=7)"
+    },
+    "45881:65": {
+      "error": "HTTPSConnectionPool(host='www.hempel.com', port=443): Read timed out. (read timeout=7)"
+    },
+    "45881:66": {
+      "listed_korean": 4,
+      "active": 3,
+      "candidates": 1,
+      "total_pages": 105
+    },
+    "45881:67": {
+      "error": "HTTPSConnectionPool(host='www.hempel.com', port=443): Read timed out. (read timeout=7)"
+    },
+    "45881:68": {
+      "listed_korean": 2,
+      "active": 2,
+      "candidates": 1,
+      "total_pages": 105
+    },
+    "45881:69": {
+      "error": "HTTPSConnectionPool(host='www.hempel.com', port=443): Read timed out. (read timeout=7)"
+    }
+  },
+  "new": [
+    {
+      "name": "ACRYLIC RESIN (HC-21-4896)",
+      "code": "KR-HC-21-4896/C/180K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a52003c32a60d310000&id=6a52003c32ac103e0001",
+      "docid": "6a52003c32ac103e0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=48",
+      "page": 48,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN (HC-21-4896)",
+      "date": "2026-07-11",
+      "version": "16.01",
+      "submission": "",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/9b9ff5594f0bd446abb87e24.html"
+    },
+    {
+      "name": "ACRYLIC RESIN (L-816-40)",
+      "code": "HC-27-3659/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a5157ba603dc6f50000&id=6a5157ba603ec7140001",
+      "docid": "6a5157ba603ec7140001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=48",
+      "page": 48,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN (L-816-40)",
+      "date": "2026-07-10",
+      "version": "13.01",
+      "submission": "",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/5eec6f1d18df0d40c5cbed26.html"
+    },
+    {
+      "name": "ACRYLIC RESIN (VAC-7658-46)",
+      "code": "RC-99-6659/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a524ab94ae108ef0000&id=6a524aba4aee0cd80001",
+      "docid": "6a524aba4aee0cd80001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN (VAC-7658-46)",
+      "date": "2026-07-11",
+      "version": "13.04",
+      "submission": "",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/8bc1ae285cea4e01c254f573.html"
+    },
+    {
+      "name": "ACRYLIC RESIN A-35",
+      "code": "RC-88-7876/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a524b3f527913d20000&id=6a524b40527d18270001",
+      "docid": "6a524b40527d18270001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN A-35",
+      "date": "2026-07-11",
+      "version": "2.01",
+      "submission": "AA00145-4110000079",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/538770e9a1c64bf4a6139f23.html"
+    },
+    {
+      "name": "ACRYLIC RESIN A-35",
+      "code": "KR-RC-88-7876/UL/180K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522b464f902ce50000&id=6a522b464f9f2e4c0001",
+      "docid": "6a522b464f9f2e4c0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN A-35",
+      "date": "2026-07-11",
+      "version": "2.01",
+      "submission": "",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/290954a5df7d1912e3c5ef5a.html"
+    },
+    {
+      "name": "ACRYLIC RESIN AC-150",
+      "code": "RC-45-4675/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a524a1644de8c0b0000&id=6a524a1644df8c3a0001",
+      "docid": "6a524a1644df8c3a0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN AC-150",
+      "date": "2026-07-11",
+      "version": "3.03",
+      "submission": "AA00145-4110000084",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/61b0e0f988a23f7405f1db0c.html"
+    },
+    {
+      "name": "ACRYLIC RESIN RCW-4615",
+      "code": "RCW-4615/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a524a4a469755340000&id=6a524a4d46a362160001",
+      "docid": "6a524a4d46a362160001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN RCW-4615",
+      "date": "2026-07-11",
+      "version": "15.01",
+      "submission": "AA00145-4110000077",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/5f7dceb33fcce654890ab5c4.html"
+    },
+    {
+      "name": "Acrylic resin RCW-4615",
+      "code": "KR-RCW-4615/UZ/200K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522b314e00dbcd0000&id=6a522b314e03dc2b0001",
+      "docid": "6a522b314e03dc2b0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "Acrylic resin RCW-4615",
+      "date": "2026-07-11",
+      "version": "2.01",
+      "submission": "",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/a9779e95753feb159fc65933.html"
+    },
+    {
+      "name": "Acrylic resin RCW-4615",
+      "code": "KR-RCW-4615COIL/UZ/180K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522b72527ad9820000&id=6a522b725286db860001",
+      "docid": "6a522b725286db860001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "Acrylic resin RCW-4615",
+      "date": "2026-07-11",
+      "version": "2.01",
+      "submission": "",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/9270e17dee3082b25d17345c.html"
+    },
+    {
+      "name": "ACRYLIC RESIN SOLUTION",
+      "code": "HCS-6234",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a5157e3623d63af0000&id=6a5157e3624065830001",
+      "docid": "6a5157e3624065830001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN SOLUTION",
+      "date": "2026-07-10",
+      "version": "3.01",
+      "submission": "",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/421b2e3b79d1c8a939200102.html"
+    },
+    {
+      "name": "ACRYLIC RESIN SOLUTION",
+      "code": "HC-46-5171/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51585868df2cd20000&id=6a51585868e22dcc0001",
+      "docid": "6a51585868e22dcc0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "exact": "ACRYLIC RESIN SOLUTION",
+      "date": "2026-07-10",
+      "version": "6.01",
+      "submission": "AA00137-9200000813",
+      "supplier": "(유)피피지코리아",
+      "supplier_role": "원문 공급자 또는 수입자",
+      "company": "피피지코리아",
+      "maker": "/manufacturer-ppg-korea.html",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/a604525ba99454b7a6cd5ed8.html"
+    }
+  ],
+  "held": [
+    {
+      "name": "ACRYLIC RESIN AC-160",
+      "code": "RC-13-5685/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a524ae54ce4b2150000&id=6a524ae54ce5b2440001",
+      "docid": "6a524ae54ce5b2440001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC RESIN AC-40",
+      "code": "HC-82-5149/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a5158756a7d9de50000&id=6a5158756a94a0950001",
+      "docid": "6a5158756a94a0950001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC RESIN POLYOL",
+      "code": "HC-28-5325/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a5157fa63c0c0590000&id=6a5157fb63d0c4ce0001",
+      "docid": "6a5157fb63d0c4ce0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC RESIN POLYOL",
+      "code": "HC-32-3405/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51577f5dacddec0000&id=6a51577f5dadde4a0001",
+      "docid": "6a51577f5dadde4a0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC RESIN(Cheonan)",
+      "code": "HC-92-9046/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a5157ef62ef93f70000&id=6a5157f062f597810001",
+      "docid": "6a5157f062f597810001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "name_or_code_mismatch"
+    },
+    {
+      "name": "ACRYLIC RESIN(Cheonan)",
+      "code": "HC-16-8314/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51572758ff88610000&id=6a515727590088810001",
+      "docid": "6a515727590088810001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC RESIN(RCW-4615)",
+      "code": "KR-RCW-4615/IN/20K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522b074a3d36f70000&id=6a522b074a5239b60001",
+      "docid": "6a522b074a5239b60001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC RESIN(RCW-4615)",
+      "code": "KR-RCW-4615/IN/180K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522ad0457a5fcc0000&id=6a522ad1459464fd0001",
+      "docid": "6a522ad1459464fd0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC SOLUTION",
+      "code": "XC-91-1105/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a52525dbd57dfe40000&id=6a52525dbd58e0230001",
+      "docid": "6a52525dbd58e0230001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYLIC SOLUTION (RCG-6276)",
+      "code": "RCG-6276/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a524b094f363ff30000&id=6a524b0a4f3b41f80001",
+      "docid": "6a524b0a4f3b41f80001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ACRYSOL ASE60",
+      "code": "ABS-8110",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6abba5afa6adeb320000&id=6abba5afa6aeeb610001",
+      "docid": "6abba5afa6aeeb610001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=49",
+      "page": 49,
+      "portal_validation": "",
+      "reason": "HTTPSConnectionPool(host='buyat.ppg.com', port=443): Read timed out. (read timeout=6)"
+    },
+    {
+      "name": "ADDITIVE FOR SELF CLEAN PVDF",
+      "code": "KR-390613",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a516646e91b98610000&id=6a516646e92299990001",
+      "docid": "6a516646e92299990001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDITIVE FOR SELF CLEAN PVDF",
+      "code": "KR-390613/UL/3.5K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51666fede239410000&id=6a51666fede339ae0001",
+      "docid": "6a51666fede339ae0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDITIVE HCS",
+      "code": "850-A9113/20L",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51389ebe2c3ef80000&id=6a51389ebe313f460001",
+      "docid": "6a51389ebe313f460001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDITIVES BC 185 KILOGRAM",
+      "code": "850-19477/185K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51387fbc73c6580000&id=6a51387fbc8dc7ef0001",
+      "docid": "6a51387fbc8dc7ef0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/D0745 WHITFORD FLOW ADD #88",
+      "code": "D0745",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a719565839e58830000&id=6a719565839f58a20001",
+      "docid": "6a719565839f58a20001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/D0745 WHITFORD FLOW ADD #88",
+      "code": "KR-D0745/D/5K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6b03cff40bbbb8950000&id=6b03cff40bc4bae70001",
+      "docid": "6b03cff40bc4bae70001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/FLOW ADD #7",
+      "code": "E0736G",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51504edb5cc9560000&id=6a51504fdb6fca8f0001",
+      "docid": "6a51504fdb6fca8f0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/K0395 WHITFORD FLOW ADD #22",
+      "code": "KR-K0395/D/5K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a733ba4687a9e590000&id=6a733ba4687b9e790001",
+      "docid": "6a733ba4687b9e790001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/K0395 WHITFORD FLOW ADD #22",
+      "code": "K0395",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a6870f266f9e3050000&id=6a6870f266fae3340001",
+      "docid": "6a6870f266fae3340001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/K11126A WHITFORD FLOW ADD #16",
+      "code": "K11126A",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a51593c7858a8660000&id=6a51593c785aa8850001",
+      "docid": "6a51593c785aa8850001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/K23771 FLOW ADDITIVE",
+      "code": "KR-K23771/D/5K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a733bbf68ef065e0000&id=6a733bbf68f008910001",
+      "docid": "6a733bbf68f008910001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/K23771 FLOW ADDITIVE",
+      "code": "K23771",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a71873f7ca913d70000&id=6a71873f7caa13f60001",
+      "docid": "6a71873f7caa13f60001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADDS/N7907 WHITFORD ADD",
+      "code": "N7907",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a523c1b2672eef70000&id=6a523c1d2683f5210001",
+      "docid": "6a523c1d2683f5210001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADHENSION ENCHANCER & DRIER",
+      "code": "KR-RUH-077/D/1.5K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522ddc5fa148740000&id=6a522ddd5fb84b040001",
+      "docid": "6a522ddd5fb84b040001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADHENSION ENCHANCER & DRIER",
+      "code": "KR-RUH-077",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522db95dd2bf330000&id=6a522dba5de3c29e0001",
+      "docid": "6a522dba5de3c29e0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADHENSION ENCHANCER(078)",
+      "code": "KR-RUH-078/D/1.62K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522e50663a0e110000&id=6a522e51664f12380001",
+      "docid": "6a522e51664f12380001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADHENSION ENCHANCER(078)",
+      "code": "KR-RUH-078",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522e20636d52940000&id=6a522e22638e58610001",
+      "docid": "6a522e22638e58610001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADHENSION ENHANCER(Z)",
+      "code": "KR-RUH-088",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522e8468fad6db0000&id=6a522e856908db8e0001",
+      "docid": "6a522e856908db8e0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADHENSION ENHANCER(Z)",
+      "code": "KR-RUH-088/D/1.05K",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a522ea36b26516f0000&id=6a522ea46b3954000001",
+      "docid": "6a522ea46b3954000001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "name": "ADHESION PROMOTER 50% SOLUTION",
+      "code": "SC-A187/INT",
+      "url": "https://buyat.ppg.com/EHSDocumentManagerPublic/pdf_main.aspx?StreamId=6a524be25e88903e0000&id=6a524be25e89905d0001",
+      "docid": "6a524be25e89905d0001",
+      "origin": "https://buyat.ppg.com/EHSDocumentManagerPublic/documentSearchInnerFrame.aspx?NameCondition=BeginsWith&NameValue=&CodeCondition=BeginsWith&CodeValue=&CompCondition=BeginsWith&CompValue=PPG&Form=4df8e769500fec9d0000&Language=ko-KR&SortBy=ProductName&PageSize=20&SearchAllPublicFolders=True&SuppressSearchControls=False&AlwaysShowSearchResults=False&SBU=15&PageNumber=51",
+      "page": 51,
+      "portal_validation": "",
+      "reason": "host_stopped"
+    },
+    {
+      "docid": "6b090be5183699bc0001",
+      "url": "https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588927030/Republic%20of%20Korea/ko-KR",
+      "name": "Hempadur Mastic 45889 Base",
+      "code": "4588927030",
+      "origin": "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881",
+      "source_api": "https://www.hempel.com/api/Hempel/ecom/DataSheet/SDS",
+      "quality": 45881,
+      "page": 57,
+      "portal_date": "2026-11-27",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/396cf39ab90ae939968e0d78.html",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588927030/Republic%20of%20Korea/ko-KR"
+    },
+    {
+      "docid": "6a5bdd87235c9c6b0001",
+      "url": "https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588927040/Republic%20of%20Korea/ko-KR",
+      "name": "Hempadur Mastic 45889 Base",
+      "code": "4588927040",
+      "origin": "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881",
+      "source_api": "https://www.hempel.com/api/Hempel/ecom/DataSheet/SDS",
+      "quality": 45881,
+      "page": 58,
+      "portal_date": "2026-07-18",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/3477747f442c2734324bc7a1.html",
+      "reason": "503 Server Error: Service Unavailable for url: https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588927040/Republic%20of%20Korea/ko-KR"
+    },
+    {
+      "docid": "68b3048d584726fb0001",
+      "url": "https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588927150/Republic%20of%20Korea/ko-KR",
+      "name": "Hempadur Mastic 45889 Base",
+      "code": "4588927150",
+      "origin": "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881",
+      "source_api": "https://www.hempel.com/api/Hempel/ecom/DataSheet/SDS",
+      "quality": 45881,
+      "page": 58,
+      "portal_date": "2025-08-30",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/7829473a511610571afed22b.html",
+      "reason": "host_stopped"
+    },
+    {
+      "docid": "6933490cbc3deb530001",
+      "url": "https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588927230/Republic%20of%20Korea/ko-KR",
+      "name": "Hempadur Mastic 45889 Base",
+      "code": "4588927230",
+      "origin": "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881",
+      "source_api": "https://www.hempel.com/api/Hempel/ecom/DataSheet/SDS",
+      "quality": 45881,
+      "page": 61,
+      "portal_date": "2025-12-05",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/c03e4a67a084e72bdbb7562c.html",
+      "reason": "host_stopped"
+    },
+    {
+      "docid": "68b305075a0e02ff0001",
+      "url": "https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588927280/Republic%20of%20Korea/ko-KR",
+      "name": "Hempadur Mastic 45889 Base",
+      "code": "4588927280",
+      "origin": "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881",
+      "source_api": "https://www.hempel.com/api/Hempel/ecom/DataSheet/SDS",
+      "quality": 45881,
+      "page": 61,
+      "portal_date": "2025-08-30",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/11fd9fe4864a1455759eb992.html",
+      "reason": "host_stopped"
+    },
+    {
+      "docid": "68b3058f5c1814920001",
+      "url": "https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588930180/Republic%20of%20Korea/ko-KR",
+      "name": "Hempadur Mastic 45889 Base",
+      "code": "4588930180",
+      "origin": "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881",
+      "source_api": "https://www.hempel.com/api/Hempel/ecom/DataSheet/SDS",
+      "quality": 45881,
+      "page": 66,
+      "portal_date": "2025-08-30",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/1311b7838341056de80637b2.html",
+      "reason": "host_stopped"
+    },
+    {
+      "docid": "6a30b66f49cd469c0001",
+      "url": "https://www.hempel.com/api/Hempel/DataSheet/SDS/Download/4588930840/Republic%20of%20Korea/ko-KR",
+      "name": "Hempadur Mastic 45889 Base",
+      "code": "4588930840",
+      "origin": "https://www.hempel.com/en-us/all-products/hempadur-mastic-45881-45881",
+      "source_api": "https://www.hempel.com/api/Hempel/ecom/DataSheet/SDS",
+      "quality": 45881,
+      "page": 68,
+      "portal_date": "2026-06-16",
+      "language": "ko",
+      "country": "KR",
+      "path": "products/6e827102654a8e8cd5b5f391.html",
+      "reason": "host_stopped"
+    }
+  ],
+  "total_new": 11,
+  "total_cumulative": 1218,
+  "by_company": {
+    "피피지코리아": 11
+  }
+}
