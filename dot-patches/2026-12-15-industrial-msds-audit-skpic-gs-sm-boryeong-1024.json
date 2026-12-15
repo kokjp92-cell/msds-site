@@ -1,0 +1,102 @@
+{
+  "verified_new": [
+    {
+      "name": "프로필렌 글리콜 인더스트리 (PG-I)",
+      "sdsNo": "AA00753-3020210022",
+      "date": "2026-03-31",
+      "dateType": "revision",
+      "revision": "11",
+      "url": "https://www.skpicglobal.com/upload/msds2603/MSDS%28kor%29-%ED%94%84%EB%A1%9C%ED%95%84%EB%A0%8C%20%EA%B8%80%EB%A6%AC%EC%BD%9C%20Industry%28Propylene%20Glycol%20Industry%2C%20PG-I%29_Rev.11%20%282026.03.31%29.pdf",
+      "sourcePage": "https://www.skpicglobal.com/kor/product/msds/list.do",
+      "sha256": "7d527f30ba5f12ffbfe052f68001fd03482717917c2203db31cd73226965e001",
+      "issuer": "SK피아이씨글로벌",
+      "host": "SK피아이씨글로벌",
+      "language": "ko"
+    },
+    {
+      "name": "프로필렌 글리콜 유에스피 (PG-USP)",
+      "sdsNo": "AA00753-3020210021",
+      "date": "2026-03-31",
+      "dateType": "revision",
+      "revision": "12",
+      "url": "https://www.skpicglobal.com/upload/msds2603/MSDS%28kor%29-%ED%94%84%EB%A1%9C%ED%95%84%EB%A0%8C%20%EA%B8%80%EB%A6%AC%EC%BD%9C%20USP%28Propylene%20Glycol%20USP%2C%20PG-USP%29_Rev.12%20%282026.03.31%29.pdf",
+      "sourcePage": "https://www.skpicglobal.com/kor/product/msds/list.do",
+      "sha256": "374974b2c929a2704729f72f891a251bcd9865a3eafdaf94bb6c5fe0e69ccb0e",
+      "issuer": "SK피아이씨글로벌",
+      "host": "SK피아이씨글로벌",
+      "language": "ko"
+    },
+    {
+      "name": "HTF PG 25",
+      "sdsNo": "AA00753-1020260001",
+      "date": "2026-02-20",
+      "dateType": "revision",
+      "revision": "00",
+      "url": "https://www.skpicglobal.com/upload/msds2602/MSDSkor-HTF%20PG%2025_Rev.00%202026.02.20.pdf",
+      "sourcePage": "https://www.skpicglobal.com/kor/product/msds/list.do",
+      "sha256": "66867450c962b422afaf55b8580f3e8773e67849542aa85d34ab3d029d1bd3aa",
+      "issuer": "SK피아이씨글로벌",
+      "host": "SK피아이씨글로벌",
+      "language": "ko"
+    },
+    {
+      "name": "프로필렌 글리콜 푸드 (PG-F)",
+      "sdsNo": "AA00753-3020210023",
+      "date": "2026-03-31",
+      "dateType": "revision",
+      "revision": "14",
+      "url": "https://dongjinchem.com/chtml/board.php?template=base&com_board_basic=file_download&com_board_id=8&com_board_idx=53&com_board_file_seq=1",
+      "sourcePage": "https://dongjinchem.com/default/m05/p02.php?com_board_basic=read_form&com_board_idx=53&com_board_id=8",
+      "sha256": "5c2616936e01bdf472b569bdc0eac7c1709d3e4e367ae49c39b4d2b8b7588e48",
+      "issuer": "SK피아이씨글로벌",
+      "host": "동진화학",
+      "language": "ko"
+    },
+    {
+      "name": "브레이크 & 파츠 크리너",
+      "issuer": "지에스켐",
+      "sdsNo": "AA02990-000000053",
+      "date": "2025-11-03",
+      "dateType": "initial",
+      "host": "에이원케미칼",
+      "sourcePage": "https://www.aonechem.co.kr/common/support/support03_view.php?page=1&idx=68&bm_id=&s_string=&b_search=",
+      "url": "https://www.aonechem.co.kr/manager/support/download.php?file1=%EB%B8%8C%EB%A0%88%EC%9D%B4%ED%81%AC%ED%8C%8C%EC%B8%A0%ED%81%AC%EB%A6%AC%EB%84%88_MSDS_20251103_%EC%A7%80%EC%97%90%EC%8A%A4%EC%BC%90_1767764990_601.pdf&f_folder=2026&fileName=%EB%B8%8C%EB%A0%88%EC%9D%B4%ED%81%AC%ED%8C%8C%EC%B8%A0%ED%81%AC%EB%A6%AC%EB%84%88%20MSDS_20251103_%EC%A7%80%EC%97%90%EC%8A%A4%EC%BC%90.pdf",
+      "sha256": "669efe07e82ba285485210366fe8ac1a8d5ab01dc221ff196b86af9d4ed8135c",
+      "language": "ko",
+      "note": "Printed supplier, not archive host; preserve site distinction. Do not link unrelated similarly named SM Industry manufacturer without verification."
+    },
+    {
+      "name": "A1 프리미엄 윤활방청제",
+      "issuer": "에스엠산업",
+      "sdsNo": "AA09090-0000000001",
+      "date": "2025-12-19",
+      "dateType": "revision",
+      "host": "에이원케미칼",
+      "sourcePage": "https://www.aonechem.co.kr/common/support/support03_view.php?page=2&idx=50&bm_id=&s_string=&b_search=",
+      "url": "https://www.aonechem.co.kr/manager/support/download.php?file1=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84_%EC%9C%A4%ED%99%9C%EB%B0%A9%EC%B2%AD%EC%A0%9C_MSDS_20251219_%EC%97%90%EC%8A%A4%EC%97%A0%EC%82%B0%EC%97%85_1768203551_997.pdf&f_folder=2026&fileName=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%20%EC%9C%A4%ED%99%9C%EB%B0%A9%EC%B2%AD%EC%A0%9C%20MSDS_20251219_%EC%97%90%EC%8A%A4%EC%97%A0%EC%82%B0%EC%97%85.pdf",
+      "sha256": "ab6f8210a5d35afbcc2f082cc0a8457009b530280dcc4915da162f4553d00aeb",
+      "language": "ko",
+      "note": "Printed supplier, not archive host; preserve site distinction. Do not link unrelated similarly named SM Industry manufacturer without verification."
+    },
+    {
+      "name": "플라이 애시 (FLY ASH, 보령)",
+      "issuer": "보령플라이애쉬시멘트산업",
+      "host": "한국기초소재 기술자료실",
+      "sdsNo": "AA23735-0000000002",
+      "date": "2026-04-10",
+      "dateType": "revision",
+      "revision": "6",
+      "sourcePage": "https://www.hkslag.co.kr/bbs_shop/read.htm?board_code=data&idx=939464",
+      "url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=939464&sel_no=0",
+      "sha256": "c15c1c1fabed38e3135495d274d79b2d6cf6df99067db846ede9940e13e28e28",
+      "language": "ko"
+    }
+  ],
+  "check": "Full live search assets at 49,448; previous 68 staged/verified entries checked for same source, name, code, supplier. No site production writes.",
+  "held": [
+    "Yeongheung fly ash published attachment downloads but PDF contains an invalid flate block, 2023 first issue in document; do not include as a 2026 revision.",
+    "Shandong Longze PGI 2024 Korean copy lacks KR domestic importer confirmation; mechanical title and factory are not proof of a Korean supplier original.",
+    "Aone Carex i3000 diesel/gasoline older 2023 originals, newer check pending. Carburetor cleaner attachment empty.",
+    "Aone own-brand records already exact links; Dongjin FROST AT-305 exact original path already catalogued. K95 known existing, not new."
+  ]
+}
