@@ -1,0 +1,46 @@
+{
+  "verified_new": [
+    {
+      "name": "DAP-18SF",
+      "date": "2024-10-21",
+      "revision": "1",
+      "sdsNo": null,
+      "sha256": "cd54140d3bca5bc3381ee0fad538539ffdfd76cb5989a368166085a4bd33ceb1",
+      "issuer": "케이디와이씨앤아이",
+      "distributor": "대열보일러",
+      "link": "https://www.dylboiler.co.kr/sub_news/data_data.php?mode=view&number=40&page=2&b_name=data",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=40&seq=1",
+      "linkType": "official distributor posting; click attachment from post"
+    },
+    {
+      "name": "DAP-18SI",
+      "date": "2025-01-15",
+      "revision": "1",
+      "sdsNo": "AA08632-0000000002",
+      "sha256": "3f73c4c7ddede8c44f949236f5cc650fa33dac0afd12b6b76e1737d2461f5c77",
+      "issuer": "케이디와이씨앤아이",
+      "distributor": "대열보일러",
+      "link": "https://www.dylboiler.co.kr/sub_news/data_data.php?mode=view&number=41&page=2&b_name=data",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=41&seq=1",
+      "linkType": "official distributor posting; click attachment from post"
+    },
+    {
+      "name": "DAP-18DF",
+      "date": "2024-10-21",
+      "revision": "2",
+      "sdsNo": null,
+      "sha256": "9f3d02ef32e63da7f5859c903b48984b8c56569ec8e63300ec0a94f9a31e6813",
+      "issuer": "케이디와이씨앤아이",
+      "distributor": "대열보일러",
+      "link": "https://www.dylboiler.co.kr/sub_news/data_data.php?mode=view&number=42&page=2&b_name=data",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=42&seq=1",
+      "linkType": "official distributor posting; click attachment from post"
+    }
+  ],
+  "dedupe": "Exact 49,448 live search data and previous 14+39+12 manifests. DAP-18SF is not DAP-18SF+: printed names and source PDFs distinct.",
+  "excluded": [
+    "DMChem 강력 피비원 2022-12-12: exact live PDF URL already present.",
+    "DMChem 수산화칼슘 (소석회-공업용) AA02836-0000000004 2025-09-11: exact live PDF URL already present."
+  ],
+  "status": "verified not deployed"
+}
