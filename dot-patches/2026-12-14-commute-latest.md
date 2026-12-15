@@ -1,3 +1,8 @@
+### 추가 조사: 분석장비 냉각수·펌프유, 유니버셜오일
+
+- 공식 애질런트 국문 원문 4개 열람(냉각수 2갤런, 냉각수 키트, 기계식·확산식 펌프유), 유니버셜오일 공개 253개 대 사이트 246개 비교로 7개 미등록 후보 분리. 애질런트 전체 사이트 중복 및 유니버셜오일 7개 원문 확인 전 수량·배포본에는 미포함.
+- 증빙: `dot-patches/2026-12-15-industrial-msds-audit-agilent-universal-0936.json` @ `21a61d06d0bc0de4c7019fab4bb5c66b52c2d6fc`. 기존 39개 합계 및 49,501 통합 패치 변경 없음.
+
 # Hold-to-consolidate: 39 verified since 09:22, cumulative 49,501 package staged
 
 - The 32 checkpoint immediately below was expanded by **7** from Alfa Laval's Korean catalog: Alfa Neutra/Phos/Caus, Araldite 64-1 GC6C, Wacker Elastosil A07, Henkel Loctite 648, MOLYKOTE D Paste. 19 Korean entries surfaced, 9 were in the previous 32; among 10 remaining, exclude existing Loctite 401 and two Alfa-listed obsolete Molykote D 321 R / 1000 Paste. All other new PDFs opened, exact doc identity and distinct source SHA checked; note older archived D Paste. Counts: 39 new since 09:22, plus previous 14 and 2 BEX existing document upgrades, thus 53 pending additions if 49,448 still live. User said keep looking again at 09:30; told 39 done, not published. No new command sent for this checkpoint, to avoid serial small applications.
