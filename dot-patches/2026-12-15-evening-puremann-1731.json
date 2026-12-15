@@ -1,0 +1,101 @@
+{
+  "checked_kst": "2026-12-15 17:31",
+  "supplier_in_original": "퓨어만 주식회사",
+  "source_index": "https://puremann.com/referenceroom",
+  "opened": 11,
+  "verified_new_source": 8,
+  "existing_duplicates_removed": 1,
+  "hold_excluding_older_verified": 2,
+  "live_published": 0,
+  "note": "Link to the stable public article, never to the short-lived attachment token. All PDFs opened via stated public links. Existing search bundle did not contain Puremann, 퓨어만 or the distinct listed IDs. Other suppliers sell some of the same refrigerants, but these are separate supplier SDS, not distinct chemical substances. Earliest dated 2021 document held pending current version check. Do not infer cooling use for the C5112 source listing only fire suppression. Original 236fa footer 2025-03-10 differs from section 16 2026-01-20; no revision chosen.",
+  "records": [
+    {
+      "product_name": "R-407C",
+      "document_id": "PM-MSDS-KR407C-V04",
+      "revision": "2023-03-30",
+      "status": "verified_new_source",
+      "source_article": "https://puremann.com/referenceroom/%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%83%89%EB%A7%A4_r-407c_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "1b9112df6ad1b14ea17a7b0bf497d3c68b9d08403e5b0df93f5d43a17020363c"
+    },
+    {
+      "product_name": "R-404A",
+      "document_id": "PM-MSDS-KR404A-V04",
+      "revision": "2023-03-30",
+      "status": "verified_new_source",
+      "source_article": "https://puremann.com/referenceroom/%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%83%89%EB%A7%A4_r-404a_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "e1825dd039a63a0b1d0e259827044009651250906b629790cbd3c83c972fe5af"
+    },
+    {
+      "product_name": "R-410A",
+      "document_id": "PM-MSDS-KR410A-V03",
+      "revision": "2021-04-02",
+      "status": "verified_new_source_older_confirm_before_release",
+      "source_article": "https://puremann.com/referenceroom/%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%83%89%EB%A7%A4_r-410a_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "f4f6ca1d0d806db42b6a1f736ecc7c4dfd940e82600b1a07bd66b77ba2ed33b6"
+    },
+    {
+      "product_name": "R-134a",
+      "document_id": "PM-MSDS-KR134-V05",
+      "revision": "2023-07-06",
+      "status": "verified_new_source",
+      "source_article": "https://puremann.com/referenceroom/%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%83%89%EB%A7%A4_r-134a_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "6fbc12d58da54faf97ab98e6d7fa6bc0359c23bd1d24bfa4b5f8f829a4662326"
+    },
+    {
+      "product_name": "HFC-236fa",
+      "document_id": "AA14506-0000000006",
+      "revision": null,
+      "status": "hold_conflicting_revision_dates",
+      "source_article": "https://puremann.com/referenceroom/%EC%86%8C%ED%99%94%EC%95%BD%EC%A0%9C_hfc-236fa_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "a2d75611cabc3886e7bd918ba78232622aa095c8a26ff27bf7f6cade01d5fe67"
+    },
+    {
+      "product_name": "PM-25U (HFC-125)",
+      "document_id": "AA14506-0000000001",
+      "revision": "2025-02-11",
+      "status": "verified_new_source",
+      "source_article": "https://puremann.com/referenceroom/%EC%86%8C%ED%99%94%EC%95%BD%EC%A0%9C_pm-25uhfc-125_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "3b3da48991f25df4894a66aa78776361a77c79f3ea4254e313975e5f84cef723"
+    },
+    {
+      "product_name": "ALTO™ C5112 (FK-5-1-12)",
+      "document_id": null,
+      "revision": "2023-02-16",
+      "status": "verified_new_source_use_fire_suppression_only",
+      "source_article": "https://puremann.com/referenceroom/%EC%86%8C%ED%99%94%EC%95%BD%EC%A0%9C_alto-c5112_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "0e4ce210d9d7d0c2d039c61ae0bc9674219042b0027d973826fa0c41114eaff5"
+    },
+    {
+      "product_name": "FROST 1367 (F-1367)",
+      "document_id": "AA14506-0000000011",
+      "revision": "2022-03-10",
+      "status": "verified_new_source",
+      "source_article": "https://puremann.com/referenceroom/%EB%B0%A9%EC%97%B4-%EC%BD%94%ED%8C%85%EC%A0%9C-frost-_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+      "sha256": "a8cd8373573adbb06dec466148ba1c1b8d2bcf9eccf8e00da117aea335f1840c"
+    },
+    {
+      "product_name": "ALTO™ C5112 (FK-5-1-12)",
+      "document_id": null,
+      "revision": "2023-02-16",
+      "status": "duplicate_same_file_different_application_post",
+      "source_article": "https://puremann.com/referenceroom/%EC%95%A1%EC%B9%A8%EB%83%89%EA%B0%81%EC%9A%A9-%EC%97%B4%EB%A7%A4%EC%B2%B4_alto-c5112_msds-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/",
+      "sha256": "0e4ce210d9d7d0c2d039c61ae0bc9674219042b0027d973826fa0c41114eaff5"
+    },
+    {
+      "product_name": "ALTO™ 446",
+      "document_id": null,
+      "revision": "2025-05-12",
+      "status": "verified_new_source",
+      "source_article": "https://puremann.com/referenceroom/%EC%95%A1%EC%B9%A8%EB%83%89%EA%B0%81%EC%9A%A9-%EC%97%B4%EB%A7%A4%EC%B2%B4_alto-446_msds-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/",
+      "sha256": "fbb7cb28f9ed0989f7e8224df6fa594bc74c997dbe92139ae7593117e695dec2"
+    },
+    {
+      "product_name": "ALTO™ 918C",
+      "document_id": null,
+      "revision": "2024-05-22",
+      "status": "hold_article_says_918I_pdf_says_918C",
+      "source_article": "https://puremann.com/referenceroom/%EC%95%A1%EC%B9%A8%EB%83%89%EA%B0%81%EC%9A%A9-%EC%97%B4%EB%A7%A4%EC%B2%B4_alto-918i_msds-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/",
+      "sha256": "cdc9e42fb2bf0b81e8060d637bf940d20ae23b50821627c73be7c237ac18e5bb"
+    }
+  ]
+}
