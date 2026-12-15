@@ -1,3 +1,9 @@
+# Public common SDS fact-box rollout verified (2026-12-15 around 09:10 KST)
+
+- Owner terminal confirmed 49,450 product HTML files on server (including public sitemap's 49,410 plus 40 other paths, not investigated); 1,579 eligible and applied; 5 preserved existing comparisons; zero verified candidate files missing and zero link/template mismatches. Home search count remains 49,448; these counts have different scope.
+- Independently fetched 27 evidence-selected public detail pages uncached: 26 new boxes had exact evidence values and same original download links; 1 comparison page preserved, additional OCI 25% comparison verified unchanged. Root homepage and sitemap index exact unchanged hashes. Owner notified Sentinel_864e2915848c8191824818212be18d3f. Example /products/8bbddd5b74676daf499e1c3b.html. No need for resubmission and no duplicate completion notification.
+- Future records should render the same evidence-backed format when possible. Do not infer unverified fields; extend the data set after verification rather than copying generic guidance to all pages.
+
 # Shared verified SDS metadata format prepared; owner execution pending (2026-12-15 KST)
 
 - Owner liked the 26-page notice and expects broad shared design. Whole local products directory is scanned, not regenerated: candidate manifest **1,584** product IDs with completed Korean PDF verification evidence (original hash recorded, KR, product mapped to live sitemap). Derived from 54 linked historical evidence files and current site index. Rows without PDF verification proof, distinguishing fields or live mapping were not promoted. Date intentionally neutral “원문 표기일” where audited date type isn't certain; no fabricated revision. Allow-listed fields only. Preserves existing 26 comparisons, URLs, active search/PDF links, title, canonical, sitemap, no empty boxes. Exact current main PDF href must match evidence; unknown template/changed link skipped.
