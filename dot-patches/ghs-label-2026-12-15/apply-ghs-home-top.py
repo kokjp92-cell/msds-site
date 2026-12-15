@@ -14,8 +14,8 @@ BUTTON = '<a id="top-ghs-label-link" href="/ghs-label.html">GHS 경고표지 만
 GROUP = '<div class="moa-header-tools">' + BUTTON + DIRECTORY + '</div>'
 STYLE = """<style id="ghs-home-top-style">
 header nav .moa-header-tools{display:flex;align-items:stretch;gap:10px;min-width:0}
-header nav #top-ghs-label-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid #83c7ab;border-radius:8px;color:#c6f4e4;background:#ffffff0b;text-decoration:none;font-weight:700;font-size:14px;line-height:1.35;text-align:center}
-header nav #top-ghs-label-link:hover{background:#ffffff21;color:#fff}
+header nav #top-ghs-label-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid #83c7ab;border-radius:8px;color:#d7fff0!important;background:#ffffff0b;text-decoration:none;font-weight:700;font-size:14px;line-height:1.35;text-align:center}
+header nav #top-ghs-label-link:hover{background:#ffffff21;color:#fff!important}
 header nav #top-ghs-label-link:focus-visible{outline:2px solid #a9efd7;outline-offset:3px}
 @media(max-width:540px){
  header nav .moa-header-tools{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
