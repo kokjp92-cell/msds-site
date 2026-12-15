@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "status": "research_only_not_deployed",
+  "agilent": [
+    {
+      "name": "Agilent SY Diffusion Pump Oil",
+      "part": null,
+      "documentDate": "2025-05-26",
+      "revision": "4",
+      "url": "https://www.agilent.com/cs/library/msds/Agilent%20SY%20Diffusion%20Pump%20Oil_Korean.pdf",
+      "lang": "ko",
+      "status": "original_opened_exact_live_catalog_dedupe_pending"
+    },
+    {
+      "name": "Coolant Fluid Kit",
+      "part": "5070-0003",
+      "documentDate": "2026-07-28",
+      "revision": "1.1",
+      "url": "https://www.agilent.com/cs/library/msds/5070-0003_Korean.pdf",
+      "lang": "ko",
+      "status": "original_opened_exact_live_catalog_dedupe_pending"
+    },
+    {
+      "name": "Mechanical Pump Oil – Ultragrade 15 – 19 – 20 – 70",
+      "part": "G6600-85002",
+      "documentDate": "2024-12-23",
+      "revision": "5",
+      "url": "https://www.agilent.com/cs/library/msds/G6600-85002_Korean.pdf",
+      "lang": "ko",
+      "status": "original_opened_exact_live_catalog_dedupe_pending"
+    },
+    {
+      "name": "AGILENT COOL CLEAR COOLANT FLUID, 2 Gallon",
+      "part": "5799-0037",
+      "documentDate": "2026-03-29",
+      "revision": "4",
+      "url": "https://www.agilent.com/cs/library/msds/5799-0037_Korean.pdf",
+      "lang": "ko",
+      "status": "original_opened_exact_live_catalog_dedupe_pending"
+    }
+  ],
+  "notes": [
+    "5070-0003 is one multipart kit PDF; no separate standalone product claims. Verify dates and codes 1/16 against current download before publishing.",
+    "Check manufacturer aliases and part numbers against raw live catalog, not only public search. Keep outside previous 39 confirmed until deduped.",
+    "Universal Oils: compared all nine official MSDS board pages (253 exact names) with MSDS Moa manufacturer list (246). Seven names are candidate gaps only; download target not exposed to web reader. Alpha CNT file shows '파일 준비 중'. Samyuk SY-100 already exists, SFA-hosted copy not a new product or verified current."
+  ],
+  "universaloil": {
+    "source": "https://www.universaloils.co.kr/bbs/board.php?bo_table=datas",
+    "site": "https://msdsmoa.com/manufacturer-universal-oils.html",
+    "sourceCount": 253,
+    "siteCount": 246,
+    "gaps": [
+      "Solex 510",
+      "SUPER GREASE EP #00",
+      "SUPER GREASE EP #0",
+      "SUPER GREASE EP",
+      "CALCIUM GREASE",
+      "GRANT MOLY GREASE EP",
+      "SUPER GREASE WHQ"
+    ]
+  }
+}
