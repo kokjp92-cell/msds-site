@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-15",
+  "status": "originals_opened_live_catalog_dedupe_pending_not_deployed",
+  "records": [
+    {
+      "name": "SUPER VAC FLUID 20",
+      "maker": "Petro-Canada Lubricants Inc.",
+      "host": "한국캐나디언골드",
+      "documentNumber": "000003000082",
+      "submission": "AA13714-0000000055",
+      "productCodes": [
+        "SVF20P20",
+        "SVF20DRX",
+        "SVF20",
+        "SVF20BLK"
+      ],
+      "revision": "3.0",
+      "documentDate": "2024-05-13",
+      "url": "https://petro-korea.co.kr/common/pdf/brand/SDS_svf20.pdf",
+      "language": "ko"
+    },
+    {
+      "name": "HYDREX AW 46",
+      "maker": "Petro-Canada Lubricants Inc.",
+      "host": "한국캐나디언골드",
+      "submission": "AA13714-0000000064",
+      "revision": "2.0",
+      "documentDate": "2024-02-14",
+      "url": "https://petro-korea.co.kr/common/pdf/brand/SDS_hdxaw46.pdf",
+      "language": "ko"
+    },
+    {
+      "name": "TL 011",
+      "maker": "PFEIFFER VACUUM GmbH",
+      "domesticImporter": "Pfeiffer Vacuum Korea Ltd.",
+      "host": "Busch Group official shop",
+      "productCodes": [
+        "00000094",
+        "PK_0006_M"
+      ],
+      "revision": "6.01",
+      "documentDate": null,
+      "dateNote": "Cover lists 2024-02-08; KR-ko page footer lists 2024-02-09. Do not invent a single final date.",
+      "url": "https://www.shop.buschgroup.com/api/empolis/resource/environment/project1_p/documents/pfeifferSharepointProd/62507-TL011%20Version%202024_02_PK_0006_MKR_V04.pdf",
+      "language": "ko"
+    }
+  ],
+  "pendingDaeyeol": [
+    {
+      "name": "SLR-70 Mix",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=58&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=58&seq=0"
+    },
+    {
+      "name": "DHA-200",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=57&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=57&seq=0"
+    },
+    {
+      "name": "DHI-100",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=56&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=56&seq=0"
+    },
+    {
+      "name": "DAP-5",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=54&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=54&seq=0"
+    },
+    {
+      "name": "DAP-18SF+",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=53&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=53&seq=0"
+    },
+    {
+      "name": "DAP-48",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=47&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=47&seq=0"
+    },
+    {
+      "name": "DAP-38",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=46&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=46&seq=0"
+    },
+    {
+      "name": "DAP-28",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=45&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=45&seq=0"
+    },
+    {
+      "name": "DAP-10",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=44&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=44&seq=1"
+    },
+    {
+      "name": "DAP-18DI",
+      "post": "https://www.dylboiler.co.kr/sub_news/data_data.php?b_name=data&mode=view&number=43&page=1",
+      "attachment": "https://www.dylboiler.co.kr/bbs_sun/download.v2.php?b_name=data&bd_number=43&seq=1"
+    }
+  ],
+  "notes": [
+    "DYL attachments linked from public posts, but browser reader returned empty HTML instead of PDF; no claimed verification or access bypass.",
+    "SJ six Korean grease originals opened already individually present. DOW Enterprise matching products already indexed. HYDREX AW 100 opened English excluded from Korean batch.",
+    "No indexed exact MSDS Moa hits for three originals; still need full live/staged dedupe and current-document check. Separate from 0936 Agilent records and 39 ready."
+  ]
+}
