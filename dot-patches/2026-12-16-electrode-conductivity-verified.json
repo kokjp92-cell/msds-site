@@ -1,0 +1,108 @@
+[
+  {
+    "name": "Electrode Storage Solution",
+    "product_codes": [
+      "BP2418-1",
+      "SE40-1"
+    ],
+    "document_code": "FSH40052",
+    "original_issue_date": "2011-11-03",
+    "original_revision_date": "2026-06-17",
+    "global_supplier": "Fisher Scientific",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSH40052~~PDF~~MTR~~KOSD~~KO~~2026-06-17+05%3A51%3A44~~Electrode+Storage+Solution~~",
+    "sha256": "ca668c8e39d2cfe5e4aa8ae9597e12028cc7c3e35c70e5f51fbd8d0fd0012a2e",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Potassium chloride, 0.00068M, Conductivity Standard",
+    "product_codes": [
+      "43445"
+    ],
+    "document_code": "ALFAA43445",
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2024-06-17",
+    "global_supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA43445~~PDF~~MTR~~KOSD~~KO~~2024-06-17+21%3A08%3A40~~Potassium+chloride++0.00068M++Conductivity+Standard~~",
+    "sha256": "e8b851206f937f95fc93933ae829426a214e86142ba11490b6ffad6a4b0e76dd",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Potassium chloride, 0.0765M, Conductivity Standard",
+    "product_codes": [
+      "42695"
+    ],
+    "document_code": "ALFAA42695",
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2026-06-25",
+    "global_supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA42695~~PDF~~MTR~~KOSD~~KO~~2026-06-25+14%3A32%3A58~~Potassium+chloride++0.0765M++Conductivity+Standard~~",
+    "sha256": "8664ff8ca78413799797ad21372fac7c290ab8db633b65b2e23b832ad4c1930c",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Potassium chloride, ~0.0035M, Conductivity Standard",
+    "product_codes": [
+      "47057"
+    ],
+    "document_code": "ALFAA47057",
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2024-06-17",
+    "global_supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA47057~~PDF~~MTR~~KOSD~~KO~~2024-06-17+21%3A17%3A56~~Potassium+chloride++~+0.0035M++Conductivity+Standard~~",
+    "sha256": "dc2e6b835e8141284f3458ed8b020b21fb64401e532cdbb2f5cb16008b547aa3",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Potassium chloride, 0.117M, Conductivity Standard",
+    "product_codes": [
+      "42696"
+    ],
+    "document_code": "ALFAA42696",
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2024-06-17",
+    "global_supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA42696~~PDF~~MTR~~KOSD~~KO~~2024-06-17+21%3A04%3A35~~Potassium+chloride++0.117M++Conductivity+Standard~~",
+    "sha256": "a6444534cb647c36bdd8cb8cfd769e50482c580f3ec465cb61f77ad7e4a33c2f",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
