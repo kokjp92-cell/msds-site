@@ -1,0 +1,439 @@
+[
+  {
+    "name": "AQUAMEND",
+    "document_number": "AA02318-0000000013",
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "수중 보수용 에폭시 스틱",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "AQUAMEND_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "4ccfa4f6024fbb5d58a8c591daeae213b8fa4e79f4adf8062a8522516b41010d",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "FAST STEEL",
+    "document_number": null,
+    "revision_date": "2025-01-08",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "철제 보수용 에폭시 스틱",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "FASTSTEEL_MSDS_250108.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "dde4ec3492ec093627aec4c88b92e38b8b6ab33d84cca7e49bef750d9d424f22",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "INSTACRETE",
+    "document_number": "AA02318-0000000016",
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "콘크리트 보수용 에폭시 스틱",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "INSTACRETE_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "99e635360392d087b15c7e042ff7a4f1b31b641bd07b0810bd31cd7224731632",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "QUIKALUMINUM",
+    "document_number": null,
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "알루미늄 보수용 에폭시 스틱",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "QUIKALUMINUM_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "dafa01652b2dd77a8febeccdd3646eef4a51af28c54112752bf7e6ed2e333f46",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "QUIKCOPPER",
+    "document_number": "AA02318-0000000015",
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "구리,동 보수용 에폭시 스틱",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "QUIKCOPPER_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "7a249e8326e0a4c9a246298cefdb5cb7c09524ec387eba00972c2fe2939dc914",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "QUIKPLASTIK",
+    "document_number": null,
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "플라스틱 보수용 에폭시 스틱",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "QUIKPLASTIK_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "b5c2e4c06a0a72db9d693e7c504a2c5963d20806b25491ea5bc31b23208b842f",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "QUIK TITANIUM",
+    "document_number": null,
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "고온용 에폭시 보수제",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "QUIKTITANIUM_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "2080067db9b589d30c72462ab304668eff467f6be859029432c3c783ee4dc590",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "QUIKWOOD",
+    "document_number": null,
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "목재 보수용 에폭시 스틱",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "QUIKWOOD_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "07f4e42406bd197dc99df5ff64f57b2da57c9384a0e88d3c9a7d699d353776a6",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "REPAIRITQUIK",
+    "document_number": "AA02318-0000000017",
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "다용도 에폭시 보수제",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=13",
+    "attachment_name": "REPAIITQUIK_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "470be2fff196527ea99c58ef17e540d58828d1d35b078cec5e60f75e76fb5f19",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "HSC 611",
+    "document_number": null,
+    "revision_date": "2025-01-06",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "방열용 실리콘 컴파운드",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=17",
+    "attachment_name": "HSC_611_MSDS_250106.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "f0133b6d66533505849132b63f1540791caca5dd01810c941895a6fe34085bdf",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "JC-612",
+    "document_number": null,
+    "revision_date": "2025-01-14",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "각종 장비 밀봉 및 윤활",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=18",
+    "attachment_name": "진공그리스__JC_612__MSDS_250114.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "0cd6a81b97b8960f6d9f2ba77d49844745a9dbf228e191f3f15412bbd7989b2a",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "실리콘그리스(JC-613)",
+    "document_number": null,
+    "revision_date": "2025-01-14",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "각종 장비 부식방지 및 윤활",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=19",
+    "attachment_name": "실리콘그리스_JC_613__MSDS_250114.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "cbcda550b6601b390d2b7d83c198bc3de54593d001695f8f5220730bf6a3cc45",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "네지록(NEGELOC)",
+    "document_number": null,
+    "revision_date": "2025-01-03",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "나사풀림 방지제",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&page=2&num=2",
+    "attachment_name": "네지록_MSDS_250103.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "68bc8b1ce9ff31f85c33256a665416c90e0ecbcee354dfe40f4dc2aa47b72756",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ELCOAT P-100",
+    "document_number": null,
+    "revision_date": "2025-01-13",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "ELECTRO CONDUCTIVE SILVER PASTE",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=20",
+    "attachment_name": "P_100_MSDS_250113.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "3ad4082eee2a004758a9b6bbdf185ecc7e02b230658143e23ee6d3970fec22b0",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ELCOAT P-110",
+    "document_number": null,
+    "revision_date": "2025-01-13",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "ELECTRO CONDUCTIVE SILVER PASTE",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=21",
+    "attachment_name": "P_110_MSDS_250113.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "8512e3652bcf982b62484b2711dc363d93271b0bded3b4dd526f157ce75f3611",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ELCOAT P-248",
+    "document_number": "AA02318-0000000010",
+    "revision_date": "2025-01-13",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "도전성 도료",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=22",
+    "attachment_name": "P_248_MSDS_250113.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "95017334f283d46902a1f808a8e0a4a8cb398efedda3a8b1875048f365a56bee",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ELCOAT A-201",
+    "document_number": null,
+    "revision_date": "2025-01-13",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "전도성 에폭시 접착제",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=23",
+    "attachment_name": "A_201_MSDS_250113.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "3334f6266280ee690b6b3099246b0988f070f4db180bd5005d352da3b718644f",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ELCOAT A-210",
+    "document_number": null,
+    "revision_date": "2025-01-02",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "전도성 페이스트",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=24",
+    "attachment_name": "A_210_MSDS_250102.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "0cb323edf5584ca51aa66e7260e6d2ef475f070807c6f697f8f920e9170eeec4",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ELCOAT 400S",
+    "document_number": null,
+    "revision_date": "2025-01-13",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "전다파 차폐용 도전성 코팅액",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=25",
+    "attachment_name": "400S_MSDS_250113.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "79ba0e715358cbcc438cedc28c895ff45e046b2d9910e833799c6e52ccf95c17",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ELCOAT 500S",
+    "document_number": null,
+    "revision_date": "2025-01-13",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "도전성 실리콘 페이스트",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=26",
+    "attachment_name": "500S_MSDS_250113.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "e21e529ead5cbe46ad0f710c76e76bb733ea8ab7b316c496f6a2fc5496f4dfdb",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "배관보수테이프(PRES 206, 309, 412)",
+    "document_number": "AA02318-0000000005",
+    "revision_date": "2025-01-03",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "배관보수용 테이프",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=27",
+    "attachment_name": "PRES_250103.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "028ebcde7d78bcefdaf776a1f2802e2b3fbc9afd686830a8c3ec58ddbc23014b",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "PRIMER #3100",
+    "document_number": "AA02318-0000000038",
+    "revision_date": "2025-04-14",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "순간접착제 경화 촉진제",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=28",
+    "attachment_name": "PRIMER__3100_MSDS_250414.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "2f41b0b3a54ab2c117af8876d373e06b5adb59bff30037c0a72c323e464d55ce",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "D-768 (Clean up Solvent)",
+    "document_number": "AA02318-0000000006",
+    "revision_date": "2025-01-03",
+    "supplier": "주식회사 진케미칼",
+    "manufacturer": null,
+    "use": "순간접착제 제거용",
+    "language": "ko-KR",
+    "source_url": "https://www.jinchem.com/index.cgi?page_code=otherpage&code=9ylovhyg&num=29",
+    "attachment_name": "D_768_MSDS_250103.pdf",
+    "source_type": "official_supplier_article",
+    "sha256": "20f6c41ad27364792f1b466f9e2cdaa319afd8c89661dbd8cca73d2ae9f8090f",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
