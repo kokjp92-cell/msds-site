@@ -1,0 +1,99 @@
+{
+  "status": "source_verified_not_deployed",
+  "checked_at_kst": "2026-12-16",
+  "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+  "notes": "Seven previously unavailable official PDFs opened. Product identity and Sections 1 and 16 dates checked. Product name, alias, file hash and document number checked against the current catalog and prior manifests. One additional route withheld for name mismatch.",
+  "records": [
+    {
+      "name": "ROADCON®-PEMA-PCR3000N",
+      "product_key": "ROADCONPEMAPCR3000N",
+      "section_1_manufacturer_supplier": "㈜실크로드시앤티",
+      "revision_date": "2026-01-30",
+      "version_header": 9,
+      "document_ref": "AA07538-0000000089",
+      "pdf_url": "https://www.silkroadcnt.co.kr/_upload/MAGAZINE/catalog/kr/MSDS%20ROADCON-PEMA-PCR3000N.pdf",
+      "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+      "sha256": "6632ccbeaa9cf04092f421900a3bcaea03819af04545086cefee7b76c75505a8",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "ROADCON®-PEMA-BTM3000",
+      "product_key": "ROADCONPEMABTM3000",
+      "section_1_manufacturer_supplier": "㈜실크로드시앤티",
+      "revision_date": "2026-01-30",
+      "version_header": 9,
+      "document_ref": "AA07538-0000000033",
+      "pdf_url": "https://www.silkroadcnt.co.kr/_upload/MAGAZINE/catalog/kr/MSDS_ROADCON-PEMA-BTM3000.pdf",
+      "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+      "sha256": "fd7b484d48e719e3e83d454ee61d8390e68a2815b8f0081be04b97ffe7ce6b86",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "ROADCON®-PEMA-CR",
+      "product_key": "ROADCONPEMACR",
+      "section_1_manufacturer_supplier": "㈜실크로드시앤티",
+      "revision_date": "2026-01-30",
+      "version_header": 5,
+      "document_ref": "AA07538-0000000034",
+      "pdf_url": "https://www.silkroadcnt.co.kr/_upload/MAGAZINE/catalog/kr/MSDS_ROADCON-PEMA-CR.pdf",
+      "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+      "sha256": "29d0bb65bf7352df644ada9ba59f4e8f7081d0df31672519e79a766361464faf",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "ROADCON®-PEMA-CR1000",
+      "product_key": "ROADCONPEMACR1000",
+      "section_1_manufacturer_supplier": "㈜실크로드시앤티",
+      "revision_date": "2026-01-30",
+      "version_header": 5,
+      "document_ref": "AA07538-0000000035",
+      "pdf_url": "https://www.silkroadcnt.co.kr/_upload/MAGAZINE/catalog/kr/MSDS_ROADCON-PEMA-CR1000.pdf",
+      "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+      "sha256": "3adda27aae22782586536cf6370995d2fd5ca01ff08b9037eac0521f0bca0d63",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "ROADCON®-PEMA-CSA5000",
+      "product_key": "ROADCONPEMACSA5000",
+      "section_1_manufacturer_supplier": "㈜실크로드시앤티",
+      "revision_date": "2026-01-30",
+      "version_header": 24,
+      "document_ref": "AA07538-0000000024",
+      "pdf_url": "https://www.silkroadcnt.co.kr/_upload/MAGAZINE/catalog/kr/MSDS_ROADCON-PEMA-CSA5000.pdf",
+      "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+      "sha256": "2ae7ba2ad2aee3d012e63560dcc5055dd4f112bb9b3d52c2152c23fb93e98b60",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "ROADCON®-PEMA-HR1000",
+      "product_key": "ROADCONPEMAHR1000",
+      "section_1_manufacturer_supplier": "㈜실크로드시앤티",
+      "revision_date": "2026-01-30",
+      "version_header": 24,
+      "document_ref": "AA07538-0000000027",
+      "pdf_url": "https://www.silkroadcnt.co.kr/_upload/MAGAZINE/catalog/kr/MSDS_ROADCON-PEMA-HR1000.pdf",
+      "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+      "sha256": "b66c3fc14a73cf41ea48f06313494859d57d9cacb789a92f38aa1ad3b7417d42",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "ROADCON®-PEMA-HR1500",
+      "product_key": "ROADCONPEMAHR1500",
+      "section_1_manufacturer_supplier": "㈜실크로드시앤티",
+      "revision_date": "2026-01-30",
+      "version_header": 28,
+      "document_ref": "AA07538-0000000026",
+      "pdf_url": "https://www.silkroadcnt.co.kr/_upload/MAGAZINE/catalog/kr/MSDS_ROADCON-PEMA-HR1500.pdf",
+      "source_url": "https://www.silkroadcnt.co.kr/kr/page/business/cnt_product.php",
+      "sha256": "5b57d9bc71c4bc0a280e594398e34eeeb406ea19ca3c365203c6c417cfdbeecc",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    }
+  ]
+}
