@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Shodex STANDARD SL-105、SM-105、SH-75",
+    "document_number": "SD-008KR",
+    "document_number_type": "원문 정리번호",
+    "original_issue_date": "2017-07-13",
+    "original_revision_date": "2023-11-01",
+    "manufacturer": "Resonac Corporation",
+    "supplier": "한국쇼코츠쇼 주식회사",
+    "official_source": "https://www.shokokorea.co.kr/archive-kr/?mod=document&uid=16",
+    "attachment_name": "MSP_SD-008KR-Shodex-STANDARD-SL-105、SM-105、SH-75_231101.pdf",
+    "sha256": "a1f7d98b5725ab9b1979186e34ba4ec04785bf39106f2ed3256ba7d2e01e7a93",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Shodex STANDARD M-75",
+    "document_number": "SD-051KR",
+    "document_number_type": "원문 정리번호",
+    "original_issue_date": "2017-07-13",
+    "original_revision_date": "2023-11-01",
+    "manufacturer": "Resonac Corporation",
+    "supplier": "한국쇼코츠쇼 주식회사",
+    "official_source": "https://www.shokokorea.co.kr/archive-kr/?mod=document&uid=17",
+    "attachment_name": "MSP_SD-051KR-Shodex-STANDARD-M-75_231101.pdf",
+    "sha256": "2390999d252aee8c0ff3e47acd3a02d17f9328621078428fd0b616501c6b6b02",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
