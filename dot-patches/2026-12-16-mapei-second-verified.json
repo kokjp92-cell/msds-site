@@ -1,0 +1,44 @@
+{
+  "status": "source_verified_not_deployed",
+  "checked_at_kst": "2026-12-16",
+  "source_url": "https://www.mapei.com/kr/ko/home-page",
+  "notes": "Published Korean originals from manufacturer CDN. Exact name and product code checked against full search index and prior six Mapei records. Edition date and print date are not interchangeable.",
+  "records": [
+    {
+      "name": "ADESILEX P8 BIANCO",
+      "product_code": "9000609",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2024-03-21",
+      "date_label": "판본 날짜",
+      "edition": 2,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_9000609_ko_f1f559be563b4d8dbc964ff47d7e99f1.pdf?sfvrsn=b3f886e0_0",
+      "sha256": "23e119ada762e5d838068030616e27382135618aa4993c2e2abaef90496315f5",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "ULTRABOND ECO V4 SP",
+      "product_code": "900672",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2021-05-28",
+      "date_label": "판본 날짜",
+      "edition": 2,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_900672_ko_e501d7c4bf0d4c8db5b1e62c5dfa4e28.pdf?sfvrsn=9039f125_0",
+      "sha256": "25c63671b8f9b5f573f058c4857269249367480208dcd162e40914af41b19080",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "PROSFAS",
+      "product_code": "901091",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2021-03-23",
+      "date_label": "판본 날짜",
+      "edition": 1,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_901091_ko_d9b0e0180f3c4e8f99433008337fc2e9.pdf?sfvrsn=ce90b4b4_0",
+      "sha256": "9cfac2002854470c3100031f31b36aaffe74b99c6f2122ea0f5611dfb24f423f",
+      "section_1_and_16_verified": true
+    }
+  ]
+}
