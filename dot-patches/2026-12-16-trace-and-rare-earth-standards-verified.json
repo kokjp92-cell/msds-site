@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Cerium, plasma standard solution, Specpure®, Ce 1000µg/ml",
+    "product_code": "13815",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-24",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13815~~PDF~~MTR~~KOSD~~KO~~2026-06-24+14%3A42%3A42~~Cerium++plasma+standard+solution++Specpure%EF%A3%A8++Ce+1000%3F%2Fml~~",
+    "sha256": "07a7e0c1bf3e4cbeb684a11c6130525a8c2af3b7e38333eaf02945c83e191239",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Yttrium, plasma standard solution, Specpure®, Y 1000µg/ml",
+    "product_code": "13855",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13855~~PDF~~MTR~~KOSD~~KO~~2026-06-25+14%3A14%3A13~~Yttrium++plasma+standard+solution++Specpure%EF%A3%A8++Y+1000%3F%2Fml~~",
+    "sha256": "3873f52c0a14067db8b49f6a907de7fa85b320f52a350dd9504c998f60aea0bb",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Cerium, plasma standard solution, Specpure®, Ce 10,000 µg/ml",
+    "product_code": "14371",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14371~~PDF~~MTR~~KOSD~~KO~~2025-08-08+12%3A27%3A07~~Cerium++plasma+standard+solution++Specpure%EF%A3%A8++Ce+10+000+%3F%2Fml~~",
+    "sha256": "49ce57a5af1832d64dd870792217c55c3a31935417fe4be85a81d58bdc418f33",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Bismuth, plasma standard solution, Specpure®, Bi 10,000 µg/ml",
+    "product_code": "14388",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14388~~PDF~~MTR~~KOSD~~KO~~2026-06-25+10%3A44%3A37~~Bismuth++plasma+standard+solution++Specpure%EF%A3%A8++Bi+10+000+%3F%2Fml~~",
+    "sha256": "ede695fa16d413d5532e06c55758059d42f048d029f25b04dd681afc5b4d8776",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Yttrium, plasma standard solution, Specpure®, Y 10,000 µg/ml",
+    "product_code": "14422",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14422~~PDF~~MTR~~KOSD~~KO~~2026-06-25+14%3A17%3A45~~Yttrium++plasma+standard+solution++Specpure%EF%A3%A8++Y+10+000+%3F%2Fml~~",
+    "sha256": "2132b52928261d33ce2200512db369fc9c68c2cc35f83db667035d0d5a04ffaa",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Lanthanum, plasma standard solution, Specpure®, La 10,000µg/ml",
+    "product_code": "14429",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14429~~PDF~~MTR~~KOSD~~KO~~2026-07-13+08%3A37%3A05~~Lanthanum++plasma+standard+solution++Specpure%EF%A3%A8++La+10+000%3F%2Fml~~",
+    "sha256": "dfdcf35f842cfe90885109563292265dbaf78a3107cd3cd786c34ba25b6d27f8",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Cerium, AAS standard solution, Specpure®, Ce 1000µg/ml",
+    "product_code": "30520",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-24",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA30520~~PDF~~MTR~~KOSD~~KO~~2026-06-24+14%3A47%3A39~~Cerium++AAS+standard+solution++Specpure%EF%A3%A8++Ce+1000%3F%2Fml~~",
+    "sha256": "19a09460972cb6853c3b2a915f670f844b3bbcda1c501142d073eab90702b309",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Germanium, plasma standard solution, Specpure®, Ge 10,000µg/ml",
+    "product_code": "14410",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14410~~PDF~~MTR~~KOSD~~KO~~2026-07-13+08%3A36%3A26~~Germanium++plasma+standard+solution++Specpure%EF%A3%A8++Ge+10+000%3F%2Fml~~",
+    "sha256": "6cac66fbea090172220d7f9d2c5ef64c8becdbff80cb6ad28dc74964e570d65c",
+    "status": "verified_source_not_published",
+    "duplicate_check_note": "Existing URL number 14410 is a Taejin board ID for Congo red solution, not this Fisher product."
+  }
+]
