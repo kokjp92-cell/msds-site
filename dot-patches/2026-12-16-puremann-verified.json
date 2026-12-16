@@ -1,0 +1,145 @@
+[
+  {
+    "name": "R-407C",
+    "supplier": "퓨어만 주식회사",
+    "manufacturer": null,
+    "document_number": "PM-MSDS-KR407C-V04",
+    "document_number_type": "내부 문서 번호",
+    "revision_date": "2023-03-30",
+    "language": "ko-KR",
+    "use": "냉매",
+    "source_type": "official_supplier_article",
+    "source_url": "https://puremann.com/referenceroom/%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%83%89%EB%A7%A4_r-407c_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+    "download_note": "공식 게시물의 첨부 파일에서 내려받기 (임시 다운로드 주소는 저장하지 않음).",
+    "sha256": "1b9112df6ad1b14ea17a7b0bf497d3c68b9d08403e5b0df93f5d43a17020363c",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "R-404A",
+    "supplier": "퓨어만 주식회사",
+    "manufacturer": null,
+    "document_number": "PM-MSDS-KR404A-V04",
+    "document_number_type": "내부 문서 번호",
+    "revision_date": "2023-03-30",
+    "language": "ko-KR",
+    "use": "냉매",
+    "source_type": "official_supplier_article",
+    "source_url": "https://puremann.com/referenceroom/%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%83%89%EB%A7%A4_r-404a_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+    "download_note": "공식 게시물의 첨부 파일에서 내려받기 (임시 다운로드 주소는 저장하지 않음).",
+    "sha256": "e1825dd039a63a0b1d0e259827044009651250906b629790cbd3c83c972fe5af",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "R-134a",
+    "supplier": "퓨어만 주식회사",
+    "manufacturer": null,
+    "document_number": "PM-MSDS-KR134-V05",
+    "document_number_type": "내부 문서 번호",
+    "revision_date": "2023-07-06",
+    "language": "ko-KR",
+    "use": "냉매",
+    "source_type": "official_supplier_article",
+    "source_url": "https://puremann.com/referenceroom/%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%83%89%EB%A7%A4_r-134a_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+    "download_note": "공식 게시물의 첨부 파일에서 내려받기 (임시 다운로드 주소는 저장하지 않음).",
+    "sha256": "6fbc12d58da54faf97ab98e6d7fa6bc0359c23bd1d24bfa4b5f8f829a4662326",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "PM-25U (HFC-125)",
+    "supplier": "퓨어만 주식회사",
+    "manufacturer": null,
+    "document_number": "AA14506-0000000001",
+    "document_number_type": "MSDS 번호",
+    "revision_date": "2025-02-11",
+    "language": "ko-KR",
+    "use": "냉매 등",
+    "source_type": "official_supplier_article",
+    "source_url": "https://puremann.com/referenceroom/%EC%86%8C%ED%99%94%EC%95%BD%EC%A0%9C_pm-25uhfc-125_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+    "download_note": "공식 게시물의 첨부 파일에서 내려받기 (임시 다운로드 주소는 저장하지 않음).",
+    "sha256": "3b3da48991f25df4894a66aa78776361a77c79f3ea4254e313975e5f84cef723",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "FROST 1367 (F-1367)",
+    "supplier": "퓨어만 주식회사",
+    "manufacturer": null,
+    "document_number": "AA14506-0000000011",
+    "document_number_type": "MSDS 번호",
+    "revision_date": "2022-03-10",
+    "language": "ko-KR",
+    "use": "공업용 방열 코팅제",
+    "source_type": "official_supplier_article",
+    "source_url": "https://puremann.com/referenceroom/%EB%B0%A9%EC%97%B4-%EC%BD%94%ED%8C%85%EC%A0%9C-frost-_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+    "download_note": "공식 게시물의 첨부 파일에서 내려받기 (임시 다운로드 주소는 저장하지 않음).",
+    "sha256": "a8cd8373573adbb06dec466148ba1c1b8d2bcf9eccf8e00da117aea335f1840c",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "ALTO™ 446",
+    "supplier": null,
+    "manufacturer": "퓨어만 주식회사",
+    "document_number": "AA14506-0000000014",
+    "document_number_type": "MSDS 번호",
+    "revision_date": "2025-05-12",
+    "language": "ko-KR",
+    "use": "세정제, 용제 (원문 1항 기준)",
+    "source_type": "official_supplier_article",
+    "source_url": "https://puremann.com/referenceroom/%EC%95%A1%EC%B9%A8%EB%83%89%EA%B0%81%EC%9A%A9-%EC%97%B4%EB%A7%A4%EC%B2%B4_alto-446_msds-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/",
+    "download_note": "공식 게시물의 첨부 파일에서 내려받기 (임시 다운로드 주소는 저장하지 않음).",
+    "sha256": "fbb7cb28f9ed0989f7e8224df6fa594bc74c997dbe92139ae7593117e695dec2",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false,
+    "domestic_company_role": "제조업체 (원문 1항)",
+    "review_note": "공식 게시물은 액침냉각용 열매체로 분류하지만, 원문 1항의 용도 표기를 우선했습니다. 액침냉각 적합성을 뜻하지 않습니다."
+  },
+  {
+    "name": "ALTO™ C5112 (FK-5-1-12)",
+    "supplier": null,
+    "manufacturer": "퓨어만 주식회사",
+    "document_number": null,
+    "document_number_type": null,
+    "revision_date": "2023-02-16",
+    "language": "ko-KR",
+    "use": "소화약제 (원문 1항 기준)",
+    "source_type": "official_supplier_article",
+    "source_url": "https://puremann.com/referenceroom/%EC%86%8C%ED%99%94%EC%95%BD%EC%A0%9C_alto-c5112_msds-%EB%AC%BC%EC%84%B1%ED%91%9C-%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C/",
+    "download_note": "공식 게시물의 첨부 파일에서 내려받기 (임시 다운로드 주소는 저장하지 않음).",
+    "sha256": "0e4ce210d9d7d0c2d039c61ae0bc9674219042b0027d973826fa0c41114eaff5",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false,
+    "domestic_company_role": "제조업체 (원문 1항)"
+  }
+]
