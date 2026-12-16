@@ -1,0 +1,90 @@
+[
+  {
+    "name": "2-Propanol",
+    "product_code": "A461-1, A461-4, A461-212, A461-500, A461RS19",
+    "language": "ko",
+    "supplier": "Fisher Scientific",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-17",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHA461~~PDF~~MTR~~KOSD~~KO~~2026-06-17+10%3A43%3A32~~2-Propanol~~",
+    "sha256": "2660cc019749607141960e1cfd2a999534526f0755250ee41c72512d4ecb0fd4",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "2-Propanol",
+    "product_code": "36644",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-19",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA36644~~PDF~~MTR~~KOSD~~KO~~2026-06-29+11%3A43%3A06~~2-Propanol~~",
+    "sha256": "7ab9fd3630811d8fc231da3e8e78bd640f772cfade15366b1b28fd8a3aeea9d6",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Tetrahydrofuran, UV, HPLC Grade min, unstab.",
+    "product_code": "22904",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-24",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA22904~~PDF~~MTR~~KOSD~~KO~~2026-06-24+17%3A03%3A53~~Tetrahydrofuran++UV++HPLC+Grade+min++unstab.~~",
+    "sha256": "d59da9e73956ad6f34ae1b464b37311ee4ccbf738f281bff4fa81b8b35871e1e",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Cyclohexane, HPLC Grade, 99% min",
+    "product_code": "22919",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA22919~~PDF~~MTR~~KOSD~~KO~~2025-08-08+12%3A47%3A43~~Cyclohexane++HPLC+Grade++99%25+min~~",
+    "sha256": "28da4e40b88789253e093d99896a6f78205f1e68f73e98fe8f876d37a6b61568",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Dichloromethane",
+    "product_code": "22917",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-19",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA22917~~PDF~~MTR~~KOSD~~KO~~2026-06-19+14%3A47%3A41~~Dichloromethane~~",
+    "sha256": "03a9fd203aa3c8c91597c5f796a4c71d2c5f5b9f52ab4cf8649d067358f757fc",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Dichloromethane",
+    "product_code": "41835",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA41835~~PDF~~MTR~~KOSD~~KO~~2025-08-08+11%3A23%3A47~~Dichloromethane~~",
+    "sha256": "d7d6806330d91be346e099004e842c568447c1cbcd55dc4efbbc138368ea83e8",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Cyclohexane",
+    "product_code": "364660000; 364660010; 364660025; 364661000; 364665000",
+    "language": "ko",
+    "supplier": "Acros Organics BVBA",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-13",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ACR36466~~PDF~~MTR~~KOSD~~KO~~2026-06-13+14%3A04%3A23~~Cyclohexane~~",
+    "sha256": "0a6bf793a9723c3466685f30b548f12e33c065de1b0ef696541a93ea52f47be0",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Dichloromethane, unstabilized",
+    "product_code": "D/1857/PB17, D/1857/15, D/1857/17, D/1857/27SS, D/1857/10RSS, D/1857/21RSS, D/1857/24RSS, D/1857/25RSS, D/1857/30RSS, D/1857/34RSS, D/1857/27RSS",
+    "language": "ko",
+    "supplier": "Fisher Scientific",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-16",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSUD1857~~PDF~~MTR~~KOSD~~KO~~2026-06-16+05%3A42%3A41~~Dichloromethane++unstabilized~~",
+    "sha256": "0ea86bfa8840f30e9063e4099e46faaeb74c00394b42c5510c7032793d7c1dcd",
+    "status": "verified_source_not_published"
+  }
+]
