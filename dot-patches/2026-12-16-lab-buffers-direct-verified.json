@@ -1,0 +1,116 @@
+[
+  {
+    "name": "버퍼 솔루션 pH 10.01 ± 0.02",
+    "product_code": "2283649",
+    "document_code": "M00370",
+    "original_issue_date": "2018-06-29",
+    "original_revision_date": "2023-04-05",
+    "manufacturer": "Hach Company",
+    "korean_supplier": "Hach Korea Co., Ltd.",
+    "pdf_url": "https://assets.alfalaval.com/documents/p1417c2aa/alfa-laval-buffer-solution-ph-10-safety-data-sheet-ko-kr.pdf",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "sha256": "892c430df87da8c811b1a99c45277e7bcc6e5e7b39c120c4956fd4f0e412db29",
+    "direct_download_verified": true,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Buffer solution pH 6.00, No Color, Specpure®",
+    "product_code": "42418",
+    "document_code": null,
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2025-09-26",
+    "manufacturer": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_supplier": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA42418~~PDF~~MTR~~KOSD~~KO~~2025-09-29+05%3A12%3A05~~Buffer+solution++pH+6.00+%28+%2F-0.024+%40+25%3F",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "sha256": "0feebcf8b7009b104eefa95a7e2c0ae64165bb2af100c5d0972c30d37d1b7ade",
+    "direct_download_verified": true,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Buffer solution pH 6.86, No Color, Specpure®, NIST Traceable",
+    "product_code": "42419",
+    "document_code": null,
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2026-06-25",
+    "manufacturer": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_supplier": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA42419~~PDF~~MTR~~KOSD~~KO~~2026-06-25+10%3A59%3A31~~Buffer+solution++pH+6.86+%28+%2F-0.01+%40+25%3F",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "sha256": "9dee2ee1dd8987073eec6e1ed150a02d959cfe02e74b89ddc80b0c2670f1e933",
+    "direct_download_verified": true,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Buffer solution pH 13.00",
+    "product_code": "46307",
+    "document_code": null,
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2026-06-25",
+    "manufacturer": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_supplier": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA46307~~PDF~~MTR~~KOSD~~KO~~2026-06-25+11%3A10%3A34~~Buffer+solution++pH+13.00~~",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "sha256": "b511ff2c3a7b4e06e4cf84bbcd00537e98b2b1175548617d460111e29afbd109",
+    "direct_download_verified": true,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Buffer solution pH 12.00",
+    "product_code": "42425",
+    "document_code": null,
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2026-06-25",
+    "manufacturer": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_supplier": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA42425~~PDF~~MTR~~KOSD~~KO~~2026-06-25+11%3A00%3A42~~Buffer+solution++pH+12.00~~",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "sha256": "8afff25f363d956e0a2852beec9165e1175707c72c798159f4e10fd7dd9bed96",
+    "direct_download_verified": true,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Buffer solution pH 3.00, No Color, Specpure®",
+    "product_code": "42416",
+    "document_code": null,
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2025-08-08",
+    "manufacturer": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_supplier": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA42416~~PDF~~MTR~~KOSD~~KO~~2025-08-08+11%3A40%3A05~~Buffer+solution++pH+3.00+%28+%2F-0.01+%40+25%3F",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "sha256": "8dcbe3807ae1b2c68107ef2608b6b7e8666949d5ac56c2aefa46b7de055e69c9",
+    "direct_download_verified": true,
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
