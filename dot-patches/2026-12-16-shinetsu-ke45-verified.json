@@ -1,0 +1,83 @@
+{
+  "status": "source_verified_not_published",
+  "checked_at_kst": "2026-12-16",
+  "source_url": "https://www.shinetsusilicone-global.com/sdstds/showSdsTdsList.do",
+  "notes": "Search exact product code, click SDS (not TDS), choose KOREA and Korean, then Download. PDFs checked against source popup, section 1 and section 16. Search link is durable; no direct PDF URL. Five distinct references and SHA-256 hashes. No matching code or reference in current public search index, domestic supplier mirror or earlier material inspected.",
+  "records": [
+    {
+      "name": "KE-45-B",
+      "product_code": "KE-45-B",
+      "document_ref": "0986S0 / 15",
+      "revision": "06",
+      "revision_date": "2026-06-18",
+      "pages": 8,
+      "sha256": "e22dce44290b8e8b6e87fa14e0b2c0e987f3dcc506e5410afb259ca95648a8a0",
+      "manufacturer": "신에츠화학공업주식회사",
+      "korean_supplier": "한국신에츠실리콘㈜",
+      "language": "ko-KR",
+      "source_url": "https://www.shinetsusilicone-global.com/sdstds/showSdsTdsList.do",
+      "access": "official_search",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "KE-45-R",
+      "product_code": "KE-45-R",
+      "document_ref": "0984S0 / 16",
+      "revision": "03",
+      "revision_date": "2026-06-23",
+      "pages": 8,
+      "sha256": "f558328659034b8bfa8a21f866bf3d410e44ff87f60c3d168cfc4bb91fb187ba",
+      "manufacturer": "신에츠화학공업주식회사",
+      "korean_supplier": "한국신에츠실리콘㈜",
+      "language": "ko-KR",
+      "source_url": "https://www.shinetsusilicone-global.com/sdstds/showSdsTdsList.do",
+      "access": "official_search",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "KE-45-T",
+      "product_code": "KE-45-T",
+      "document_ref": "0980S0 / 15",
+      "revision": "07",
+      "revision_date": "2026-06-23",
+      "pages": 8,
+      "sha256": "cd9566ba385c1b75383a92632e787130b92dc4ce7eabaa3f64e2e3cc01341928",
+      "manufacturer": "신에츠화학공업주식회사",
+      "korean_supplier": "한국신에츠실리콘㈜",
+      "language": "ko-KR",
+      "source_url": "https://www.shinetsusilicone-global.com/sdstds/showSdsTdsList.do",
+      "access": "official_search",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "KE-45-TS",
+      "product_code": "KE-45-TS",
+      "document_ref": "0949S0 / 11",
+      "revision": "06",
+      "revision_date": "2026-06-24",
+      "pages": 9,
+      "sha256": "0b3953e4486f129cc2ccb515d725e9999220ab49dcfc38798fc66591ade9a70f",
+      "manufacturer": "신에츠화학공업주식회사",
+      "korean_supplier": "한국신에츠실리콘㈜",
+      "language": "ko-KR",
+      "source_url": "https://www.shinetsusilicone-global.com/sdstds/showSdsTdsList.do",
+      "access": "official_search",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "KE-45-WS",
+      "product_code": "KE-45-WS",
+      "document_ref": "0951S0 / 12",
+      "revision": "05",
+      "revision_date": "2026-06-24",
+      "pages": 10,
+      "sha256": "0f9b325ffcf4f674bea276142de2f8a1b28bdb5027a46d8f8cb6831d5d0f3bd3",
+      "manufacturer": "신에츠화학공업주식회사",
+      "korean_supplier": "한국신에츠실리콘㈜",
+      "language": "ko-KR",
+      "source_url": "https://www.shinetsusilicone-global.com/sdstds/showSdsTdsList.do",
+      "access": "official_search",
+      "section_1_and_16_verified": true
+    }
+  ]
+}
