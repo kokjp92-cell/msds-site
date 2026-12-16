@@ -1,0 +1,122 @@
+[
+  {
+    "name": "싱글 TM pH 버퍼 솔루션 pH 7.00",
+    "product_code": "2770120",
+    "document_code": "M00369",
+    "original_issue_date": "2019-10-16",
+    "original_revision_date": "2023-04-03",
+    "manufacturer": "Hach Company",
+    "korean_supplier": "Hach Korea Co., Ltd.",
+    "pdf_url": "https://assets.alfalaval.com/documents/pd769fabd/alfa-laval-singlet-ph-7.00-buffer-solution-safety-data-sheet-ko-kr.pdf",
+    "public_host": "Alfa Laval official assets",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "direct_download_verified": true,
+    "sha256": "839f22b7c1e935d0e3779bcb1fa4db009839469790ae9f1dcf6c90eab7ccd4c0",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "버퍼 솔루션 pH 4.01 ± 0.02",
+    "product_code": "2770020",
+    "document_code": "M00368",
+    "original_issue_date": "2017-07-18",
+    "original_revision_date": "2023-04-03",
+    "manufacturer": "Hach Company",
+    "korean_supplier": "Hach Korea Co., Ltd.",
+    "pdf_url": "https://assets.alfalaval.com/documents/pd58f22b6/alfa-laval-singlet-ph-4.01-buffer-solution-safety-data-sheet-ko-kr.pdf",
+    "public_host": "Alfa Laval official assets",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "direct_download_verified": true,
+    "sha256": "7319162d6fe871a54e3ccee5d97e08e051782e593bea0b5d1c92ab2fab9dd760",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "염화물 표준용액, 1.00 mg/L, NIST 추적 가능",
+    "product_code": "133010",
+    "document_code": null,
+    "original_issue_date": "2021-03-09",
+    "original_revision_date": "2024-04-10",
+    "manufacturer": "Millipore",
+    "korean_supplier": "머크 주식회사",
+    "pdf_url": "https://www.merckmillipore.com/Web-IN-Site/en_US/-/EUR/ShowDocument-File?Country=KR&DocumentId=133010_SDS_KR_KO.PDF&DocumentType=MSD&DocumentUID=47465713&Language=KO&Origin=null&ProductSKU=MDA_CHEM-133010",
+    "public_host": null,
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "direct_download_verified": false,
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "화학적 산소요구량(COD) 표준용액, 200 mg/L, NIST 추적 가능",
+    "product_code": "125030",
+    "document_code": null,
+    "original_issue_date": "2020-10-08",
+    "original_revision_date": "2024-04-10",
+    "manufacturer": "Millipore",
+    "korean_supplier": "머크 주식회사",
+    "pdf_url": "https://www.merckmillipore.com/Web-BR-Site/pt_BR/-/BRL/ShowDocument-File?Country=KR&Display=inline&DocumentId=125030_SDS_KR_KO.PDF&DocumentType=MSD&DocumentUID=5021368&Language=KO&Origin=null&ProductSKU=MDA_CHEM-125030",
+    "public_host": null,
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "direct_download_verified": false,
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "TEA, 0.2M buffer solution, pH 7.5",
+    "product_code": "J61319",
+    "document_code": null,
+    "original_issue_date": "2015-04-15",
+    "original_revision_date": "2026-06-25",
+    "manufacturer": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_supplier": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAJ61319~~PDF~~MTR~~KOSD~~KO~~2026-06-25+15%3A13%3A29~~TEA++0.2M+buffer+solution++pH+7.5~~",
+    "public_host": null,
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "direct_download_verified": true,
+    "sha256": "87e44db680d5c9c797760a894c8c389e00be855ce566c3fae0b8728fa8c53133",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Buffer solution pH 4.01 (25 °C) Certipur®",
+    "product_code": "109406",
+    "document_code": null,
+    "original_issue_date": "2017-06-14",
+    "original_revision_date": "2024-04-03",
+    "manufacturer": "Millipore",
+    "korean_supplier": "머크 주식회사",
+    "pdf_url": "https://www.merckmillipore.com/Web-INTL-Site/en_US/-/USD/ShowDocument-File?Country=KR&DocumentId=109406_SDS_KR_KO.PDF&DocumentType=MSD&DocumentUID=5606924&Language=KO&Origin=null&ProductSKU=MDA_CHEM-109406",
+    "public_host": null,
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "direct_download_verified": false,
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
