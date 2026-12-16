@@ -1,0 +1,102 @@
+[
+  {
+    "name": "에탄올K95 (Ethanol K95)",
+    "document_number": "AA03906-0000000010",
+    "document_number_type": "MSDS 번호",
+    "manufacturer": "한국알콜산업주식회사",
+    "supplier": "한국알콜산업주식회사",
+    "publisher": "동진화학 공개 자료실",
+    "original_issue_date": "2020-02-10",
+    "original_revision_date": "2023-06-23",
+    "official_source": "https://dongjinchem.com/base/m05/p02.php?com_board_basic=read_form&com_board_id=8&com_board_idx=49&sub=04",
+    "pdf_url": "https://dongjinchem.com/chtml/board.php?template=base&com_board_basic=file_download&com_board_id=8&com_board_idx=49&com_board_file_seq=0",
+    "sha256": "e5e6ddf1cf39626eb794251f3d2aeb459ca4eca3b80c4d6d1b3cdeb0813b2e8b",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Propylene Glycol Industrial Grade",
+    "document_number": "99076028 / A153",
+    "document_number_type": "문서 확인번호",
+    "manufacturer": null,
+    "supplier": "한국다우케미칼(주)",
+    "publisher": "동진화학 공개 자료실",
+    "original_issue_date": "2013-11-27",
+    "original_revision_date": "2022-06-23",
+    "official_source": "https://dongjinchem.com/base/m05/p02.php?com_board_basic=read_form&com_board_id=8&com_board_idx=50&sub=04",
+    "pdf_url": "https://dongjinchem.com/chtml/board.php?template=base&com_board_basic=file_download&com_board_id=8&com_board_idx=50&com_board_file_seq=0",
+    "sha256": "831ab19f1bd5d48eb3a2bbe038c67bb67cb066be8661068dc23c0fcdc207b868",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "정제 글리세린 (Mascerol Gly-01 / Gly-02 / Gly-03)",
+    "document_number": null,
+    "document_number_type": null,
+    "manufacturer": "PT Musim Mas",
+    "supplier": "대산통상",
+    "publisher": "동진화학 공개 자료실",
+    "original_issue_date": null,
+    "original_revision_date": "2021-02-26",
+    "official_source": "https://dongjinchem.com/base/m05/p02.php?com_board_basic=read_form&com_board_id=8&com_board_idx=51&sub=04",
+    "pdf_url": "https://dongjinchem.com/chtml/board.php?template=base&com_board_basic=file_download&com_board_id=8&com_board_idx=51&com_board_file_seq=0",
+    "sha256": "a8dcceb347b7a86c057857704f07fc237063fcf2170a4620a8c187cc1be5c2d1",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "프로필렌 글리콜 푸드 (PG-F)",
+    "document_number": "AA00753-3020210023",
+    "document_number_type": "MSDS 번호",
+    "manufacturer": "SKpicglobal㈜",
+    "supplier": "SKpicglobal㈜",
+    "publisher": "동진화학 공개 자료실",
+    "original_issue_date": "1996-03-01",
+    "original_revision_date": "2026-03-31",
+    "official_source": "https://dongjinchem.com/base/m05/p02.php?com_board_basic=read_form&com_board_id=8&com_board_idx=53&sub=04",
+    "pdf_url": "https://dongjinchem.com/chtml/board.php?template=base&com_board_basic=file_download&com_board_id=8&com_board_idx=53&com_board_file_seq=1",
+    "sha256": "5c2616936e01bdf472b569bdc0eac7c1709d3e4e367ae49c39b4d2b8b7588e48",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "프로필렌 글리콜 인더스트리 (PG-I)",
+    "document_number": "AA00753-3020210022",
+    "document_number_type": "MSDS 번호",
+    "manufacturer": "SKpicglobal㈜",
+    "supplier": "SKpicglobal㈜",
+    "publisher": "동진화학 공개 자료실",
+    "original_issue_date": "1996-03-01",
+    "original_revision_date": "2026-03-31",
+    "official_source": "https://dongjinchem.com/base/m05/p02.php?com_board_basic=read_form&com_board_id=8&com_board_idx=54&sub=04",
+    "pdf_url": "https://dongjinchem.com/chtml/board.php?template=base&com_board_basic=file_download&com_board_id=8&com_board_idx=54&com_board_file_seq=1",
+    "sha256": "7d527f30ba5f12ffbfe052f68001fd03482717917c2203db31cd73226965e001",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
