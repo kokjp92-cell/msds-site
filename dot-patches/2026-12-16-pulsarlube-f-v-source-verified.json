@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Pulsarlube F 모델 시리즈 / EMPTY",
+    "product_code": "F125/F250 등",
+    "supplier": "㈜ KLT",
+    "document_scope": "자동 그리스 주유기 내부 전해액 혼합물 (그리스 아님)",
+    "language": "ko",
+    "original_revision_date": "2021-12-29",
+    "version": "Rev 04",
+    "url": "https://www.pulsarlube.com/html/_skin/seil/files/PSDS-Pulsarlube-F-Korean.pdf",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  },
+  {
+    "name": "Pulsarlube V 모델 시리즈 / EMPTY",
+    "product_code": "V125/V250 등",
+    "supplier": "㈜ KLT",
+    "document_scope": "자동 그리스 주유기 내부 전해액 혼합물 (그리스 아님)",
+    "language": "ko",
+    "original_revision_date": "2021-12-29",
+    "version": "Rev 04",
+    "url": "https://www.pulsarlube.com/html/_skin/seil/files/PSDS-Pulsarlube-V-Korean.pdf",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  }
+]
