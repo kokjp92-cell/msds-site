@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Silver, plasma standard solution, Specpure®, Ag 1000µg/ml",
+    "product_code": "13849",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13849~~PDF~~MTR~~KOSD~~KO~~2026-06-25+14%3A12%3A07~~Silver++plasma+standard+solution++Specpure%EF%A3%A8++Ag+1000%3F%2Fml~~",
+    "sha256": "ebbb136c3b15ee9785cad8981dafaa52f15acf9ec792f71ac175d3b6ae8898ae",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Tungsten, plasma standard solution, Specpure®, W 1000µg/ml",
+    "product_code": "35770",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA35770~~PDF~~MTR~~KOSD~~KO~~2025-08-08+13%3A26%3A30~~Tungsten++plasma+standard+solution++Specpure%EF%A3%A8++W+1000%3F%2Fml~~",
+    "sha256": "8404498ca4b3b87148fffda39efe08b2b8f0a15df4f63ab60dcf272bfac15a61",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Tungsten, plasma standard solution, Specpure®, W 10,000µg/ml",
+    "product_code": "35772",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA35772~~PDF~~MTR~~KOSD~~KO~~2026-06-25+14%3A20%3A51~~Tungsten++plasma+standard+solution++Specpure%EF%A3%A8++W+10+000%3F%2Fml~~",
+    "sha256": "440a3d36ba39d74d944ce36d7657db01ba8f78c2fe84542a67dd2b9c5865c9d4",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Bismuth, AAS standard solution, Specpure®, Bi 1000µg/ml",
+    "product_code": "88054",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA88054~~PDF~~MTR~~KOSD~~KO~~2026-06-25+11%3A16%3A51~~Bismuth++AAS+standard+solution++Specpure%EF%A3%A8++Bi+1000%3F%2Fml~~",
+    "sha256": "90f065027413b9825344ab27750255a1c8739855d669da2505716ad26be2fa52",
+    "status": "verified_source_not_published"
+  }
+]
