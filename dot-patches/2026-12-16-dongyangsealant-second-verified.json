@@ -1,0 +1,149 @@
+[
+  {
+    "name": "IGS707",
+    "document_number": "AA16389-0000000016",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-10-27",
+    "original_revision_date": "2025-10-17",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "review_note": "개정일은 PDF 표지 및 16항 기준이며 게시물 수정일과 구분합니다.",
+    "source_article_date_literal": null,
+    "official_source": "https://dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/22/page/2/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=22&realname=e5650f5e9ac700e82c829a279ac314b0.pdf&filename=04.%20(MSDS)_IGS707_(KR)_Rev.11(25.10.17).pdf",
+    "sha256": "01a50019a68b45bd6fc4d1051e12bfab0cab55e81babe75cad5812707d7c7e9d",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "디스-1(백색), 아쿠아픽스(백색)",
+    "document_number": "AA16389-0000000007",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-10-27",
+    "original_revision_date": "2025-10-20",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "review_note": "개정일은 PDF 표지 및 16항 기준이며 게시물 수정일과 구분합니다.",
+    "source_article_date_literal": "2026년 3월 17일",
+    "official_source": "https://dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/31/page/2/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=31&realname=ac9464f8643d1726059a9e8e96606df2.pdf&filename=08.%20(MSDS)_%EB%94%94%EC%8A%A4-1(%EB%B0%B1%EC%83%89)_(KR)_Rev.13(25.10.20).pdf",
+    "sha256": "e079f81f06070ba9d46dfb502a837d7f5aaced524d227092b2d486260328eee5",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SCS4000",
+    "document_number": "AA16389-0000000005",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-06-01",
+    "original_revision_date": "2023-12-14",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "review_note": "개정일은 PDF 표지 및 16항 기준이며 게시물 수정일과 구분합니다.",
+    "source_article_date_literal": null,
+    "official_source": "https://dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/28/page/2/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=28&realname=3f8f1ca852576e7882b02b4dff1d7bbf.pdf&filename=(MSDS)_SCS4000_(KR)_Rev.(%EC%99%84).pdf",
+    "sha256": "ef9afbecfcfe11e6c0064d77d2c4bca3f660da3fdd76b29738bcc51a4015412d",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SCS5070",
+    "document_number": "AA16389-0000000006",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2016-06-01",
+    "original_revision_date": "2025-10-20",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "review_note": "개정일은 PDF 표지 및 16항 기준이며 게시물 수정일과 구분합니다.",
+    "source_article_date_literal": "2026년 3월 17일",
+    "official_source": "https://dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/30/page/2/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=30&realname=9b340697de8dfa47e8eeb8e3dc2a8817.pdf&filename=21.%20(MSDS)_SCS5070_(KR)_Rev.9(25.10.20).pdf",
+    "sha256": "958cb42ac4ba732dd1fac9d611e302982ccbf23534cd25c9538046f553d5e43e",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "네오씰 708 유색",
+    "document_number": "AA16389-0000000004",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-10-27",
+    "original_revision_date": "2025-10-17",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "review_note": "개정일은 PDF 표지 및 16항 기준이며 게시물 수정일과 구분합니다.",
+    "source_article_date_literal": null,
+    "official_source": "https://dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/23/page/2/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=23&realname=2d3d92ed49cc0310dd076be9bf39b02b.pdf&filename=01.%20(MSDS)_%EB%84%A4%EC%98%A4%EC%94%B0%20708_%EC%9C%A0%EC%83%89_(KR)_Rev.12(25.10.17).pdf",
+    "sha256": "bd3534b698192064dbde50c7e1820e4ba7b0f8e46c0ba85937296800178a9f54",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "네오씰 708 투명",
+    "document_number": "AA16389-0000000015",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-10-27",
+    "original_revision_date": "2025-10-17",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "review_note": "개정일은 PDF 표지 및 16항 기준이며 게시물 수정일과 구분합니다.",
+    "source_article_date_literal": null,
+    "official_source": "https://dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/23/page/2/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=23&realname=ae2f7ebd5b9095bfb911f3afc926a122.pdf&filename=02.%20(MSDS)_%EB%84%A4%EC%98%A4%EC%94%B0%20708_%ED%88%AC%EB%AA%85_(KR)_Rev.12(25.10.17).pdf",
+    "sha256": "ed89f4d3f73d2590584fa2ce79e8d0a4f35eb7e973049328ad9b6084cb216516",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SCS2100",
+    "document_number": "AA16389-0000000012",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-06-01",
+    "original_revision_date": "2024-01-02",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "review_note": "개정일은 PDF 표지 및 16항 기준이며 게시물 수정일과 구분합니다.",
+    "source_article_date_literal": null,
+    "official_source": "https://dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/27/page/2/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=27&realname=79c4748ef2e5868f3d2b2fffea826282.pdf&filename=(MSDS)_SCS2100_(KR)_Rev.(%EC%99%84).pdf",
+    "sha256": "59ce7967dff95df1b68aa8bc0522c288b1a19d744df0cb7e0552aa87e81f77f1",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
