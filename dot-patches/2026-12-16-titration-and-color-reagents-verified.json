@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Ninhydrin, ACS reagent",
+    "product_code": "43846",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2024-06-09",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA43846~~PDF~~MTR~~KOSD~~KO~~2024-06-09+14%3A54%3A29~~Ninhydrin++ACS+reagent~~",
+    "sha256": "6f139159bdcb0dd778e1e0feece29b6cdd2bcfd733f32b5ff89b7c77e6eae996",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Ninhydrin",
+    "product_code": "A10409",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA10409~~PDF~~MTR~~KOSD~~KO~~2026-06-15+07%3A53%3A04~~Ninhydrin~~",
+    "sha256": "d838721e3a31afdacbda69ca4fa83cbe64fdea4f47cd595c19513adbcc724fcc",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Aqualine™ Titrant 5",
+    "product_code": "AL2200-1; AL2200-100; AL2200-212",
+    "supplier": "Fisher Scientific",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-17",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHAL2200~~PDF~~MTR~~KOSD~~KO~~2026-06-17+11%3A00%3A57~~Aqualine%C2%99+Titrant+5~~",
+    "sha256": "5f3fce2d7308f3cf2d7156aeaf223f069ecb9f5b37c7ef6d7b80268ff9349555",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "3,5-Dimethoxyphenol",
+    "product_code": "B22300",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-19",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAB22300~~PDF~~MTR~~KOSD~~KO~~2026-06-19+12%3A04%3A24~~3+5-Dimethoxyphenol~~",
+    "sha256": "21f6d00f9777a04c5e8a65c57b2b80e5f4d314ad6bed95f5594f464c67ec82cd",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Eriochrome Black T",
+    "product_code": "A17536",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA17536~~PDF~~MTR~~KOSD~~KO~~2026-06-15+08%3A44%3A06~~Eriochrome+Black+T~~",
+    "sha256": "38046659a9ba6e9c58afc729b82904da6fa8bfad736bfaf1e5ca9556b3301526",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Phenolphthalein, 0.5% w/v in alcohol",
+    "product_code": "38703",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA38703~~PDF~~MTR~~KOSD~~KO~~2026-06-25+17%3A01%3A48~~Phenolphthalein++0.5%25+w%2Fv+in+alcohol~~",
+    "sha256": "01d7cd4fc6e69283d971ebd39b309a6d3d4b2e3711ac62f14cfc627c5faacbb3",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Phenolphthalein, 1% w/v in alcohol",
+    "product_code": "38704",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA38704~~PDF~~MTR~~KOSD~~KO~~2026-06-25+12%3A26%3A50~~Phenolphthalein++1%25+w%2Fv+in+alcohol~~",
+    "sha256": "c7e1db3f53558bbc50ba151111ce626ab79d93631e6b06862527245bd92ffc0a",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Phenolphthalein",
+    "product_code": "38705",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-19",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA38705~~PDF~~MTR~~KOSD~~KO~~2026-06-20+09%3A51%3A11~~Phenolphthalein~~",
+    "sha256": "6f8d5eb4373afa7898204da9f23e30c8d51776a8a979c79ab68eec77deb03452",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Methyl Red, 0.1% w/v solution in ethanol",
+    "product_code": "38698",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA38698~~PDF~~MTR~~KOSD~~KO~~2026-07-13+08%3A45%3A51~~Methyl+Red++0.1%25+w%2Fv+solution+in+ethanol~~",
+    "sha256": "11d0b491579fc64b2bd65b9e834752da42a776392deda4c063acd98ea9bdf3d9",
+    "status": "verified_source_not_published"
+  }
+]
