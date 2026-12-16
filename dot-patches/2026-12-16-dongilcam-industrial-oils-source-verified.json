@@ -1,0 +1,69 @@
+[
+  {
+    "name": "전기절연유 1-2 (TRANSFORMER OIL 1-2)",
+    "msds_number": "AA15802-0000000006",
+    "original_revision_date": null,
+    "original_issue_date": "2023-12-01",
+    "supplier": "(주)동일캠",
+    "manufacturer": "에쓰-오일토탈윤활유(주)",
+    "url": "https://dongilchem.clickn.co.kr/file/1981193584",
+    "language": "ko",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  },
+  {
+    "name": "DIP-100,200,300",
+    "msds_number": "AA15802-0000000037",
+    "original_revision_date": "2025-04-22",
+    "original_issue_date": "2020-01-30",
+    "supplier": "(주)동일캠",
+    "url": "https://dongilchem.clickn.co.kr/file/1456501878",
+    "language": "ko",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  },
+  {
+    "name": "타발유 (펀칭유) 10P, 10PK",
+    "msds_number": "AA15802-0000000015",
+    "original_revision_date": "2024-10-22",
+    "original_issue_date": "2019-01-02",
+    "supplier": "(주)동일캠",
+    "url": "https://dongilchem.clickn.co.kr/file/1015724852",
+    "language": "ko",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  },
+  {
+    "name": "HIPOL SERIES GRINDING OIL",
+    "msds_number": "AA15802-0000000038",
+    "original_revision_date": "2026-01-28",
+    "original_issue_date": "2021-10-12",
+    "supplier": "(주)동일캠",
+    "url": "https://dongilchem.clickn.co.kr/file/1167501809",
+    "language": "ko",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  },
+  {
+    "name": "DRX MOLY EP 1",
+    "msds_number": null,
+    "original_revision_date": "2025-02-25",
+    "original_issue_date": "2021-10-02",
+    "supplier": "(주)동일캠",
+    "url": "https://dongilchem.clickn.co.kr/file/1366035310",
+    "language": "ko",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  },
+  {
+    "name": "GT_RO 70",
+    "msds_number": "AA15802-0000000043",
+    "original_revision_date": "2026-02-04",
+    "original_issue_date": "2021-11-30",
+    "supplier": "(주)동일캠",
+    "url": "https://dongilchem.clickn.co.kr/file/1722604056",
+    "language": "ko",
+    "sha256": null,
+    "status": "official_pdf_opened_sections_1_16_direct_download_pending"
+  }
+]
