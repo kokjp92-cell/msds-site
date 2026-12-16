@@ -1,0 +1,86 @@
+{
+  "status": "source_verified_not_deployed",
+  "checked_at_kst": "2026-12-16",
+  "source_url": "https://www.mapei.com/kr/ko/home-page",
+  "notes": "Manufacturer-linked Korean PDFs. Preserve edition date as printed in header, not later footer print date. Korea supplier confirmed; filing status not independently verified. One older file failed exact code gate, one PDF unavailable.",
+  "records": [
+    {
+      "name": "PRIMER SN/A",
+      "product_code": "900215",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2023-12-05",
+      "date_label": "판본 날짜",
+      "edition": 2,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_900215_ko_b82102077e9b4799b1e91bf5d2f69f28.pdf?sfvrsn=7b800c91_0",
+      "sha256": "1532924aea4cf966d9e31e1db46889951e0bc0c3df0aae12faa4d4b5dfdbd014",
+      "section_1_and_16_verified": true,
+      "notes": "Use header edition date. A later print date in the footer is not a revision. Korean supplier shown; filing status not independently verified."
+    },
+    {
+      "name": "KERALASTIC T comp.A",
+      "product_code": "901035",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2021-06-28",
+      "date_label": "판본 날짜",
+      "edition": 2,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_901035_ko_25cab4007363458ca43d6ec189fbae1a.pdf?sfvrsn=da1f5019_0",
+      "sha256": "facb63200e8f332b2eba891cd63c3b6dc8062f010718919270cb566ed0fb840a",
+      "section_1_and_16_verified": true,
+      "notes": "Use header edition date. A later print date in the footer is not a revision. Korean supplier shown; filing status not independently verified."
+    },
+    {
+      "name": "MONOLASTIC",
+      "product_code": "9016742",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2024-04-18",
+      "date_label": "판본 날짜",
+      "edition": 1,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_9016742_ko_c2c708ea4f7644f2ac401eb2bce25b41.pdf?sfvrsn=14373ec5_0",
+      "sha256": "9a6b948211c0ac440b0b391fac0079f537bb56c5ee4a3d76eeab0529e6b760af",
+      "section_1_and_16_verified": true,
+      "notes": "Use header edition date. A later print date in the footer is not a revision. Korean supplier shown; filing status not independently verified."
+    },
+    {
+      "name": "MAPEGROUT SV 11K",
+      "product_code": "9026561",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2023-03-31",
+      "date_label": "판본 날짜",
+      "edition": 2,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_9026561_ko_cb7fdd42055b4708bf8e4f2769c1fc0c.pdf?sfvrsn=8a492c7e_0",
+      "sha256": "f5662e4ad58dc069e7d797ed281a4b8b2e530989010ae1ef7ce24292e1e87ac8",
+      "section_1_and_16_verified": true,
+      "notes": "Use header edition date. A later print date in the footer is not a revision. Korean supplier shown; filing status not independently verified."
+    },
+    {
+      "name": "MAPEFLOOR FINISH 52 W /B",
+      "product_code": "903G9999",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2021-05-04",
+      "date_label": "판본 날짜",
+      "edition": 1,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_903g9999_ko_680029cfb6a146adb671eccf78b506d4.pdf?sfvrsn=84c54bec_0",
+      "sha256": "149624e6304e35a3d44c81eb388a11274c95e8e6a8c52d2d3835ae7bacae1d21",
+      "section_1_and_16_verified": true,
+      "notes": "Use header edition date. A later print date in the footer is not a revision. Korean supplier shown; filing status not independently verified."
+    },
+    {
+      "name": "KERAPOXY comp.A",
+      "product_code": "90459990",
+      "section_1_supplier": "마페이코리아",
+      "document_date": "2025-07-18",
+      "date_label": "판본 날짜",
+      "edition": 2,
+      "language": "ko-KR",
+      "pdf_url": "https://cdnmedia.mapei.com/docs/librariesprovider27/products-documents/2_90459990_ko_5cdf01a263b84be9bc2e7a96d6b80b61.pdf?sfvrsn=e7a4b90b_0",
+      "sha256": "472b9b9fe466f76631b91c50511d286484483bdc5ff090ed1263514b3d6f7943",
+      "section_1_and_16_verified": true,
+      "notes": "Use header edition date. A later print date in the footer is not a revision. Korean supplier shown; filing status not independently verified."
+    }
+  ]
+}
