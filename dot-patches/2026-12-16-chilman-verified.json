@@ -1,0 +1,99 @@
+{
+  "status": "source_verified_not_deployed",
+  "checked_at_kst": "2026-12-16",
+  "source_url": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds",
+  "notes": "Compared 29 official articles and 27 existing file paths. Reopened existing neighboring product files to prove they contain only the already listed counterpart color/component/form. Preserve exact source Section 1 supplier roles for Penetron. Use single-part SDS instead of combined PDF. CMW-1B liquid held because header date 2014-04-15 disagrees with Section 16 date 2024-03-15. Older Penetron Admix and same-product bundles excluded.",
+  "records": [
+    {
+      "name": "CMW-7003 상도 (경화제)",
+      "product_code": "CMW-7003",
+      "variant": "경화제",
+      "revision_date": "2024-03-15",
+      "section_1_supplier": "(주)칠만표방수제",
+      "language": "ko-KR",
+      "source_article": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds&wr_id=4&page=2",
+      "pdf_url": "https://www.chilman.co.kr/data/file/msds/1982183269_SYKDLjTw_2ee12ad66b22fd6664347256a250839b4d365166.pdf",
+      "sha256": "ec15c2b3377d21977fab35bf154f46ffb8c2d65a1495d2a23f5f178ddac36e17",
+      "section_1_and_16_verified": true,
+      "original_product_code_and_variant_separated": true
+    },
+    {
+      "name": "CMW-7002 중도 (경화제)",
+      "product_code": "CMW-7002",
+      "variant": "경화제",
+      "revision_date": "2024-03-15",
+      "section_1_supplier": "(주)칠만표방수제",
+      "language": "ko-KR",
+      "source_article": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds&wr_id=3&page=2",
+      "pdf_url": "https://www.chilman.co.kr/data/file/msds/1982183269_kPVhsCcf_f860e9d7189ae2e2f9e00c152212c75f5567affc.pdf",
+      "sha256": "4395b84b1dc31d83d4b812a070b4235fbe7f21b36facd51229024814156251d9",
+      "section_1_and_16_verified": true,
+      "original_product_code_and_variant_separated": true
+    },
+    {
+      "name": "Penetron Admix (자가치유 콘크리트용 방수제 - 분말)",
+      "product_code": "Penetron Admix",
+      "variant": "분말",
+      "revision_date": "2026-07-03",
+      "section_1_supplier": "㈜칠만페네트론 / ㈜칠만표방수제",
+      "language": "ko-KR",
+      "source_article": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds&wr_id=18",
+      "pdf_url": "https://www.chilman.co.kr/data/file/msds/578455e4355e8c44d66b68fae33ca196_5EvqkdN8_1fd5e8877a9fe034f73243c2011a29902dd3562e.pdf",
+      "sha256": "5e362134f2ab2bf21434c2d10b50672d38a20792cea19427e128e936dc087370",
+      "section_1_and_16_verified": true,
+      "original_product_code_and_variant_separated": true
+    },
+    {
+      "name": "CMW - 1C 회색 침투 접착 방수제",
+      "product_code": "CMW-1C",
+      "variant": "회색",
+      "revision_date": "2024-03-01",
+      "section_1_supplier": "(주)칠만표방수제",
+      "language": "ko-KR",
+      "source_article": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds&wr_id=14&page=2",
+      "pdf_url": "https://www.chilman.co.kr/data/file/msds/578455e4355e8c44d66b68fae33ca196_GOE5H6MK_c5de9964ab3e7c98056cfa1002e4961f0d131a9d.pdf",
+      "sha256": "3e68ee8e72d8e196d9a10dae6f205bf7a6797bad2500dfa0949915263d002189",
+      "section_1_and_16_verified": true,
+      "original_product_code_and_variant_separated": true
+    },
+    {
+      "name": "CMW-1A 강력접착방수제 - 분말",
+      "product_code": "CMW-1A",
+      "variant": "분말",
+      "revision_date": "2025-02-01",
+      "section_1_supplier": "(주)칠만표방수제",
+      "language": "ko-KR",
+      "source_article": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds&wr_id=16",
+      "pdf_url": "https://www.chilman.co.kr/data/file/msds/578455e4355e8c44d66b68fae33ca196_HI0kNrtX_bdaa89c75b8fa97d053224924c8a77987db2e699.pdf",
+      "sha256": "ef5d9db0966f2c942b0ed419916f6370361ae8cd252329d58b419bf52525e1d4",
+      "section_1_and_16_verified": true,
+      "original_product_code_and_variant_separated": true
+    },
+    {
+      "name": "CMW-1Q+ 원큐탄+ (녹색)",
+      "product_code": "CMW-1Q+",
+      "variant": "녹색",
+      "revision_date": "2026-05-01",
+      "section_1_supplier": "(주)칠만표방수제",
+      "language": "ko-KR",
+      "source_article": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds&wr_id=29",
+      "pdf_url": "https://www.chilman.co.kr/data/file/msds/578455e4355e8c44d66b68fae33ca196_p7FOaZEM_fb8149b574545350d62339f88fd89b205aa37fec.pdf",
+      "sha256": "ae8c472e9df3a05bbaa1e731ab986868b0e24927cc5b58b0ddecc1a0efa74189",
+      "section_1_and_16_verified": true,
+      "original_product_code_and_variant_separated": true
+    },
+    {
+      "name": "Penetron K (자가치유 콘크리트용 방수제 - 분말)",
+      "product_code": "Penetron K",
+      "variant": "분말",
+      "revision_date": "2026-07-03",
+      "section_1_supplier": "㈜칠만표방수제 / ㈜칠만공사",
+      "language": "ko-KR",
+      "source_article": "https://www.chilman.co.kr/bbs/board.php?bo_table=msds&wr_id=17",
+      "pdf_url": "https://www.chilman.co.kr/data/file/msds/578455e4355e8c44d66b68fae33ca196_tM1eds39_0a8e739b2c5922621b467f7b07cf7debc2aba8f6.pdf",
+      "sha256": "53a4a9ee38a0967d67700774cf0562ec4119981d43c45493b815431c02392d8d",
+      "section_1_and_16_verified": true,
+      "original_product_code_and_variant_separated": true
+    }
+  ]
+}
