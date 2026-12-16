@@ -1,0 +1,74 @@
+[
+  {
+    "name": "S-316",
+    "document_code": "00108 KR",
+    "product_codes": [
+      "3200044490",
+      "3200044025",
+      "9050000900",
+      "5200100690"
+    ],
+    "date_as_printed": "3/7/2025",
+    "date_normalized": "2025-03-07",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4SNVSPfbRUEI04G2yUHLz9ZH4hsy81AMijGS0NmncTTUAepcWDvVNdA%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDF opened in search PDF reader; current direct download and SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Reagent E (CODA-500 시약)",
+    "document_code": "00431 KR",
+    "product_codes": [
+      "3200346624"
+    ],
+    "date_as_printed": "12/13/2024",
+    "date_normalized": "2024-12-13",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/jp/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4PUFmv5A8cV0fXcNEIszNXkkZLaybW5UtEy2Sxy%2FLAoi0FMESz3bMnQ%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDF opened in search PDF reader; current direct download and SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "160-51 (ORP standard solution powder)",
+    "document_code": "00013 KR",
+    "product_codes": [
+      "3200043618"
+    ],
+    "date_as_printed": "12/2/2024",
+    "date_normalized": "2024-12-02",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4TQXiP8qikMcdJTxDcbasHIrlIJst2o36XOazxDqm3HmJZ%2BaJI0l7Yw%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDF opened in search PDF reader; current direct download and SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
