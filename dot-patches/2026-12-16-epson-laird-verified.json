@@ -1,0 +1,60 @@
+{
+  "status": "source_verified_not_deployed",
+  "checked_at_kst": "2026-12-16",
+  "source_notes": "Opened all four supplier originals and validated document section 1 and section 16. Existing catalog and previous staged materials checked by code, exact name and printed reference. Do not apply Korean support-table color aliases to Epson inks. PREGEN PCC 002773 alternate document numbers are held, not counted.",
+  "records": [
+    {
+      "name": "PREGEN RKBB",
+      "product_code": "002932",
+      "document_ref": "AA00018-0000000049",
+      "manufacturer": "Epson Como Printing Technologies SRL",
+      "section_1_importer": "한국엡손(주)",
+      "korean_first_issue_date": "2022-05-17",
+      "revision_date": null,
+      "language": "ko-KR",
+      "sha256": "4fb4559e3e7f4fc7feb719695c24973cc624b27034767902a1d6066c38d799a4",
+      "pdf_url": "https://my.epson.co.kr/UPFiles/MSDS/AA00018-0000000049_PREGEN%20RKBB_002932_KR.pdf",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "PREGEN ® PCK",
+      "product_code": "002967",
+      "document_ref": "AA00018-0000000050",
+      "manufacturer": "Epson Como Printing Technologies SRL",
+      "section_1_importer": "한국엡손(주)",
+      "korean_first_issue_date": "2022-05-06",
+      "revision_date": null,
+      "language": "ko-KR",
+      "sha256": "1dd0fbae7eda3835785b0afe001b3c8e831db37e885d26ff27860bd220e232ce",
+      "pdf_url": "https://my.epson.co.kr/UPFiles/MSDS/AA00018-0000000050_PREGEN%20PCK_002967_KR.pdf",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "FORDEEP SOF",
+      "product_code": "001199",
+      "document_ref": "AA00018-0000000003",
+      "manufacturer": "FOR. TEX SRL",
+      "section_1_importer": "한국엡손(주)",
+      "korean_first_issue_date": "2021-04-23",
+      "revision_date": null,
+      "language": "ko-KR",
+      "sha256": "0e0901b85202da2880eeb9300995996dfb500a0c5132e274371741b6501ff69f",
+      "pdf_url": "https://my.epson.co.kr/UPFiles/MSDS/AA00018-0000000003_FORDEEP%20SOF_001199_KR.pdf",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "Tgel 600",
+      "document_ref": "AA15573-1300158470",
+      "supplier_document_id": "130000158470",
+      "section_1_supplier": "레어드테크놀로지스코리아 유한회사",
+      "language": "ko-KR",
+      "revision": "2.0",
+      "revision_date": "2024-04-04",
+      "issued_date": "2024-08-20",
+      "sha256": "86562996423d16dad78676de062229bc9973dc2485a6407b49666997530ab768",
+      "source_url": "https://www.laird.com/products/thermal-interface-materials/grease/tgel-600",
+      "pdf_url": "https://www.laird.com/sites/default/files/2025-01/130000158470%20Tgel%20600%20SDS%20Korea-Korean.pdf",
+      "section_1_and_16_verified": true
+    }
+  ]
+}
