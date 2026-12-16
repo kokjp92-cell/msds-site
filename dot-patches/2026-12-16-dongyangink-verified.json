@@ -1,0 +1,47 @@
+[
+  {
+    "name": "UV용 HC-저취세척제",
+    "aliases": [
+      "HI-CURE 저취세척제"
+    ],
+    "document_number": "AA01357-0000001516",
+    "manufacturer": "(주)동양잉크",
+    "supplier": "(주)동양잉크",
+    "original_issue_date": "2026-01-13",
+    "original_revision_date": null,
+    "official_source": "https://www.dongyangink.com/MSDSDATA/?bmode=view&idx=170552879",
+    "pdf_url": null,
+    "attachment_note": "공식 게시글에서 같은 제품의 PDF 첨부 선택",
+    "sha256": "1a10506d30e81a0e83f3c7fe7a3c13bd2b800849e75ed1af890ad8c778a3697b",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "HC-형광 청",
+    "aliases": [
+      "HI-CURE NP청",
+      "HC-형광청"
+    ],
+    "document_number": "AA01357-0000001407",
+    "manufacturer": "(주)동양잉크",
+    "supplier": "(주)동양잉크",
+    "original_issue_date": "2026-01-13",
+    "original_revision_date": null,
+    "official_source": "https://www.dongyangink.com/MSDSDATA/?bmode=view&idx=171188557",
+    "pdf_url": null,
+    "attachment_note": "공식 게시글에서 같은 제품의 PDF 첨부 선택",
+    "sha256": "e1971ad25d832b86fab31f9c5182b60e1aec609a29dfc89f24c03e272061bb37",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
