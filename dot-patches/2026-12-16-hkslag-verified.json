@@ -1,0 +1,112 @@
+{
+  "status": "source_verified_not_deployed",
+  "checked_at_kst": "2026-12-16",
+  "source_url": "https://www.hkslag.co.kr/bbs/data",
+  "notes": "Official supplier articles and original Korean files checked. Preserve listed Section 1 supplier, exact SDS numbers and date label; 2023-07-25 for the Yeongheung sheet is its first issue, not a revision. Do not infer that a filing was personally verified.",
+  "records": [
+    {
+      "name": "고로슬래그미분말(3종)",
+      "document_ref": "AA23714-0000000003",
+      "section_1_supplier": "한국기초소재 주식회사",
+      "document_date": "2025-08-08",
+      "date_label": "최종 개정일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=839814",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=839814&sel_no=0",
+      "sha256": "efa62f6971cc0fc29c2156ee0d5a9b4c62c3d34abd0a667ea58f78160f96c8a1",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "고로슬래그 시멘트 1종",
+      "document_ref": "AA23714-0000000001",
+      "section_1_supplier": "한국기초소재 주식회사",
+      "document_date": "2025-08-08",
+      "date_label": "최종 개정일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=839824",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=839824&sel_no=0",
+      "sha256": "6ccd481d26c7b01f72f44f67aa101a7fa36463c90457acc75c0ac88a37a87a35",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "고로슬래그 시멘트 2종",
+      "document_ref": "AA23714-0000000002",
+      "section_1_supplier": "한국기초소재 주식회사",
+      "document_date": "2025-08-08",
+      "date_label": "최종 개정일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=839834",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=839834&sel_no=0",
+      "sha256": "a0b2c03b82ff66016467ff3c94dfcadb1807ea6b79324b61cc47592e31a577ec",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "고화재",
+      "document_ref": "AA23714-0000000004",
+      "section_1_supplier": "한국기초소재 주식회사",
+      "document_date": "2025-08-08",
+      "date_label": "최종 개정일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=839844",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=839844&sel_no=0",
+      "sha256": "04a270a53012212d7cc8de0a8330c5fda6ad3b1f702c047a4b5961a14c04b5b3",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "저발열시멘트",
+      "document_ref": "AA23714-0000000005",
+      "section_1_supplier": "한국기초소재 주식회사",
+      "document_date": "2025-08-08",
+      "date_label": "최종 개정일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=839854",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=839854&sel_no=0",
+      "sha256": "3b07c223eefd221a3e84b691ac4c2d9252f5904f4e4e36948f6378acbbadc229",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "조강형 저발열시멘트",
+      "document_ref": "AA23714-0000000006",
+      "section_1_supplier": "한국기초소재 주식회사",
+      "document_date": "2025-08-08",
+      "date_label": "최종 개정일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=839864",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=839864&sel_no=0",
+      "sha256": "06e8429c28f780fd8fe1b38d91df055b1cfa089e3f091126e1aa549df4ecf02e",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "플라이 애시 (FLY ASH)",
+      "document_ref": "AA04866-0000000005",
+      "section_1_supplier": "한국남동발전 ㈜ 영흥발전본부",
+      "document_date": "2023-07-25",
+      "date_label": "최초 작성 일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=939454",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=939454&sel_no=0",
+      "sha256": "f9aec7ce9e194cf483a4560f34f4d414fd051a8fc2ecb5a052cb6a1f7f940e03",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    },
+    {
+      "name": "플라이 애시(FLY ASH)",
+      "document_ref": "AA23735-0000000002",
+      "section_1_supplier": "보령플라이애쉬시멘트산업(주)",
+      "document_date": "2026-04-10",
+      "date_label": "최종 개정일자",
+      "filing_status_not_inferred": true,
+      "source_url": "https://www.hkslag.co.kr/bbs_shop/read.htm?me_popup=0&auto_frame=&cate_sub_idx=0&search_first_subject=&list_mode=board&board_code=data&search_key=&key=&page=&idx=939464",
+      "pdf_url": "https://www.hkslag.co.kr/bbs_shop/file_download.php?board_code=data&board_idx=939464&sel_no=0",
+      "sha256": "c15c1c1fabed38e3135495d274d79b2d6cf6df99067db846ede9940e13e28e28",
+      "language": "ko-KR",
+      "section_1_and_16_verified": true
+    }
+  ]
+}
