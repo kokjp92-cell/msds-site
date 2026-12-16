@@ -1,0 +1,52 @@
+[
+  {
+    "name": "500-NH3-IFS (Ammonia selective electrode inner filling solution)",
+    "product_codes": [
+      "3200697173",
+      "3200700179"
+    ],
+    "document_code": "00810",
+    "footer_code": "M005177",
+    "date_as_printed": "3/5/2026",
+    "date_normalized": "2026-03-05",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/jp/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/jp/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4IBYKnnfNmKh7cqXXXYwFQZESR7BrINL3dEfN%2FWBU2E33SAMa97OkKQ%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDF text opened from search index; current PDF bytes and SHA256 not validated",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Alminiumoxide",
+    "product_codes": [
+      "9039001900",
+      "3200044431"
+    ],
+    "document_code": "00422 KR",
+    "footer_code": "M003116C",
+    "date_as_printed": "11/14/2024",
+    "date_normalized": "2024-11-14",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/jp/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/jp/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4ES2fibhuBrgJun%2FmAQrQLfWdoy4FGXlYRHlwbC021ISg47vswZOC7A%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDF text opened from search index; current PDF bytes and SHA256 not validated",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
