@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Praseodymium, plasma standard solution, Specpure®, Pr 1000µg/ml",
+    "product_code": "13812",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13812~~PDF~~MTR~~KOSD~~KO~~2025-08-08+12%3A07%3A01~~Praseodymium++plasma+standard+solution++Specpure%EF%A3%A8++Pr+1000%3F%2Fml~~",
+    "sha256": "2e4afd17a6bd060048437e2170842d699492cc84c5488f9411b62cf2f5902f3b",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Sodium acetate trihydrate",
+    "product_code": "11553",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA11553~~PDF~~MTR~~KOSD~~KO~~2026-06-14+11%3A45%3A11~~Sodium+acetate+trihydrate~~",
+    "sha256": "8301a26a4cde91e14888492ba497c55fd39b69cd271edafa3f6619c0645f4704",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Sodium acetate, 1M aqueous solution, pH 4.5",
+    "product_code": "J63669",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAJ63669~~PDF~~MTR~~KOSD~~KO~~2026-06-25+15%3A22%3A59~~Sodium+acetate++1M+aqueous+solution++pH+4.5~~",
+    "sha256": "22b6dc416da151c2c0f91d39542f9566738a086b1d1f01f78a1df508e250934a",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Ammonium Acetate",
+    "product_code": "A637-3, A637-10, A637-10LC, A637-500",
+    "language": "ko",
+    "supplier": "Fisher Scientific",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-17",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHA637~~PDF~~MTR~~KOSD~~KO~~2026-06-17+10%3A50%3A38~~Ammonium+Acetate~~",
+    "sha256": "ef94b82a6cbd8ec3171833dd94b505993d8109001fc9caa4945f1be00efe6cdc",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Sodium acetate, 3M aqueous solution, pH 7.0",
+    "product_code": "J60899",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAJ60899~~PDF~~MTR~~KOSD~~KO~~2026-06-25+15%3A09%3A41~~Sodium+acetate++3M+aqueous+solution++pH+7.0~~",
+    "sha256": "8860c3dec514c856e368a682a3796c818c1a0b359c7355174091de2b3215e923",
+    "status": "verified_source_not_published"
+  }
+]
