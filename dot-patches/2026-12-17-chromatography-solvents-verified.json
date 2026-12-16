@@ -1,0 +1,123 @@
+[
+  {
+    "name": "n-Hexane, HPLC Grade",
+    "product_code": "39199",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-03-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA39199~~PDF~~MTR~~KOSD~~KO~~2026-03-14+15%3A50%3A18~~n-Hexane++HPLC+Grade~~",
+    "sha256": "a9776f4ca14063215cdc16cae9e2a113c8f2151d54d07d9886607dd13fb750c6",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Hexane",
+    "product_code": "H/0406/15, H/0406/15X, H/0406/17, H/0406/17CN, H/0406/21, H/0406/25SS, H/0406/27SS, H/0406/DH25, H/0406/PB17, H/0406/PB17X, H/0406/21RSS, H/0406/10RSS, H/0406/25RSS, H/0406/30RSS, H/0406/27RSS",
+    "language": "ko",
+    "supplier": "Fisher Scientific UK",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-16",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSUH0406~~PDF~~MTR~~KOSD~~KO~~2026-06-16+07%3A49%3A14~~Hexane~~",
+    "sha256": "b4a099db7b9f99f153a41656737167ae145569a268b013d15fb07535f6acb518",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Hexanes",
+    "product_code": "H303-1; H303-4; H303-4LC; H303RS-19; H303RS-28; H303RS-50; H303RS-115; H303RS-200; H303SK-4; H303SS-19; H303SS-28; H303SS-50; H303SS-115; H303SS-200",
+    "language": "ko",
+    "supplier": "Fisher Scientific",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-17",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHH303~~PDF~~MTR~~KOSD~~KO~~2026-06-17+12%3A19%3A42~~Hexanes~~",
+    "sha256": "cd01d3434762569a0129aaf2d81e8d77cc1ca18c92ab4a5290c10a807d604ebd",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Toluene, HPLC Grade",
+    "product_code": "22903",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2024-06-09",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA22903~~PDF~~MTR~~KOSD~~KO~~2024-06-19+08%3A51%3A53~~Toluene++HPLC+Grade~~",
+    "sha256": "7136dbf435e3e346972fdac5f5390e60a464e97a99a0e1d72727f58448a0be59",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Toluene, Environmental Grade",
+    "product_code": "43061",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA43061~~PDF~~MTR~~KOSD~~KO~~2026-06-15+05%3A14%3A19~~Toluene++Environmental+Grade~~",
+    "sha256": "972ee546e5087e5e95dc2135d0c6627371bbbebbe7b3bda91eef7e31b810b533",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Ethyl acetate",
+    "product_code": "E/0903/15, E/0903/17",
+    "language": "ko",
+    "supplier": "Fisher Scientific UK",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-16",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSUE0903~~PDF~~MTR~~KOSD~~KO~~2026-06-16+06%3A05%3A24~~Ethyl+acetate~~",
+    "sha256": "5de10ec69d161998189a30e7e0d659413f3b4bd1b15bc7980cd8e6e90a809d90",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Acetone, HPLC Grade, 99.5+%",
+    "product_code": "22928",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-24",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA22928~~PDF~~MTR~~KOSD~~KO~~2026-06-24+17%3A04%3A43~~Acetone++HPLC+Grade++99.5+%25~~",
+    "sha256": "a98c1d43683032d540c8ff62143094d7dc398eb26ce4da28b6e88ea1e52a2e7c",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Methanol",
+    "product_code": "41467",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-19",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA41467~~PDF~~MTR~~KOSD~~KO~~2026-06-19+15%3A06%3A22~~Methanol~~",
+    "sha256": "cb162d71454f89334e28a0601482d4228c91dcbd717530f0cae1f6a20541a4ae",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Methanol",
+    "product_code": "326950000; 326950010; 326950025; 326951000; 326950250",
+    "language": "ko",
+    "supplier": "Acros Organics BVBA",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-13",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ACR32695~~PDF~~MTR~~KOSD~~KO~~2026-06-13+16%3A58%3A58~~Methanol~~",
+    "sha256": "c4816f8be855f8e8d88ae9656e53b7674e77f9074a0dd2f5fadbf717c8b1ec7e",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "tert-Butyl methyl ether",
+    "product_code": "375210000; 375210010; 375211000",
+    "language": "ko",
+    "supplier": "Acros Organics BVBA",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2024-06-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ACR37521~~PDF~~MTR~~KOSD~~KO~~2024-06-08+08%3A39%3A33~~tert-Butyl+methyl+ether~~",
+    "sha256": "97133ac9e8d737e98ea203a61acb61a96822269b6d21fb0efe3021b2dcbe597d",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Methanol",
+    "product_code": "41838",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-19",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA41838~~PDF~~MTR~~KOSD~~KO~~2026-06-19+15%3A07%3A36~~Methanol~~",
+    "sha256": "49eab3891494be9645971898c5c60e081d03808e1d40b36fd5fc7bcde1f1be90",
+    "status": "verified_source_not_published"
+  }
+]
