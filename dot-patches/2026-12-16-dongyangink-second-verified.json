@@ -1,0 +1,40 @@
+[
+  {
+    "name": "HI-CURE LB군청",
+    "document_number": "AA01357-0000001521",
+    "manufacturer": "(주)동양잉크",
+    "supplier": "(주)동양잉크",
+    "original_issue_date": "2026-04-15",
+    "original_revision_date": null,
+    "official_source": "https://www.dongyangink.com/MSDSDATA/?bmode=view&idx=170878037",
+    "pdf_url": null,
+    "attachment_note": "공식 게시글에서 같은 제품의 PDF 첨부 선택",
+    "sha256": "b0a41c4917b68ccce36688192a65ca3f160dbfa6dc0bce649e8e9d5e3e6c8ce8",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "HC-INVISIBLE",
+    "document_number": "AA01357-0000001526",
+    "manufacturer": "(주)동양잉크",
+    "supplier": "(주)동양잉크",
+    "original_issue_date": "2026-04-27",
+    "original_revision_date": null,
+    "official_source": "https://www.dongyangink.com/MSDSDATA/?bmode=view&idx=171033972",
+    "pdf_url": null,
+    "attachment_note": "공식 게시글에서 같은 제품의 PDF 첨부 선택",
+    "sha256": "12b585bb915a26d30dbcb9b945d077dadf9941c52772f169984ec397b2b63275",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
