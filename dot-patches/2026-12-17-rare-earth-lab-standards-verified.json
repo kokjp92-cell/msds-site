@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Dysprosium, plasma standard solution, Specpure®, Dy 1000µg/ml",
+    "product_code": "13838",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13838~~PDF~~MTR~~KOSD~~KO~~2026-06-25+10%3A41%3A58~~Dysprosium++plasma+standard+solution++Specpure%EF%A3%A8++Dy+1000%3F%2Fml~~",
+    "sha256": "2028ae10e2ebb6dad7b30c77c71607d2849bb714d63e3ed67a556f90aff7852a",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Hafnium, plasma standard solution, Specpure®, Hf 1000µg/ml",
+    "product_code": "13843",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13843~~PDF~~MTR~~KOSD~~KO~~2025-08-08+12%3A12%3A24~~Hafnium++plasma+standard+solution++Specpure%EF%A3%A8++Hf+1000%3F%2Fml~~",
+    "sha256": "34a570c05ff8757956cd84221ec77c81a3fcea7e63a32e0dc4af94f36432a029",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Neodymium, plasma standard solution, Specpure®, Nd 1000µg/ml",
+    "product_code": "13882",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13882~~PDF~~MTR~~KOSD~~KO~~2025-08-08+12%3A19%3A14~~Neodymium++plasma+standard+solution++Specpure%EF%A3%A8++Nd+1000%3F%2Fml~~",
+    "sha256": "f4f39bd97d12374d904ef75cf072a491228f7b44d19dea352788d29cd1451a04",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Terbium, plasma standard solution, Specpure®, Tb 10,000µg/ml",
+    "product_code": "14383",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14383~~PDF~~MTR~~KOSD~~KO~~2026-06-25+14%3A15%3A51~~Terbium++plasma+standard+solution++Specpure%EF%A3%A8++Tb+10+000%3F%2Fml~~",
+    "sha256": "7c1c8e5b22aa9afe6e411313180b4e51ba8cb85ed5fc19f709ecc60727cb2beb",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Erbium, AAS standard solution, Specpure®, Er 1000µg/ml",
+    "product_code": "88063",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA88063~~PDF~~MTR~~KOSD~~KO~~2026-06-25+11%3A17%3A39~~Erbium++AAS+standard+solution++Specpure%EF%A3%A8++Er+1000%3F%2Fml~~",
+    "sha256": "8f8dbf8d171f8eb0ad6c2efdce84cc35e2da9dc64d1f723309abd2732d1fd32c",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Europium, AAS standard solution, Specpure®, Eu 1000µg/ml",
+    "product_code": "88064",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA88064~~PDF~~MTR~~KOSD~~KO~~2026-06-25+11%3A17%3A51~~Europium++AAS+standard+solution++Specpure%EF%A3%A8++Eu+1000%3F%2Fml~~",
+    "sha256": "e96a96fc2bc43f0649de938075f65a11839aeaf0513732e0c8318f695c1dc21e",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Samarium, plasma standard solution, Specpure®, Sm 10,000µg/ml",
+    "product_code": "14417",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14417~~PDF~~MTR~~KOSD~~KO~~2026-06-25+14%3A15%3A41~~Samarium++plasma+standard+solution++Specpure%EF%A3%A8++Sm+10+000%3F%2Fml~~",
+    "sha256": "3fab737ab115e207f0192e759dae88992e04842a00a914cbfb437458565380c5",
+    "status": "verified_source_not_published",
+    "duplicate_check_note": "Taejin board ID is Wright stain, not Fisher product code."
+  },
+  {
+    "name": "Neodymium, plasma standard solution, Specpure®, Nd 10,000µg/ml",
+    "product_code": "14431",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2025-08-08",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA14431~~PDF~~MTR~~KOSD~~KO~~2025-08-08+12%3A37%3A03~~Neodymium++plasma+standard+solution++Specpure%EF%A3%A8++Nd+10+000%3F%2Fml~~",
+    "sha256": "88c3a94268fb07553fbb981081b282cbd713cd253aa949f9a6ba14e0fb61bd18",
+    "status": "verified_source_not_published",
+    "duplicate_check_note": "Taejin board ID is zinc sulfate solution, not Fisher product code."
+  }
+]
