@@ -1,0 +1,112 @@
+[
+  {
+    "name": "SG559",
+    "document_number": "AA12549-0000000009",
+    "original_issue_date": "2024-01-11",
+    "original_revision_date": null,
+    "manufacturer": "트렘코씨피지코리아(유)",
+    "supplier": "트렘코씨피지코리아(유)",
+    "official_source": "https://www.trctrading.co.kr/kor/technical/pds.php?spart=2",
+    "pdf_url": "https://www.trctrading.co.kr/aseoul_bbs/down.php?idx=91&d=1",
+    "sha256": "66db847875b499522247286fd9bd0fb56360d6aeaad8001f407533d8cb96220a",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SG555",
+    "document_number": "AA12549-0000000002",
+    "original_issue_date": "2023-10-25",
+    "original_revision_date": null,
+    "manufacturer": "트렘코씨피지코리아(유)",
+    "supplier": "트렘코씨피지코리아(유)",
+    "official_source": "https://www.trctrading.co.kr/kor/technical/pds.php?spart=2",
+    "pdf_url": "https://www.trctrading.co.kr/aseoul_bbs/down.php?idx=92&d=1",
+    "sha256": "67ba315ec4f4cfcd0fedc39a798223d0d5905d9c9fbbe39ca7a66bac0fe65c4c",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SG300",
+    "document_number": "AA12549-0000000001",
+    "original_issue_date": "2023-10-25",
+    "original_revision_date": null,
+    "manufacturer": "트렘코씨피지코리아(유)",
+    "supplier": "트렘코씨피지코리아(유)",
+    "official_source": "https://www.trctrading.co.kr/kor/technical/pds.php?spart=2",
+    "pdf_url": "https://www.trctrading.co.kr/aseoul_bbs/down.php?idx=93&d=1",
+    "sha256": "5ea9c40135cc7fb79f3042c6e2363f1003cf12ea57628f0838ae648b2ad2f61c",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Tremglaze 50",
+    "document_number": "AA12549-0000000004",
+    "original_issue_date": "2023-10-25",
+    "original_revision_date": null,
+    "manufacturer": "트렘코씨피지코리아(유)",
+    "supplier": "트렘코씨피지코리아(유)",
+    "official_source": "https://www.trctrading.co.kr/kor/technical/pds.php?spart=2",
+    "pdf_url": "https://www.trctrading.co.kr/aseoul_bbs/down.php?idx=94&d=1",
+    "sha256": "38134269c7b8daef49ee1cd2e3d8a70e6e9c12094307582d5dcdf4baa8a7f7db",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SG555K",
+    "document_number": "AA12549-0000000013",
+    "original_issue_date": "2024-06-17",
+    "original_revision_date": null,
+    "manufacturer": "트렘코씨피지코리아(유)",
+    "supplier": "트렘코씨피지코리아(유)",
+    "official_source": "https://www.trctrading.co.kr/kor/technical/pds.php?spart=2",
+    "pdf_url": "https://www.trctrading.co.kr/aseoul_bbs/down.php?idx=95&d=1",
+    "sha256": "d6056cd1595cee87078388d79f3e0159d1b0e3dcd8f9860c8dc860fc9a45359c",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Shodex STANDARD P-82 (Pullulan)",
+    "document_number": "SD-009KR",
+    "document_number_type": "원문 정리번호",
+    "original_issue_date": "2014-08-22",
+    "original_revision_date": "2023-11-01",
+    "manufacturer": "Resonac Corporation",
+    "supplier": "한국쇼코츠쇼 주식회사",
+    "official_source": "https://www.shokokorea.co.kr/archive-kr/?mod=document&uid=18",
+    "attachment_name": "MSP_SD-009KR-Shodex-STANDARD-P-82_231101.pdf",
+    "sha256": "d2e59d49803e574482577d59be013dceb06be874d1401c739f39c2084a2c7aab",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_note": "게시물 본문에 PMMA라고 적혀 있으나 게시물 제목과 PDF 1·3항의 제품 및 성분은 풀루란. PMMA 문서로 사용하지 않음.",
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
