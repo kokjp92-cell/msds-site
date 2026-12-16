@@ -1,0 +1,39 @@
+{
+  "status": "source_verified_not_deployed",
+  "checked_at_kst": "2026-12-16",
+  "notes": "Do not infer product color from the country-specific list; these names were read visually in Section 1. Red is corroborated by Epson official operation guide, grey by Korean product support table. Section 16 Korean first issue recorded separately from source original date. PDFs are scanned or incorrectly encoded; not candidates for automatic GHS extraction. C13T51H710 held: one-A header versus two-A overprint in the same file.",
+  "records": [
+    {
+      "name": "GREY GENESTA RE-G 3L",
+      "product_code": "C13T51JC10",
+      "document_ref": "AA00018-0000000035",
+      "section_1_manufacturer": "EPSON EUROPE B.V.",
+      "section_1_importer": "한국엡손(주)",
+      "korean_first_issue_date": "2021-04-20",
+      "revision_date": null,
+      "pages": 10,
+      "sha256": "a0751d5be4ecddb7480f38348b1b63838f39afa34a5814405589065de2822f5f",
+      "language": "ko-KR",
+      "source_url": "https://www.epson.co.kr/고객지원/프린터/대형-프린터/SureColor-시리즈/ML-18010-180/s/SPT_C11CL79102",
+      "pdf_url": "https://my.epson.co.kr/UPFiles/MSDS/AA00018-0000000035_C13T51JC10_KR.pdf",
+      "section_1_and_16_visually_verified": true,
+      "automatic_GHS_import": false
+    },
+    {
+      "name": "RED GENESTA RE-E",
+      "product_code": "C13T52U610",
+      "document_ref": "AA00018-0000000045",
+      "section_1_manufacturer": "SEIKO EPSON CORPORATION",
+      "section_1_importer": "한국엡손(주)",
+      "korean_first_issue_date": "2022-03-17",
+      "revision_date": null,
+      "pages": 9,
+      "sha256": "fec0b043a28f7362957a7b9e077bd1d0fd2003a8760c8268512eb3ef91c0e235",
+      "language": "ko-KR",
+      "source_url": "https://www.epson.co.kr/고객지원/프린터/대형-프린터/SureColor-시리즈/ML-18010-180/s/SPT_C11CL79102",
+      "pdf_url": "https://my.epson.co.kr/UPFiles/MSDS/AA00018-0000000045_C13T52U610_KR.pdf",
+      "section_1_and_16_visually_verified": true,
+      "automatic_GHS_import": false
+    }
+  ]
+}
