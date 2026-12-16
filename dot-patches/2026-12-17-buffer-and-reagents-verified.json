@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Buffer solution pH 10, Carbonate buffer",
+    "product_code": "258600000; 258600010; 258605000",
+    "language": "ko",
+    "supplier": "Acros Organics BVBA",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-13",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ACR25860~~PDF~~MTR~~KOSD~~KO~~2026-06-13+18%3A33%3A29~~Buffer+solution+pH+10++Carbonate+buffer~~",
+    "sha256": "de005fdb23a78d463be844bebe9a2842fe32d0421622f6b417e3737ed3a00f8b",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Phosphate, 0.5M buffer solution, pH 7.4",
+    "product_code": "J60785",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAJ60785~~PDF~~MTR~~KOSD~~KO~~2026-06-25+13%3A24%3A16~~Phosphate++0.5M+buffer+solution++pH+7.4~~",
+    "sha256": "7719ea676eef5d0f3d71ae77382ef535bdd7f3973768d8b1809974bf5cacae14",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Borate, 0.5M buffer solution, pH 8.0",
+    "product_code": "J63742",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAJ63742~~PDF~~MTR~~KOSD~~KO~~2026-06-25+11%3A53%3A55~~Borate++0.5M+buffer+solution++pH+8.0~~",
+    "sha256": "a0f70dac2281b3db5f3683dd51fad68623bd5b176ff5fa59b65692dfc4663023",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Sodium borate, 0.5M buffer solution, pH 8.0",
+    "product_code": "J60068",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAJ60068~~PDF~~MTR~~KOSD~~KO~~2026-06-25+11%3A30%3A33~~Sodium+borate++0.5M+buffer+solution++pH+8.0~~",
+    "sha256": "08053a0d544697095494b754f0b0a2d03957920f1f100117af0b3e27723d9d28",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Potassium hydrogen phthalate",
+    "product_code": "A12895",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA12895~~PDF~~MTR~~KOSD~~KO~~2026-06-14+18%3A58%3A26~~Potassium+hydrogen+phthalate~~",
+    "sha256": "8cddc98c9bdff04c9dc822af02540173b845cb1ffedd886fb058a8407771c83d",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Potassium hydrogen sulfate, fused, ACS",
+    "product_code": "13800",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-24",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA13800~~PDF~~MTR~~KOSD~~KO~~2026-06-24+17%3A02%3A02~~Potassium+hydrogen+sulfate++fused++ACS~~",
+    "sha256": "e7c0289beddfa9479edd6fb1883677db6c5474e042f0fac1ddd4de83ad561306",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Boric acid",
+    "product_code": "36771",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA36771~~PDF~~MTR~~KOSD~~KO~~2026-06-14+18%3A52%3A18~~Boric+acid~~",
+    "sha256": "b1de14fff6b78971b0e9594370d1f0f027307f6e4a104c8fcbc9fcffd77ad428",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Potassium hydrogen sulfate",
+    "product_code": "A12428",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-20",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA12428~~PDF~~MTR~~KOSD~~KO~~2026-06-20+18%3A24%3A51~~Potassium+hydrogen+sulfate~~",
+    "sha256": "28426b849760f4179a0ab267e633e208292e161bd90ba304429230e3f3752717",
+    "status": "verified_source_not_published"
+  }
+]
