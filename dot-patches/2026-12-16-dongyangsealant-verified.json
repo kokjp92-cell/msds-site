@@ -1,0 +1,86 @@
+[
+  {
+    "name": "SCS505",
+    "document_number": "AA16389-0000000001",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-10-27",
+    "original_revision_date": "2025-10-17",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "source_article_update_label": "2026-03-17",
+    "review_note": "게시물 표기와 PDF 생성 메타데이터는 2026-03-17입니다. MSDS 자체 개정일은 파일명, 표지, 16항이 일치하는 2025-10-17로 기록합니다.",
+    "official_source": "https://www.dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/24/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=24&realname=65101c7bdfb7d4abd398703e5ad02256.pdf&filename=03.%20(MSDS)_SCS505_(KR)_Rev.11(25.10.17).pdf",
+    "sha256": "706abd4d10aef02a8186de42621ef007016c7af8630499f5799d7d72ed3c6c9c",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SCS900N",
+    "document_number": "AA16389-0000000003",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-10-27",
+    "original_revision_date": "2025-10-17",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "source_article_update_label": "2026-03-17",
+    "review_note": "게시물 표기와 PDF 생성 메타데이터는 2026-03-17입니다. MSDS 자체 개정일은 파일명, 표지, 16항이 일치하는 2025-10-17로 기록합니다.",
+    "official_source": "https://www.dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/26/",
+    "pdf_url": "https://dongyangsealant.co.kr/exec/front/Board/download/?no=26&realname=055ee4ee90b062705316da7a61d3c34e.pdf&filename=09%20(MSDS)_SCS900N_(KR)_Rev.11(25.10.17).pdf",
+    "sha256": "5215b03f7ae16e90ec187b847ed04dd23234dbcb98562508b271399b97b3a7e5",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SCS600 유색",
+    "document_number": "AA16389-0000000002",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-05-30",
+    "original_revision_date": "2025-10-17",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "source_article_update_label": "2026-03-17",
+    "review_note": "게시물 표기와 PDF 생성 메타데이터는 2026-03-17입니다. MSDS 자체 개정일은 파일명, 표지, 16항이 일치하는 2025-10-17로 기록합니다.",
+    "official_source": "https://www.dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/25/",
+    "pdf_url": "https://www.dongyangsealant.co.kr/exec/front/Board/download/?no=25&realname=fe67155aedec85d0d4d89e761c2e5575.pdf&filename=05.%20(MSDS)_SCS600_%EC%9C%A0%EC%83%89_(KR)_Rev.10(25.10.17).pdf",
+    "sha256": "c2efa16a8aa1bbfc1c3d67c0df8f3868c8f0b7e8fc1ce3670b64e85fc6e80290",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SCS600 투명",
+    "document_number": "AA16389-0000000014",
+    "manufacturer": "(주)원익큐브(오창-실리콘)",
+    "supplier": "동양실란트㈜",
+    "original_issue_date": "2009-10-27",
+    "original_revision_date": "2025-10-17",
+    "publication_status": "공식 공급사 게시본; 최신 판본 여부 미확인",
+    "source_article_update_label": "2026-03-17",
+    "review_note": "게시물 표기와 PDF 생성 메타데이터는 2026-03-17입니다. MSDS 자체 개정일은 파일명, 표지, 16항이 일치하는 2025-10-17로 기록합니다.",
+    "official_source": "https://www.dongyangsealant.co.kr/article/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9Ctdsmsds/5/25/",
+    "pdf_url": "https://www.dongyangsealant.co.kr/exec/front/Board/download/?no=25&realname=6799a16af5dd83e1acdc0b3c8b2279b0.pdf&filename=06.%20(MSDS)_SCS600_%ED%88%AC%EB%AA%85_(KR)_Rev.10(25.10.17).pdf",
+    "sha256": "692d5763780627b03a86496005cdb6750723b03d772979b373fc731d88332b8c",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
