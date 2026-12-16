@@ -1,0 +1,170 @@
+[
+  {
+    "name": "100-9, 560-9 (pH9.18 borate standard solution)",
+    "document_code": "00011 KR",
+    "product_codes": [
+      "3200043636",
+      "3200741084",
+      "3014037682_SET"
+    ],
+    "date_as_printed": "7/14/2025",
+    "date_normalized": "2025-07-14",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4YRhngHCHQjV5qUmlnBCALO4cJ7r2cYMCm7g2zLEaHvKRYJrnB9x%2BFA%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDFs opened in search PDF reader; current direct download timed out, SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "100-7, 560-7 (pH6.86 phosphate standard equimolal solution)",
+    "document_code": "00003 KR",
+    "product_codes": [
+      "3200043637",
+      "3200741082",
+      "3014037682_SET"
+    ],
+    "date_as_printed": "11/19/2024",
+    "date_normalized": "2024-11-19",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4nFsvqjotjSYZ%2F4xhQdNzFU1lz8fjiEttGDrzpv29SDGsy%2FB7YECCug%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDFs opened in search PDF reader; current direct download timed out, SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "160-22 (ORP Standard solution powder)",
+    "document_code": "00012 KR",
+    "product_codes": [
+      "3200043617"
+    ],
+    "date_as_printed": "12/2/2024",
+    "date_normalized": "2024-12-02",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4SDK9Zt23e41nlk71BTGa4dYewfaRi8XPi9vvY0TRJDGuroFXPHvaHw%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDFs opened in search PDF reader; current direct download timed out, SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "100-22, 560-22 (1413 μS/cm conductivity standard solution)",
+    "document_code": "00857 KR",
+    "product_codes": [
+      "3200738714",
+      "3200741088"
+    ],
+    "date_as_printed": "4/29/2026",
+    "date_normalized": "2026-04-29",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/jp/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4VLha%2FU5qN%2F3gVwPRSiIcy8%2BbQ%2F7dJ0APS63nU%2BZVXtQEHVYTpxDUyA%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDFs opened in search PDF reader; current direct download timed out, SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "100-21, 100-21TC, 560-21 (84 μS/cm conductivity standard solution)",
+    "document_code": "00856 KR",
+    "product_codes": [
+      "3200738713",
+      "3200851141",
+      "3200741087"
+    ],
+    "date_as_printed": "4/29/2026",
+    "date_normalized": "2026-04-29",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/jp/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4bMMtBBLX0VgG0aCXoANuUgpGW%2Fo00cVGIeT1XGtEO2jLM5CmBSDYEw%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDFs opened in search PDF reader; current direct download timed out, SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "100-2 (Oxalate standard solution)",
+    "document_code": "00101 KR",
+    "product_codes": [
+      "3200043639"
+    ],
+    "date_as_printed": "9/2/2025",
+    "date_normalized": "2025-09-02",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4Ys0a3vFrFgrGRieL4eNmO0Z9ImjJqK2hq2nORQZwrnM1ZpbwhRG9mQ%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDFs opened in search PDF reader; current direct download timed out, SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "150-9 (Powder for borate standard solution)",
+    "document_code": "00081 KR",
+    "product_codes": [
+      "3200043621"
+    ],
+    "date_as_printed": "12/4/2024",
+    "date_normalized": "2024-12-04",
+    "date_type": "최초 작성일자/최종 개정일자",
+    "manufacturer": "HORIBA Advanced Techno Co., Ltd.",
+    "importer": "호리바코리아 주식회사",
+    "official_source": "https://www.horiba.com/contact-us/safety-data-sheets/",
+    "pdf_url": "https://www.horiba.com/contact-us/safety-data-sheets/?tx_hkhoribacmis_pi1%5Bmethod%5D=download&tx_hkhoribacmis_pi1%5Buuid%5D=%2FAkEq32JcWaLXvpWnVHgW4b47suOMbd4a2S1Zr5xYhZcxoJHkvHA9FR744kR%2Bb2w1FXmMkloDfkiiuhVacOHwg%3D%3D",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "review_basis": "Official manufacturer PDFs opened in search PDF reader; current direct download timed out, SHA256 pending",
+    "sha256": null,
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
