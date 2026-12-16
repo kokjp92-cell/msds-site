@@ -1,0 +1,22 @@
+[
+  {
+    "name": "EP930/750G(경화제)",
+    "msds_number": "AA01995-0000000317",
+    "supplier": "(주)오공",
+    "language": "ko",
+    "original_revision_date": "2026-12-16",
+    "url": "https://www.okong.com/app/data/tech/1797383364_pc.pdf",
+    "sha256": "386e4bab1a8c3fc2d612cbcb7a57a5274178e4a45bf2dad68dc1ca00394fdce8",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "EP930/750G(주제)",
+    "msds_number": "AA01995-0000000316",
+    "supplier": "(주)오공",
+    "language": "ko",
+    "original_revision_date": "2026-12-16",
+    "url": "https://www.okong.com/app/data/tech/1797383334_pc.pdf",
+    "sha256": "83f87b5d1bb70beb686a9401bb75a3e0bcf9d3a181f68e8e188217c3a7ee2154",
+    "status": "verified_source_not_published"
+  }
+]
