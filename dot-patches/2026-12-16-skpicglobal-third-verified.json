@@ -1,0 +1,56 @@
+[
+  {
+    "name": "프로필렌 글리콜 Anti-Freezing (Propylene glycol Anti-Freezing, PG-AF)",
+    "document_number": "AA00753-3020210025",
+    "manufacturer": "SKpicglobal㈜",
+    "supplier": "SKpicglobal㈜",
+    "original_issue_date": "1996-03-01",
+    "original_revision_date": "2026-03-31",
+    "official_source": "https://www.skpicglobal.com/kor/customers/productData.do",
+    "pdf_url": "https://www.skpicglobal.com/upload/msds2603/MSDS(kor)-%ED%94%84%EB%A1%9C%ED%95%84%EB%A0%8C%20%EA%B8%80%EB%A6%AC%EC%BD%9C%20Anti-Freezing(Propylene%20Glycol%20Anti-Freezing)_Rev.08%20(2026.03.31).pdf",
+    "sha256": "1cb5f0723b830e7e9c51d108468208364e2e1d33ba2841375c1e2de62084f85c",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "HTF PG 25",
+    "document_number": "AA00753-1020260001",
+    "manufacturer": "SKpicglobal㈜",
+    "supplier": "SKpicglobal㈜",
+    "original_issue_date": "2026-02-20",
+    "original_revision_date": "2026-03-31",
+    "official_source": "https://www.skpicglobal.com/kor/customers/productData.do",
+    "pdf_url": "https://www.skpicglobal.com/upload/msds2603/MSDS(kor)-HTF%20PG%2025_Rev.01%20(2026.03.31).pdf",
+    "sha256": "2d0781344289e1b1d8a52f1c86cbfa659f823a15333f27db77cf86526e120bac",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Plant off Gas (Propane)",
+    "document_number": "AA00753-1020210015",
+    "manufacturer": "SKpicglobal㈜",
+    "supplier": "SKpicglobal㈜",
+    "original_issue_date": "2010-04-19",
+    "original_revision_date": "2026-03-31",
+    "official_source": "https://www.skpicglobal.com/kor/customers/productData.do",
+    "pdf_url": "https://www.skpicglobal.com/upload/msds2603/MSDS(kor)-Plant%20Off%20Gas(Propane)_Rev.05%20(2026.03.31).pdf",
+    "sha256": "e81f0873ac4a4850854c91fc4c35dc412acf1c58d943b98d72a0aa98f7ecb364",
+    "language": "ko-KR",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
