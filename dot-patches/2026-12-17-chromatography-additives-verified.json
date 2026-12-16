@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Ammonium formate",
+    "product_code": "A10699",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-20",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA10699~~PDF~~MTR~~KOSD~~KO~~2026-06-20+12%3A48%3A31~~Ammonium+formate~~",
+    "sha256": "001812b26bc8cb1deca34e3d87cc9fc6bd35939df2ebf83762b9c285379b8f10",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Trifluoroacetic acid",
+    "product_code": "44630",
+    "language": "ko",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-14",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA44630~~PDF~~MTR~~KOSD~~KO~~2026-06-15+05%3A27%3A07~~Trifluoroacetic+acid~~",
+    "sha256": "52d5d836c7db7ab7ee01080ba697dca186f2617998fa0c03cd6af5801ffc329c",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Ammonium formate",
+    "product_code": "168610000; 168610050; 168615000; 168610010",
+    "language": "ko",
+    "supplier": "Acros Organics BVBA",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-13",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ACR16861~~PDF~~MTR~~KOSD~~KO~~2026-06-14+00%3A55%3A27~~Ammonium+formate~~",
+    "sha256": "d76c92a919f5f71814684d8defa81f6a340c74aa6a2c77a4c67bbd34cbf4769c",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Trifluoroacetic acid-d",
+    "product_code": "166400000; 166400050; 166400100; 166400250",
+    "language": "ko",
+    "supplier": "Acros Organics BVBA",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-13",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ACR16640~~PDF~~MTR~~KOSD~~KO~~2026-06-14+00%3A35%3A17~~Trifluoroacetic+acid-d~~",
+    "sha256": "1de12d64cc05bec6b5b269c4dfe71a35ba9de299c7b0c5fbdce0960b4fab143c",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Water with 0,1% (v/v) Trifluoroacetic acid",
+    "product_code": "LS119-1; LS119-212; LS119-4; LS119-500",
+    "language": "ko",
+    "supplier": "Fisher Scientific",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-17",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHLS119~~PDF~~MTR~~KOSD~~KO~~2026-06-17+12%3A31%3A18~~Water+with+0+1%25+%28v%2Fv",
+    "sha256": "5aa4ecbe81ac740a1dbe1cd7b77675e39a0b3ff23a0fcafe683de45580dd44e7",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Water with 0.1% (v/v) Formic acid",
+    "product_code": "FE/1200/15; FE/1200/17; FE/1200/99V",
+    "language": "ko",
+    "supplier": "Fisher Scientific UK",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-06-16",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSUFE1200~~PDF~~MTR~~KOSD~~KO~~2026-06-16+07%3A37%3A21~~Water+with+0.1%25+%28v%2Fv",
+    "sha256": "e69d0fac512c3fec0a8d9e47d6bf406ab55bf4ab2a02756e7e0dbae753ea5ad6",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Water with 0,1% (v/v) Formic acid",
+    "product_code": "LS118-1, LS118-4, LS118-212, LS118-500, LS118SS-50, NC2049687",
+    "language": "ko",
+    "supplier": "Fisher Scientific",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2025-08-07",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHLS118~~PDF~~MTR~~KOSD~~KO~~2025-08-07+08%3A43%3A09~~Water+with+0+1%25+%28v%2Fv",
+    "sha256": "e2dc2409be3db8e3c524ef3664d54e888a93ef06005686953d1781e48fa892ef",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Methanol with 0,1% (v/v) Formic acid for HPLC Gradient analysis",
+    "product_code": "FE/1300/15; FE/1300/17; FE/1300/99V",
+    "language": "ko",
+    "supplier": "Fisher Scientific UK",
+    "importer": "한국피셔과학",
+    "original_revision_date": "2026-03-09",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSUFE1300~~PDF~~MTR~~KOSD~~KO~~2026-03-09+12%3A43%3A08~~Methanol+with+0+1%25+%28v%2Fv",
+    "sha256": "16c638b5a84a4723ea443f2fd2293b7f07b2118a9f1c3dcbb952b0aedde6f792",
+    "status": "verified_source_not_published"
+  }
+]
