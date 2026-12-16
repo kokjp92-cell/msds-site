@@ -1,0 +1,27 @@
+[
+  {
+    "name": "1,3-부탄디올",
+    "aliases": [
+      "1,3-Butanediol",
+      "1,3-부틸렌글라이콜"
+    ],
+    "cas": "107-88-0",
+    "document_number": "AA06739-0000000001",
+    "manufacturer": "Resonac Corporation",
+    "supplier": "한국쇼코츠쇼 주식회사",
+    "original_issue_date": "2023-01-01",
+    "original_revision_date": "2023-07-01",
+    "original_revision_date_literal": "07/01/2023",
+    "date_basis": "PDF 표지와 16항의 날짜가 동일합니다. 월·일 순서는 공식 첨부 파일의 날짜 20230701로 확인했습니다.",
+    "language": "ko-KR",
+    "official_source": "https://www.shokokorea.co.kr/archive-kr/?mod=document&uid=15",
+    "attachment_name": "13BG_SDS_20230701_韓国昭光.pdf",
+    "sha256": "e1a73381b5255b3b7aad19c44eb3dd42b492044dea5eae25be02fdb28eb93fdc",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
