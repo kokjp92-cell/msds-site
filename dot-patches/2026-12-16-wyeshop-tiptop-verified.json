@@ -1,0 +1,40 @@
+[
+  {
+    "name": "TIP TOP HARDENER UT-R 20",
+    "supplier": "미화정공㈜",
+    "manufacturer": null,
+    "publisher": "우양케이씨 유통 자료실",
+    "original_issue_date": "2018-10-22",
+    "original_revision_date": "2022-07-10",
+    "language": "ko-KR",
+    "source_url": "https://www.wyeshop.com/board/board.html?board_cate=&code=wooyangkc_data1&lock=N&num1=999456&num2=00000&number=476&page=1&type=v",
+    "pdf_url": "https://board.makeshop.co.kr/down.html?code=wooyangkc_data1&file_name=MSDSHardenerUT-R20.pdf&servername=makefran3",
+    "sha256": "4c0eee272b06652714bfac8d75fc31e68b9661f6154458ffc4480357d465ef5e",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "freshness_note": "공급자 자료실 게시본. 실제 취급품의 최신본 여부는 별도 확인 필요.",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "SC 2000 Cement",
+    "supplier": "미화산업",
+    "manufacturer": null,
+    "publisher": "우양케이씨 유통 자료실",
+    "original_issue_date": "2019-04-02",
+    "original_revision_date": "2022-07-10",
+    "language": "ko-KR",
+    "source_url": "https://www.wyeshop.com/board/board.html?board_cate=&code=wooyangkc_data1&lock=N&num1=999457&num2=00000&number=475&page=1&type=v",
+    "pdf_url": "https://board.makeshop.co.kr/down.html?code=wooyangkc_data1&file_name=MSDSSC2000Cement.pdf&servername=makefran3",
+    "sha256": "b8284f5ac26d02946362cb67d8aa316ff39d52f0bae538399243ae29c86163d5",
+    "verified_sections": [
+      1,
+      16
+    ],
+    "freshness_note": "공급자 자료실 게시본. 실제 취급품의 최신본 여부는 별도 확인 필요.",
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
