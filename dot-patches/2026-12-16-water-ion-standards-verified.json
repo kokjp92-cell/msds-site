@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Fluoride, Ion chromatography standard solution, Specpure®, F 1000µg/ml",
+    "product_code": "35550",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA35550~~PDF~~MTR~~KOSD~~KO~~2026-06-25+10%3A46%3A56~~Fluoride++Ion+chromatography+standard+solution++Specpure%EF%A3%A8++F+1000%3F%2Fml~~",
+    "sha256": "0034ed571fff046dcd0c2168db689405eb42e6a9a2848948684458078bd1bae3",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Nitrite, Ion chromatography standard solution, Specpure®, NO21000µg/ml",
+    "product_code": "40020",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2026-06-25",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA40020~~PDF~~MTR~~KOSD~~KO~~2026-06-25+12%3A29%3A07~~Nitrite++Ion+chromatography+standard+solution++Specpure%EF%A3%A8++NO21000%3F%2Fml~~",
+    "sha256": "2d4621eb7726bfd0f24f35b5b48162832010a42d907a1f68ad12602ab8420a6e",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Nitrate, Ion chromatography standard solution, Specpure®, NO3 1000µg/ml",
+    "product_code": "35549",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2024-06-17",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA35549~~PDF~~MTR~~KOSD~~KO~~2024-06-17+19%3A08%3A30~~Nitrate++Ion+chromatography+standard+solution++Specpure%EF%A3%A8++NO3+1000%3F%2Fml~~",
+    "sha256": "11895c5032d8e3947c09d35a4846cbe8dffbc9c6652fb4407505caacb33ebb21",
+    "status": "verified_source_not_published"
+  },
+  {
+    "name": "Bromide, Ion chromatography standard solution, Specpure®, Br 1000µg/ml",
+    "product_code": "35552",
+    "supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "importer": "한국피셔과학",
+    "language": "ko",
+    "original_revision_date": "2024-06-17",
+    "url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA35552~~PDF~~MTR~~KOSD~~KO~~2024-06-17+17%3A53%3A56~~Bromide++Ion+chromatography+standard+solution++Specpure%EF%A3%A8++Br%3F+1000%3F%2Fml~~",
+    "sha256": "6365a5259608b32109c72c0d9675585e299a87fe46b08accfe61aa26b17685af",
+    "status": "verified_source_not_published"
+  }
+]
