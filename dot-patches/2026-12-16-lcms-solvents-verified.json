@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Optima LC/MS premixed mobile phase",
+    "product_code": "LS122-500",
+    "original_issue_date": "2009-11-24",
+    "original_revision_date": "2026-06-17",
+    "global_supplier": "Fisher Scientific",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHLS122~~PDF~~MTR~~KOSD~~KO~~2026-06-17+12%3A31%3A43~~80%25+Acetonitrile++20%25+Water+with+0.1%25+Formic+Acid++Optima+LC%2FMS~~",
+    "sha256": "bc7d8f35acba2b658ff89c728f74e6f7d22be141a1697719e659119e6fd6d03c",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Water, LC-MS Grade",
+    "product_code": "47146",
+    "original_issue_date": "2010-01-26",
+    "original_revision_date": "2026-06-14",
+    "global_supplier": "Thermo Fisher Scientific Chemicals, Inc.",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAA47146~~PDF~~MTR~~KOSD~~KO~~2026-06-15+05%3A34%3A34~~Water++LC-MS+Grade~~",
+    "sha256": "6ebe88ed58bcfe1a44acbb755eedd031e0ad91aa6df37858760138b54c88392a",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Methanol (Optima LC/MS)",
+    "product_code": "A456 series",
+    "original_issue_date": "2009-04-27",
+    "original_revision_date": "2025-09-04",
+    "global_supplier": "Fisher Scientific",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHA456~~PDF~~MTR~~KOSD~~KO~~2026-02-11+05%3A40%3A01~~Methanol+%28OPTIMA+LC%2FMS",
+    "sha256": "2085ee25577c9d13b64f64bc40577b5d2c904f2dfec594f9b1ac1c62f609dcfb",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  },
+  {
+    "name": "Formic acid, Optima LC/MS Grade",
+    "product_code": "A117 series",
+    "original_issue_date": "2009-11-02",
+    "original_revision_date": "2026-06-17",
+    "global_supplier": "Fisher Scientific",
+    "korean_importer": "한국피셔과학",
+    "pdf_url": "https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=FSHA117~~PDF~~MTR~~KOSD~~KO~~2026-06-17+10%3A24%3A54~~Formic+acid++OPTIMA+LC%2FMS+Grade~~",
+    "sha256": "fbe19c29cba08cbc7738fe2cfb711e6d1ddf8b0d70e5b227ce3926021818bc32",
+    "direct_download_verified": true,
+    "verified_sections": [
+      1,
+      16
+    ],
+    "language": "ko-KR",
+    "ghs_auto_import": false,
+    "live_published": false
+  }
+]
