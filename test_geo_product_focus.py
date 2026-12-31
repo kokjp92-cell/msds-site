@@ -82,6 +82,17 @@ class PilotTests(TestCase):
         with self.assertRaisesRegex(ValueError,'Primary source changed'):geo.make_plan(self.root)
         self.assertEqual(snapshot(self.root),before)
 
+    def test_live_download_button_without_marker(self):
+        f = self.root / geo.THINNER
+        html = f.read_text().replace(' msds-source-control', '').replace(
+            ' data-msds-primary-source="1"', ''
+        ).replace('>MSDS 다운로드</a>', '>MSDS PDF 열기 ↗</a>')
+        updated = geo.transform_product(html, geo.THINNER, geo.SPECS[geo.THINNER])
+        self.assertEqual(geo.Page(updated).primary, [geo.CK_PDF])
+        with self.assertRaisesRegex(ValueError, 'Primary source changed'):
+            geo.transform_product(html.replace(geo.CK_PDF, 'https://example.com/other.pdf'),
+                                  geo.THINNER, geo.SPECS[geo.THINNER])
+
     def test_noindex_rejected(self):
         f=self.root/geo.THINNER;f.write_text(f.read_text().replace('</head>','<meta name="robots" content="noindex"></head>'))
         with self.assertRaisesRegex(ValueError,'noindex'):geo.make_plan(self.root)
