@@ -72,7 +72,8 @@ H1 = re.compile(r'(<h1\b[^>]*>)(.*?)(</h1\s*>)', re.I | re.S)
 PARAGRAPH = re.compile(r'(<p\b[^>]*>)(.*?)(</p\s*>)', re.I | re.S)
 ANCHOR = re.compile(r'<a\b[^>]*>', re.I | re.S)
 PROTECTED = re.compile(r'(<(?:script|style)\b[^>]*>.*?</(?:script|style)\s*>)', re.I | re.S)
-PRIMARY_ANCHOR = re.compile(r'<a\b(?=[^>]*\bdata-msds-primary-source\s*=)[^>]*>', re.I | re.S)
+SOURCE_ANCHOR = re.compile(r'<a\b([^>]*)>(.*?)</a\s*>', re.I | re.S)
+SEO_GRAPH = re.compile(r'(<script\b[^>]*\bid="seo-v86"[^>]*>)(.*?)(</script\s*>)', re.I | re.S)
 URL_ELEMENT = re.compile(r'<(?:[\w.-]+:)?url(?:\s[^>]*)?>.*?</(?:[\w.-]+:)?url\s*>', re.S | re.I)
 TAG = re.compile(r'<(?:link|meta)\b[^>]*>', re.I | re.S)
 
@@ -85,10 +86,25 @@ def plain(s):
     return ' '.join(unescape(re.sub(r'<[^>]*>', ' ', s)).split())
 
 
+def primary_sources(text):
+    marked, legacy = [], []
+    for chunk in PROTECTED.split(text)[::2]:
+        for match in SOURCE_ANCHOR.finditer(chunk):
+            a = attrs(match[1])
+            href = a.get('href', '')
+            if a.get('data-msds-primary-source') == '1':
+                marked.append(href)
+            elif 'action' in a.get('class', '').split() and href.startswith(('https://', 'http://')):
+                label = plain(match[2]).rstrip(' ↗')
+                if re.fullmatch(r'(?:국문 |영문 )?(?:MSDS|SDS)(?: PDF)? (?:다운로드|열기)', label):
+                    legacy.append(href)
+    return marked or legacy
+
+
 class Page(HTMLParser):
     def __init__(self, html):
         super().__init__(convert_charrefs=True)
-        self.primary = []
+        self.primary = primary_sources(html)
         self.canonical = []
         self.robots = []
         self.text = []
@@ -99,8 +115,6 @@ class Page(HTMLParser):
         a = dict(raw)
         if tag in ('script', 'style'):
             self.hidden += 1
-        if tag == 'a' and a.get('data-msds-primary-source') == '1':
-            self.primary.append(a.get('href', ''))
         if tag == 'link' and 'canonical' in (a.get('rel') or '').lower().split():
             self.canonical.append(a.get('href', ''))
         if tag == 'meta' and (a.get('name') or '').lower() in ('robots','googlebot','bingbot'):
@@ -137,6 +151,31 @@ def replace_canonical(head, target):
         raise ValueError('Expected exactly one existing canonical')
     m = candidates[0]
     return head[:m.start()] + f'<link rel="canonical" href="{ORIGIN + target}">' + head[m.end():]
+
+
+def sync_seo_graph(head, name, target, spec):
+    matches = list(SEO_GRAPH.finditer(head))
+    if not matches:
+        return head
+    match = strict_match(SEO_GRAPH, head, 'seo-v86 graph')
+    graph = json.loads(match[2])
+    current, canonical = ORIGIN + name, ORIGIN + target
+    for node in graph['@graph']:
+        if node.get('@type') == 'WebPage' and node.get('url') in (current, canonical):
+            node.update(url=canonical, name=spec.heading, description=spec.description)
+            node['@id'] = canonical + '#webpage'
+            if isinstance(node.get('breadcrumb'), dict):
+                node['breadcrumb']['@id'] = canonical + '#breadcrumb'
+        if node.get('@type') == 'BreadcrumbList' and node.get('@id') in (
+            current + '#breadcrumb', canonical + '#breadcrumb'
+        ):
+            node['@id'] = canonical + '#breadcrumb'
+            for entry in node.get('itemListElement', []):
+                if entry.get('item') in (current, canonical):
+                    entry.update(item=canonical, name=spec.heading)
+    payload = json.dumps(graph, ensure_ascii=False, separators=(',', ':'))
+    payload = payload.replace('<', chr(92) + 'u003c')
+    return head[:match.start(2)] + payload + head[match.end(2):]
 
 
 def verify_product(text, name, spec):
@@ -178,7 +217,9 @@ def transform_product(text, name, spec):
     head = head[:title.start()] + '<title>' + escape(spec.title) + '</title>' + head[title.end():]
     for field,key,val in [('name','description',spec.description),('property','og:title',spec.title),('property','og:description',spec.description)]:
         head = change_meta(head,field,key,val)
-    head = replace_canonical(head, PREFERRED if name == ALIAS else name)
+    target = PREFERRED if name == ALIAS else name
+    head = replace_canonical(head, target)
+    head = sync_seo_graph(head, name, target, spec)
     text = text[:head_match.start()] + head + text[head_match.end():]
     # A verified document must retain its official download URL.
     verify_product(text,name,spec)
@@ -301,8 +342,8 @@ def make_plan(root, audit_duplicates=True):
         if name in SPECS:
             new=transform_product(new,name,SPECS[name])
         new,count=transform_links(new,name);rewrites+=count;walked+=1
-        if audit_duplicates and name.startswith('products/') and 'data-msds-primary-source' in text:
-            sources=[a.get('href','') for m in PRIMARY_ANCHOR.finditer(text) if (a:=attrs(m[0])).get('data-msds-primary-source')=='1']
+        if audit_duplicates and name.startswith('products/'):
+            sources = primary_sources(text)
             if len(sources)==1 and sources[0].startswith(('http://','https://')):
                 groups[sources[0]].append(name)
         if new!=text:
